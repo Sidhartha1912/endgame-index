@@ -1,0 +1,257 @@
+{
+ "date": "2026-11-26",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 19.88,
+  "benevolent_dictator": 20.96,
+  "egalitarian_utopia": 7.79,
+  "protector_god": 13.13,
+  "gatekeeper": 15.41,
+  "enslaved_god": 34.49,
+  "conquerors": 32.23,
+  "descendants": 22.21,
+  "zookeeper": 21.94,
+  "orwell_1984": 24.2,
+  "reversion": 10.87,
+  "self_destruction": 32.0
+ },
+ "deltas": {
+  "libertarian_utopia": 0.17,
+  "benevolent_dictator": -0.05,
+  "egalitarian_utopia": 0.04,
+  "protector_god": -0.06,
+  "gatekeeper": -0.37,
+  "enslaved_god": -0.08,
+  "conquerors": -0.11,
+  "descendants": 0.16,
+  "zookeeper": -0.11,
+  "orwell_1984": -0.2,
+  "reversion": 0.18,
+  "self_destruction": 0.16
+ },
+ "targets": {
+  "libertarian_utopia": 19.88,
+  "benevolent_dictator": 20.96,
+  "egalitarian_utopia": 7.79,
+  "protector_god": 13.13,
+  "gatekeeper": 15.41,
+  "enslaved_god": 34.49,
+  "conquerors": 32.23,
+  "descendants": 22.21,
+  "zookeeper": 21.94,
+  "orwell_1984": 24.2,
+  "reversion": 10.87,
+  "self_destruction": 32.0
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.08,
+  "benevolent_dictator": 0.16,
+  "egalitarian_utopia": -0.11,
+  "protector_god": 0.16,
+  "gatekeeper": -0.19,
+  "enslaved_god": -0.05,
+  "conquerors": 0.07,
+  "descendants": 0.24,
+  "zookeeper": -0.22,
+  "orwell_1984": -0.12,
+  "reversion": 1.59,
+  "self_destruction": 1.18
+ },
+ "factors": {
+  "F1": 76.62,
+  "F2": 52.15,
+  "F3": 32.77,
+  "F4": 25.5,
+  "F5": 63.8,
+  "F6": 45.97,
+  "F7": 33.52,
+  "F8": 64.59,
+  "F9": 46.21,
+  "F10": 20.93
+ },
+ "factor_deltas": {
+  "F1": -0.15,
+  "F2": -0.03,
+  "F3": 0.01,
+  "F4": -0.43,
+  "F5": -0.01,
+  "F6": -0.08,
+  "F7": 0.01,
+  "F8": -0.05,
+  "F9": 0.11,
+  "F10": 0.33
+ },
+ "composites": {
+  "horizon_balance": -12.15,
+  "families": {
+   "flourishing": 15.44,
+   "contained": 24.95,
+   "successors": 25.46,
+   "stalled": 22.36
+  },
+  "news_heat": 1.03,
+  "evidence": "medium",
+  "event_count": 4
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.04,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.04,
+  "protector_god": -0.08,
+  "gatekeeper": -0.08,
+  "enslaved_god": -0.08,
+  "conquerors": -0.11,
+  "descendants": -0.11,
+  "zookeeper": -0.11,
+  "orwell_1984": 0.03,
+  "reversion": 0.04,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "Nvidia halts AI servers to Southeast Asia; FDA clears Neuralink trial",
+  "body": "Nvidia told partners including Dell and Supermicro to stop AI server shipments to Malaysia, Singapore, Thailand and Indonesia while it checks compliance with US export rules (Global Coordination -0.21). CBS reported that a Chinese-controlled firm, RiCloud, reached Nvidia's US preferred-partner tier within ten weeks (-0.21). The FDA cleared Neuralink's LINK trial for people with ALS, the first pivotal US trial of an implanted brain-computer interface, raising Human-AI Merging by 0.34. A Dutch court heard a consumer group's bid to force privacy changes, or a sales ban, on Meta's AI camera glasses (Tech Backlash +0.14, Surveillance & Control -0.07). Reports of SAP job cuts and of suspected AI-assisted attacks on Mitel servers stay on watch. Gatekeeper and 1984 fell, and Descendants rose with the Neuralink news. The Horizon Balance rose to -12.15 from -12.24.",
+  "movers_note": "Gatekeeper -0.4, from the Southeast Asia shipment halt (-0.14), the RiCloud report (-0.14) and fading earlier news (-0.08). 1984 -0.2, from the shipment halt (-0.08), the RiCloud report (-0.08) and the Dutch glasses case (-0.06), partly offset by fading earlier news (+0.03). Reversion +0.2, from the Dutch glasses case (+0.14) and fading earlier news (+0.04).",
+  "coming_up": [
+   "Amsterdam court ruling on Meta's camera glasses expected in about two weeks",
+   "Jensen Huang scheduled to testify before House and Senate panels"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-11-26-01",
+   "title": "Nvidia halts AI server shipments to Malaysia, Singapore, Thailand, Indonesia",
+   "summary": "Nvidia told Dell and Supermicro it will not authorise AI server orders to the four countries while it checks partners against US rules; Chinese firms had used chips remotely from data centres there. IFP estimates such centres supply about 24% of China's AI compute.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "structural",
+   "region": "Global",
+   "reason": "Concrete halt cutting a major remote-compute channel to China; a clear tightening of export walls.",
+   "sources": [
+    "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/",
+    "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+   ],
+   "points": 0.24,
+   "contribution": {
+    "gatekeeper": -0.14,
+    "orwell_1984": -0.08,
+    "self_destruction": 0.1
+   },
+   "factor_effect": {
+    "F4": -0.21
+   }
+  },
+  {
+   "id": "2026-11-26-02",
+   "title": "FDA clears Neuralink pivotal brain-implant trial for ALS, first US pivotal BCI trial",
+   "summary": "The FDA cleared Neuralink's LINK pivotal trial for ALS paralysis after 30+ implants in feasibility studies in the US, Canada and UK. It is not marketing authorisation.",
+   "category": "merge",
+   "factors": [
+    {
+     "id": "F10",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "B",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "First US pivotal BCI trial is a clear regulatory step toward approved brain implants.",
+   "sources": [
+    "https://interestingengineering.com/health/neuralink-fda-approval-link-pivotal-brain-implant-trial"
+   ],
+   "points": 0.34,
+   "contribution": {
+    "libertarian_utopia": 0.13,
+    "descendants": 0.27
+   },
+   "factor_effect": {
+    "F10": 0.34
+   }
+  },
+  {
+   "id": "2026-11-26-03",
+   "title": "CBS: Chinese-controlled RiCloud reached Nvidia preferred-partner tier in ten weeks",
+   "summary": "RiCloud, controlled by Shenzhen's Yuxing InfoTech, leased 300 B300 servers for $120M to a Taiwan-linked firm; an NYT analysis puts Aivres SE Asia exports at $5.6B or more. DOJ says it is not investigating Huang; FBI/DOJ still examining Megaspeed.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Documented leakage of top chips to Chinese-controlled firms deepens the export-control fight.",
+   "sources": [
+    "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+   ],
+   "points": 0.24,
+   "contribution": {
+    "gatekeeper": -0.14,
+    "orwell_1984": -0.08,
+    "self_destruction": 0.1
+   },
+   "factor_effect": {
+    "F4": -0.21
+   }
+  },
+  {
+   "id": "2026-11-26-04",
+   "title": "Dutch court hears bid to force privacy changes or sales ban on Meta AI glasses",
+   "summary": "Consumentenbond asked an Amsterdam court to force privacy changes, or a sales ban, on Meta Ray-Ban AI glasses, including their data use for AI training. A ruling is expected in about two weeks.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    },
+    {
+     "id": "F6",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "EU",
+   "reason": "Consumer litigation against AI wearables; outcome pending.",
+   "sources": [
+    "https://www.consumentenbond.nl/acties-claims/acties/meta-stop-met-camerabril"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "benevolent_dictator": -0.03,
+    "protector_god": 0.02,
+    "orwell_1984": -0.06,
+    "reversion": 0.14
+   },
+   "factor_effect": {
+    "F6": -0.07,
+    "F9": 0.14
+   }
+  }
+ ]
+}

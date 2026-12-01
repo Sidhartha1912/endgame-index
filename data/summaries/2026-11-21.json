@@ -1,0 +1,9 @@
+{
+ "headline": "Amazon says China-linked hackers used AI agents to exploit a zero-day",
+ "body": "Amazon disclosed that a suspected China-linked group used the open-source Cairn agent framework to find and exploit an unknown flaw in MONAI Label medical-imaging software, reaching root access in about 11 minutes. That raised Catastrophic Risk by 0.53 and AI Autonomy by 0.27. On chips and trade, Trump threatened a tax on US firms that build data centers abroad (Global Coordination -0.14, Power Concentration +0.08), Cursor told House committees it may drop Chinese open-weight models (-0.06), and TSMC paused some shipments under the new US export rules (-0.04). An Anthropic mathematician posted Claude-aided proof claims for Navier-Stokes blowup and the Riemann Hypothesis, which are not yet independently checked (Capability Velocity +0.09). Oregon sued OpenAI for at least $2.035B over teen safety (Tech Backlash +0.06). Self-Destruction rose most and Libertarian Utopia fell. Successors still leads. The Horizon Balance fell to -12.46 from -12.18.",
+ "movers_note": "Self-Destruction +0.7, mostly from the Cairn AI-agent zero-day (+0.59), with Trump's data-center tax threat (+0.07) and Cursor's China-model review (+0.03), partly offset by fading earlier news (-0.05). Libertarian Utopia -0.3, from the Cairn zero-day (-0.27) and the data-center tax threat (-0.05), partly offset by fading earlier news (+0.04). Reversion +0.3, from the Cairn zero-day (+0.21), Oregon's suit against OpenAI (+0.06) and fading earlier news (+0.05), partly offset by the proof claims (-0.05).",
+ "coming_up": [
+  "Independent checks of the Claude-aided Navier-Stokes and Riemann Hypothesis proof claims",
+  "MONAI patch and CVE for the exploited flaw"
+ ]
+}

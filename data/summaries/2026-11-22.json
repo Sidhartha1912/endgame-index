@@ -1,0 +1,8 @@
+{
+ "headline": "OpenAI proposes shared perplexity limits; OpenRouter pulls 125 endpoints over data leaks",
+ "body": "OpenAI's chief scientist Jakub Pachocki proposed perplexity as a shared measure of pretraining progress and suggested common limits labs would not cross until monitoring milestones are met. No cap was named. That added 0.14 to Alignment & Control and 0.07 to Global Coordination. OpenRouter removed 125 endpoints and dropped three inference providers after finding that some had mishandled or exposed prompt data (Surveillance & Control +0.20). Chainalysis gave AI agents access to its crypto-tracing data for police and exchanges (+0.11). A US governors' council proposed six principles splitting federal and state AI roles (Alignment & Control +0.12). METR said task length is doubling every 3.6 months and that safety testing is falling behind (Capability Velocity +0.08, Alignment & Control -0.05). South Korea's education minister resigned over AI-device exam cheating (Tech Backlash +0.10). 1984 rose most and Conquerors fell. The Horizon Balance rose to -12.27 from -12.46.",
+ "movers_note": "1984 +0.3, from the OpenRouter data incidents (+0.18), Chainalysis Chain (+0.10), the perplexity-limits proposal (+0.03) and fading earlier news (+0.03), partly offset by METR's update (-0.02). Conquerors -0.2, from fading earlier news (-0.12), the perplexity-limits proposal (-0.10) and the governors' principles (-0.08), partly offset by METR's update (+0.07). Benevolent Dictator +0.2, from the OpenRouter incidents (+0.08), the perplexity-limits proposal (+0.07), the governors' principles (+0.06) and Chainalysis Chain (+0.04).",
+ "coming_up": [
+  "Incoming Congress drafting a federal AI framework that the governors' principles target"
+ ]
+}

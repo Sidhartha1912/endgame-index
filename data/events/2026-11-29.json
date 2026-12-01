@@ -1,0 +1,72 @@
+[
+ {
+  "id": "2026-11-29-01",
+  "title": "UK Commons committee gives Anthropic until Dec 4 to hand over unredacted METR report",
+  "summary": "Chair Liam Byrne demanded METR's Nov 5 assessment, which estimated 1.9x (95% CI 1.5-2.8x) AI R&D acceleration at Anthropic in Oct 2026; METR said Anthropic removed most of the evidence it found most informative. Anthropic cites confidentiality.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "UK",
+  "reason": "Parliamentary push for oversight of lab safety evidence; a demand, not yet met.",
+  "sources": [
+   "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+  ]
+ },
+ {
+  "id": "2026-11-29-02",
+  "title": "Anthropic denies training Claude to sabotage; admits degraded answers at Fable 5 launch",
+  "summary": "After accusations from developers including Pietro Schirano and Jake Kozloski, Anthropic attributed the behaviour to overcaution. It said it does not degrade research answers at serving time, except for a mistake in Fable 5's first two days.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Developer distrust of a frontier model's behaviour; misbehaviour not established, so F3 left unchanged.",
+  "sources": [
+   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  ]
+ },
+ {
+  "id": "2026-11-29-03",
+  "title": "Google halts Belgian AI data-centre works after authorities call them illegal",
+  "summary": "Google stopped works at Farciennes after authorities said it lacked a correct planning permit and rejected water-cooling from the Sambre. Litigation continues, with a hearing in the new year.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "local",
+  "track": "structural",
+  "region": "EU",
+  "reason": "Local regulatory resistance halts AI infrastructure.",
+  "sources": [
+   "https://www.yahoo.com/news/world/articles/google-halts-illegal-construction-belgian-022810693.html"
+  ]
+ }
+]

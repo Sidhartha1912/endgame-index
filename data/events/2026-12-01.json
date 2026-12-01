@@ -1,0 +1,77 @@
+[
+ {
+  "id": "2026-12-01-01",
+  "title": "Altman and Brockman back safety-tied superintelligence limits; OpenAI paused training",
+  "summary": "OpenAI's leaders echoed Anthropic's call for evolving limits on superintelligence tied to safety progress, with no enforcement mechanism. OpenAI said it paused training of its most capable models in September after safety incidents.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   },
+   {
+    "id": "F4",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Second top lab joins pacing and discloses a past pause; clear step toward coordinated limits, but no details. Incidents behind the pause are likely already scored, so no F3 cut (echo rule).",
+  "sources": [
+   "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+  ]
+ },
+ {
+  "id": "2026-12-01-02",
+  "title": "Anthropic posts Lean-proved lattice-crypto attacks; experts say deployed PQ crypto safe",
+  "summary": "Anthropic released four papers with 132 main theorems proved in Lean. CIRG calls the quantum attack 'galactic' and Cloudflare says ML-KEM/ML-DSA stay safe (the attack would need billions of logical qubits), settling the encryption rumours.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Formally verified AI-aided cryptanalysis research shows capability; independent experts confirm there is no practical threat, so F8 is unchanged.",
+  "sources": [
+   "https://github.com/anthropics/formal-math/tree/main/lattices",
+   "https://cirg.org/statements/1/",
+   "https://blog.cloudflare.com/pq-is-still-safe/"
+  ]
+ },
+ {
+  "id": "2026-12-01-03",
+  "title": "FBI launches 90-day 'Countershift' AI-era cyber defence campaign",
+  "summary": "With CISA and NSA, the FBI is running a campaign through March 1 for essential-service operators, with six focus areas including securing AI systems. No FBI primary release was reached.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Defensive campaign announced; C source only.",
+  "sources": [
+   "https://enmnews.com/2026/11/30/fbi-rolls-out-new-ai-cyber-defense-push/"
+  ]
+ }
+]

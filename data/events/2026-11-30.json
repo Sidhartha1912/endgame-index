@@ -1,0 +1,130 @@
+[
+ {
+  "id": "2026-11-30-01",
+  "title": "Anthropic delays next frontier pretraining 6+ weeks; Amodei proposes 5 AI-law principles",
+  "summary": "Amodei's essay says Anthropic moved its next frontier pretraining from November to January to strengthen weight security and alignment. He proposes mandatory government or licensed third-party testing for bio, cyber and loss-of-control risks, and a 60-90 day wait before using a more capable model to advance the next one.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   },
+   {
+    "id": "F1",
+    "dir": -1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A frontier lab actually slowing training for safety plus concrete legislative proposals; a clear step, though short and voluntary (skeptic: not T3).",
+  "sources": [
+   "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+  ]
+ },
+ {
+  "id": "2026-11-30-02",
+  "title": "UK AISI primer warns AI R&D automation could outpace risk measurement",
+  "summary": "AISI warns of a feedback loop where AI builds the next AI, with evidence mostly inside companies; it cites Anthropic's figure that AI leads 26% of its AI R&D work and says AISI cyber task length now doubles every 4.7 months. It calls for shared reporting, human oversight and independent verification.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   },
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "UK",
+  "reason": "Government warning that oversight lags AI-driven AI development; analysis, not a new incident.",
+  "sources": [
+   "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai"
+  ]
+ },
+ {
+  "id": "2026-11-30-03",
+  "title": "Nvidia expands export compliance, requires GPU location verification for neoclouds",
+  "summary": "Nvidia will run post-shipment checks, apply US remote-access rules worldwide and require Fleet Intelligence location verification (covering 100,000+ GPUs) for non-US neoclouds. It adds a board oversight committee and a new chief compliance officer.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   },
+   {
+    "id": "F6",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Hardens export walls via compute tracking; announced compliance programme, follow-up to the SE Asia halt.",
+  "sources": [
+   "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+  ]
+ },
+ {
+  "id": "2026-11-30-04",
+  "title": "Google lets users opt out of AI training on future Search, Maps and Shopping data",
+  "summary": "Google will roll out global controls over the coming months letting users stop future Search, Maps and Shopping activity being used for AI training. It is not retroactive.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "New privacy control, announced with a gradual rollout.",
+  "sources": [
+   "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  ]
+ },
+ {
+  "id": "2026-11-30-05",
+  "title": "Mistral and AI2 release small open-weight models",
+  "summary": "Mistral released an open-weight 1.24B Multimodal Embed model under Apache 2.0, and AI2 released fully open Olmicro models.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "Minor open releases spread capability.",
+  "sources": [
+   "https://mistral.ai/news/mistral-multimodal-embed/",
+   "https://huggingface.co/blog/allenai/olmicro"
+  ]
+ }
+]

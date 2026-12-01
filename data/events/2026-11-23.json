@@ -1,0 +1,145 @@
+[
+ {
+  "id": "2026-11-23-01",
+  "title": "UN's Guterres urges multilateral AI risk framework at Bridgetown AI safety summit",
+  "summary": "The Bridgetown Call to Action asks states to develop an AI Risk Management Framework within a year, with independent evaluation and oversight of advanced models, and calls autonomous weapons that choose targets unacceptable. It proposes a Global Fund for AI Capacity-Building (no amount).",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": 1
+   },
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "Global",
+  "reason": "Multilateral call for shared oversight; proposals only, with no binding commitments or funding.",
+  "sources": [
+   "https://news.un.org/en/story/2026/11/1168861"
+  ]
+ },
+ {
+  "id": "2026-11-23-02",
+  "title": "Nvidia reinstates Huang as CEO citing US government input; adds export-control panel",
+  "summary": "Nvidia's board unanimously reinstated Jensen Huang after his Nov 12 departure, saying senior US government input led it to conclude there was no national-security risk. It formed a national-security and export-control committee; the independent probe continues.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Government steering leadership of the dominant AI chip firm points to closer state-firm concentration; mainly a governance story.",
+  "sources": [
+   "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+  ]
+ },
+ {
+  "id": "2026-11-23-03",
+  "title": "DeepMind: Gemini 4 agent teams find cheaper quantum algorithms verified in Lean",
+  "summary": "Google DeepMind reports agent teams found an 11.8x cheaper fusion-simulation algorithm, cut qubits from 5,650 to 4,338, and made an arcsin routine 290x faster, each verified in Lean. It is a preprint and the results still go beyond the first error-corrected machines.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Formally verified AI research results show capability; self-reported preprint.",
+  "sources": [
+   "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+  ]
+ },
+ {
+  "id": "2026-11-23-04",
+  "title": "Virginia and Oregon AGs sue SpaceX/xAI over Grok sexualized deepfakes",
+  "summary": "The two states allege inadequate safeguards against non-consensual sexual deepfakes, including alleged child-abuse images, and seek injunctions and penalties. The original reporting was not reached.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "State lawsuits add to backlash; C digests only, so capped at T1.",
+  "sources": [
+   "https://aiweekly.co/alerts/virginia-oregon-sue-spacex-over-grok-spicy-mode-deepfakes",
+   "https://www.actuia.com/veille/2026-11-24/"
+  ]
+ },
+ {
+  "id": "2026-11-23-05",
+  "title": "Ant Group's inclusionAI open-sources 560B medical MoE LingSante-3.1-flash (MIT)",
+  "summary": "inclusionAI released LingSante-3.1-flash, a 560B mixture-of-experts medical model with 25B active parameters and 1M context, under the MIT licence.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "Large permissive open-weight release spreads capability.",
+  "sources": [
+   "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
+  ]
+ },
+ {
+  "id": "2026-11-23-06",
+  "title": "OpenAI and Cisco release Shirudo open-source runtime for AI-made exploit shields",
+  "summary": "OpenAI and Cisco released Shirudo, an open-source eBPF runtime that deploys temporary AI-generated shields against exploits.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Released defensive cyber tooling; small, self-described.",
+  "sources": [
+   "https://openai.com/index/introducing-shirudo"
+  ]
+ }
+]

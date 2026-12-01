@@ -1,0 +1,320 @@
+{
+ "date": "2026-11-30",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.37,
+  "benevolent_dictator": 21.03,
+  "egalitarian_utopia": 8.25,
+  "protector_god": 13.12,
+  "gatekeeper": 15.27,
+  "enslaved_god": 34.15,
+  "conquerors": 31.33,
+  "descendants": 21.64,
+  "zookeeper": 21.11,
+  "orwell_1984": 24.17,
+  "reversion": 11.49,
+  "self_destruction": 31.65
+ },
+ "deltas": {
+  "libertarian_utopia": 0.34,
+  "benevolent_dictator": 0.09,
+  "egalitarian_utopia": 0.31,
+  "protector_god": 0.15,
+  "gatekeeper": 0.06,
+  "enslaved_god": -0.16,
+  "conquerors": -0.5,
+  "descendants": -0.23,
+  "zookeeper": -0.47,
+  "orwell_1984": -0.1,
+  "reversion": 0.2,
+  "self_destruction": -0.19
+ },
+ "targets": {
+  "libertarian_utopia": 20.37,
+  "benevolent_dictator": 21.03,
+  "egalitarian_utopia": 8.25,
+  "protector_god": 13.12,
+  "gatekeeper": 15.27,
+  "enslaved_god": 34.15,
+  "conquerors": 31.33,
+  "descendants": 21.64,
+  "zookeeper": 21.11,
+  "orwell_1984": 24.17,
+  "reversion": 11.49,
+  "self_destruction": 31.65
+ },
+ "momentum_7d": {
+  "libertarian_utopia": 0.48,
+  "benevolent_dictator": 0.01,
+  "egalitarian_utopia": 0.36,
+  "protector_god": -0.2,
+  "gatekeeper": -0.63,
+  "enslaved_god": -0.47,
+  "conquerors": -0.96,
+  "descendants": -0.48,
+  "zookeeper": -0.9,
+  "orwell_1984": -0.19,
+  "reversion": 1.72,
+  "self_destruction": 0.03
+ },
+ "factors": {
+  "F1": 75.77,
+  "F2": 52.09,
+  "F3": 33.33,
+  "F4": 25.34,
+  "F5": 63.58,
+  "F6": 45.81,
+  "F7": 33.55,
+  "F8": 64.41,
+  "F9": 46.39,
+  "F10": 20.91
+ },
+ "factor_deltas": {
+  "F1": -0.42,
+  "F2": 0.04,
+  "F3": 0.43,
+  "F4": -0.06,
+  "F5": -0.18,
+  "F6": -0.15,
+  "F7": 0.01,
+  "F8": -0.04,
+  "F9": -0.04,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -11.37,
+  "families": {
+   "flourishing": 15.69,
+   "contained": 24.71,
+   "successors": 24.69,
+   "stalled": 22.44
+  },
+  "news_heat": 1.47,
+  "evidence": "medium",
+  "event_count": 5
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.08,
+  "gatekeeper": -0.07,
+  "enslaved_god": -0.07,
+  "conquerors": -0.11,
+  "descendants": -0.11,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.03,
+  "reversion": 0.03,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "Anthropic delays next frontier training run; Contained takes the lead",
+  "body": "Dario Amodei said Anthropic will delay pretraining its next frontier model by at least six weeks, to January, to strengthen weight security and alignment. He also proposed five principles for AI law, including mandatory testing and a waiting period between model generations. That raised Alignment & Control by 0.56 and lowered Capability Velocity by 0.28. The UK AI Security Institute warned that AI-driven AI research could outpace risk measurement (Alignment & Control -0.14, AI Autonomy +0.07). Google let users opt out of AI training on Search and Maps data (Surveillance & Control -0.17), Mistral and AI2 released small open models (Power Concentration -0.17), and Nvidia tightened export compliance. Conquerors and Zookeeper fell most. Contained now leads the families, just ahead of Successors (24.71 vs 24.69). The Horizon Balance rose to -11.37 from -11.91.",
+  "movers_note": "Conquerors -0.5, from Anthropic's training delay (-0.53) and fading earlier news (-0.11), partly offset by the AISI primer (+0.14). Zookeeper -0.5, from the training delay (-0.42), fading earlier news (-0.10) and the open models (-0.07), partly offset by the AISI primer (+0.12). Libertarian Utopia +0.3, from the training delay (+0.28), the open models (+0.10) and fading earlier news (+0.03), partly offset by the AISI primer (-0.07).",
+  "coming_up": [
+   "Anthropic plans to resume frontier pretraining in January",
+   "Google's AI-training opt-out rolls out globally over the coming months"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-11-30-01",
+   "title": "Anthropic delays next frontier pretraining 6+ weeks; Amodei proposes 5 AI-law principles",
+   "summary": "Amodei's essay says Anthropic moved its next frontier pretraining from November to January to strengthen weight security and alignment. He proposes mandatory government or licensed third-party testing for bio, cyber and loss-of-control risks, and a 60-90 day wait before using a more capable model to advance the next one.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": 1
+    },
+    {
+     "id": "F1",
+     "dir": -1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "A frontier lab actually slowing training for safety plus concrete legislative proposals; a clear step, though short and voluntary (skeptic: not T3).",
+   "sources": [
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+   ],
+   "points": 0.56,
+   "contribution": {
+    "libertarian_utopia": 0.28,
+    "benevolent_dictator": 0.28,
+    "egalitarian_utopia": 0.28,
+    "protector_god": 0.25,
+    "gatekeeper": 0.22,
+    "enslaved_god": 0.11,
+    "conquerors": -0.53,
+    "descendants": -0.17,
+    "zookeeper": -0.42,
+    "orwell_1984": 0.08,
+    "reversion": 0.17,
+    "self_destruction": -0.22
+   },
+   "factor_effect": {
+    "F1": -0.28,
+    "F3": 0.56
+   }
+  },
+  {
+   "id": "2026-11-30-02",
+   "title": "UK AISI primer warns AI R&D automation could outpace risk measurement",
+   "summary": "AISI warns of a feedback loop where AI builds the next AI, with evidence mostly inside companies; it cites Anthropic's figure that AI leads 26% of its AI R&D work and says AISI cyber task length now doubles every 4.7 months. It calls for shared reporting, human oversight and independent verification.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": -1
+    },
+    {
+     "id": "F2",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "UK",
+   "reason": "Government warning that oversight lags AI-driven AI development; analysis, not a new incident.",
+   "sources": [
+    "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "libertarian_utopia": -0.07,
+    "benevolent_dictator": -0.03,
+    "egalitarian_utopia": -0.07,
+    "protector_god": -0.06,
+    "gatekeeper": -0.06,
+    "enslaved_god": -0.09,
+    "conquerors": 0.14,
+    "descendants": 0.04,
+    "zookeeper": 0.12,
+    "self_destruction": 0.06
+   },
+   "factor_effect": {
+    "F2": 0.07,
+    "F3": -0.14
+   }
+  },
+  {
+   "id": "2026-11-30-03",
+   "title": "Nvidia expands export compliance, requires GPU location verification for neoclouds",
+   "summary": "Nvidia will run post-shipment checks, apply US remote-access rules worldwide and require Fleet Intelligence location verification (covering 100,000+ GPUs) for non-US neoclouds. It adds a board oversight committee and a new chief compliance officer.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    },
+    {
+     "id": "F6",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "development",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Hardens export walls via compute tracking; announced compliance programme, follow-up to the SE Asia halt.",
+   "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+   ],
+   "points": 0.05,
+   "contribution": {
+    "benevolent_dictator": 0.01,
+    "protector_god": -0.01,
+    "gatekeeper": -0.03,
+    "orwell_1984": 0.01,
+    "self_destruction": 0.02
+   },
+   "factor_effect": {
+    "F4": -0.04,
+    "F6": 0.03
+   }
+  },
+  {
+   "id": "2026-11-30-04",
+   "title": "Google lets users opt out of AI training on future Search, Maps and Shopping data",
+   "summary": "Google will roll out global controls over the coming months letting users stop future Search, Maps and Shopping activity being used for AI training. It is not retroactive.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F6",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "New privacy control, announced with a gradual rollout.",
+   "sources": [
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+   ],
+   "points": 0.17,
+   "contribution": {
+    "benevolent_dictator": -0.07,
+    "protector_god": 0.05,
+    "orwell_1984": -0.15
+   },
+   "factor_effect": {
+    "F6": -0.17
+   }
+  },
+  {
+   "id": "2026-11-30-05",
+   "title": "Mistral and AI2 release small open-weight models",
+   "summary": "Mistral released an open-weight 1.24B Multimodal Embed model under Apache 2.0, and AI2 released fully open Olmicro models.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "Global",
+   "reason": "Minor open releases spread capability.",
+   "sources": [
+    "https://mistral.ai/news/mistral-multimodal-embed/",
+    "https://huggingface.co/blog/allenai/olmicro"
+   ],
+   "points": 0.17,
+   "contribution": {
+    "libertarian_utopia": 0.1,
+    "benevolent_dictator": -0.08,
+    "egalitarian_utopia": 0.07,
+    "enslaved_god": -0.1,
+    "zookeeper": -0.07,
+    "orwell_1984": -0.07
+   },
+   "factor_effect": {
+    "F5": -0.17
+   }
+  }
+ ]
+}

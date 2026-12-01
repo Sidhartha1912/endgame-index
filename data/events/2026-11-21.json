@@ -1,0 +1,150 @@
+[
+ {
+  "id": "2026-11-21-01",
+  "title": "Amazon: China-linked actor used Cairn AI agents to find and exploit a zero-day in ~11 min",
+  "summary": "Amazon Threat Intelligence says a suspected China-nexus actor told the open-source Cairn agent framework only to get shell access; it found a path-traversal zero-day in MONAI Label and reached root in about 11 minutes, then pivoted to a second university network. A patch has shipped.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   },
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "Confirmed in-the-wild autonomous AI exploitation by a state-linked actor raises cyber risk and shows real agent autonomy; a clear step, same tier as the ARTEX/GTIG items.",
+  "sources": [
+   "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/"
+  ]
+ },
+ {
+  "id": "2026-11-21-02",
+  "title": "TSMC pauses some chip shipments as new US export rules hit chips beyond AI",
+  "summary": "Nikkei Asia reports the controls in force since Nov 19 treat 14/16nm-and-better chips as presumptively restricted unless the designer is on a US whitelist. TSMC paused shipments to several Chinese and non-Chinese designers pending review.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "First concrete effect of the already-scored US rule; export walls widening is a new step, but small on its own.",
+  "sources": [
+   "https://asia.nikkei.com/business/tech/semiconductors/chip-supply-chain-warns-of-broader-disruption-from-new-us-export-controls"
+  ]
+ },
+ {
+  "id": "2026-11-21-03",
+  "title": "Anthropic researcher posts Claude-aided Navier-Stokes blowup and Riemann proof claims",
+  "summary": "Anthropic's Alpöge and NYU's Buckmaster posted a 79-page Navier-Stokes blowup paper with ~600,000 lines of Lean 4; Alpöge also claims a Claude-aided Riemann Hypothesis proof in ~17M lines of Lean. MIT's Sutherland checked the code; Buzzard urged caution; neither is peer reviewed or accepted.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Possibly landmark AI maths capability, but self-claimed and unverified (certificate withheld, not accepted), so held at T1 per the conservative-proof rule.",
+  "sources": [
+   "https://www.scientificamerican.com/article/ai-just-solved-the-real-navier-stokes-problem/",
+   "https://thenextweb.com/news/anthropic-researcher-claims-claude-helped-him-prove-the-riemann-hypothesis"
+  ]
+ },
+ {
+  "id": "2026-11-21-04",
+  "title": "Trump threatens 'tremendous tax' on US firms building data centers abroad",
+  "summary": "At a White House press conference Trump said US companies will not be allowed to build data centers outside the US and threatened a tax on those that do. No rate, timeline or mechanism was given.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   },
+   {
+    "id": "F5",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Words only; signals compute nationalism (less coordination) and keeping AI infrastructure under US control.",
+  "sources": [
+   "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html",
+   "https://www.yahoo.com/news/politics/articles/trump-threatens-tax-us-companies-003837936.html"
+  ]
+ },
+ {
+  "id": "2026-11-21-05",
+  "title": "Cursor tells House committees it may phase out PRC-developed open-weight models",
+  "summary": "Cursor told the House Homeland Security and China Select Committees it will explore phasing out Chinese open-weight models; its Composer 2 is built on Moonshot's Kimi K2.5. A House report recommends extending the federal DeepSeek ban to Chinese-developed models.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Intentions only, no timeline; adds to US-China decoupling in AI models.",
+  "sources": [
+   "https://www.cnbc.com/2026/11/20/cursor-chinese-ai-models-geopolitical-risk.html"
+  ]
+ },
+ {
+  "id": "2026-11-21-06",
+  "title": "Oregon AG sues OpenAI for at least $2.035B over ChatGPT teen-safety claims",
+  "summary": "Oregon's attorney general alleges ChatGPT misled families on teen safety and seeks at least $2.035B plus injunctions. OpenAI had not responded; only a digest source was reached.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "State lawsuit adds to legal backlash; C digest only, so capped at T1.",
+  "sources": [
+   "https://www.explainx.ai/blog/oregon-ag-rayfield-sues-openai-chatgpt-2-billion-teen-safety-lawsuit-november-2026"
+  ]
+ }
+]

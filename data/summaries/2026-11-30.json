@@ -1,0 +1,9 @@
+{
+ "headline": "Anthropic delays next frontier training run; Contained takes the lead",
+ "body": "Dario Amodei said Anthropic will delay pretraining its next frontier model by at least six weeks, to January, to strengthen weight security and alignment. He also proposed five principles for AI law, including mandatory testing and a waiting period between model generations. That raised Alignment & Control by 0.56 and lowered Capability Velocity by 0.28. The UK AI Security Institute warned that AI-driven AI research could outpace risk measurement (Alignment & Control -0.14, AI Autonomy +0.07). Google let users opt out of AI training on Search and Maps data (Surveillance & Control -0.17), Mistral and AI2 released small open models (Power Concentration -0.17), and Nvidia tightened export compliance. Conquerors and Zookeeper fell most. Contained now leads the families, just ahead of Successors (24.71 vs 24.69). The Horizon Balance rose to -11.37 from -11.91.",
+ "movers_note": "Conquerors -0.5, from Anthropic's training delay (-0.53) and fading earlier news (-0.11), partly offset by the AISI primer (+0.14). Zookeeper -0.5, from the training delay (-0.42), fading earlier news (-0.10) and the open models (-0.07), partly offset by the AISI primer (+0.12). Libertarian Utopia +0.3, from the training delay (+0.28), the open models (+0.10) and fading earlier news (+0.03), partly offset by the AISI primer (-0.07).",
+ "coming_up": [
+  "Anthropic plans to resume frontier pretraining in January",
+  "Google's AI-training opt-out rolls out globally over the coming months"
+ ]
+}

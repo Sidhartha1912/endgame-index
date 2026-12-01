@@ -1,0 +1,148 @@
+[
+ {
+  "id": "2026-11-22-01",
+  "title": "OpenAI chief scientist proposes perplexity metric and shared industry limits",
+  "summary": "Jakub Pachocki published internal log-perplexity figures (~0.99 GPT-3.5, ~0.91 GPT-4, <0.8 recent models, ~0.76 for a model producing results on open maths problems). He proposed limits labs would not cross until monitoring milestones are met, but named no numeric cap.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   },
+   {
+    "id": "F4",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Proposal from a frontier lab for shared capability limits tied to oversight; words only with no cap or commitment.",
+  "sources": [
+   "https://openai.com/index/perplexity-and-intelligence/"
+  ]
+ },
+ {
+  "id": "2026-11-22-02",
+  "title": "OpenRouter pulls 125 endpoints, off-boards 3 providers after prompt-data incidents",
+  "summary": "Researchers using canary tokens found some inference providers compromised data or ignored data policies. OpenRouter removed 125 endpoints from zero-data-retention, off-boarded three providers, and warned customers their prompts may have been read.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "Confirmed case of user prompts being read by AI providers despite policies; a privacy failure, though remediated.",
+  "sources": [
+   "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
+  ]
+ },
+ {
+  "id": "2026-11-22-03",
+  "title": "METR: AI task length doubling every 3.6 months; safety testing falling behind",
+  "summary": "METR's Q4 update says the length of tasks AI can do doubles every 3.6 months and drastic acceleration cannot be ruled out; naive extrapolation gives 50% success on 200-hour tasks by July 2027. It warns risk testing is falling behind.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   },
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "Independent benchmark trend shows faster capability growth and evaluator warning of lagging oversight; reached via trade press only.",
+  "sources": [
+   "https://the-decoder.com/ai-is-getting-better-faster-than-experts-can-reliably-test-whether-new-systems-are-safe-metr-warns/"
+  ]
+ },
+ {
+  "id": "2026-11-22-04",
+  "title": "South Korea's education minister resigns over AI-device cheating in CSAT exam",
+  "summary": "President Lee accepted Education Minister Choi Kyo-jin's resignation after 111 suspected device-assisted cheating cases in the national CSAT exam. A review of exam management was ordered.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "Other",
+  "reason": "Political fallout from AI misuse fuels public backlash; national scope.",
+  "sources": [
+   "https://www.koreajoongangdaily.com/korea/lee-accepts-education-ministers-resignation-after-csat-anticheating-measures-trigger-nationwide-confusion/12984387"
+  ]
+ },
+ {
+  "id": "2026-11-22-05",
+  "title": "US governors' council proposes six principles splitting federal and state AI roles",
+  "summary": "An NGA council chaired by Gov. Wes Moore proposed assigning national and international AI risks to the federal government and local AI uses to states. It is aimed at the incoming Congress drafting a federal framework.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Bipartisan proposal toward a governance framework; words only.",
+  "sources": [
+   "https://www.nga.org/news/press-releases/governors-call-for-ai-action/"
+  ]
+ },
+ {
+  "id": "2026-11-22-06",
+  "title": "Chainalysis launches 'Chain' giving AI agents blockchain-tracing data for police",
+  "summary": "Chainalysis launched a limited preview of Chain, which lets AI agents query its blockchain-tracing data for exchanges and law enforcement.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Extends AI-agent-driven financial surveillance for police; limited preview.",
+  "sources": [
+   "https://gizmodo.com/ai-cops-are-now-tracking-crypto-transactions-through-the-dystopian-blockchain-panopticon-2000843186"
+  ]
+ }
+]

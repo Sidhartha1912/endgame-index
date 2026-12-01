@@ -1,0 +1,121 @@
+{
+ "date": "2026-11-28",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 19.95,
+  "benevolent_dictator": 20.92,
+  "egalitarian_utopia": 7.86,
+  "protector_god": 12.98,
+  "gatekeeper": 15.22,
+  "enslaved_god": 34.33,
+  "conquerors": 32.0,
+  "descendants": 21.98,
+  "zookeeper": 21.73,
+  "orwell_1984": 24.24,
+  "reversion": 10.95,
+  "self_destruction": 31.93
+ },
+ "deltas": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.04,
+  "protector_god": -0.08,
+  "gatekeeper": -0.07,
+  "enslaved_god": -0.08,
+  "conquerors": -0.11,
+  "descendants": -0.11,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.03,
+  "reversion": 0.04,
+  "self_destruction": -0.05
+ },
+ "targets": {
+  "libertarian_utopia": 19.95,
+  "benevolent_dictator": 20.92,
+  "egalitarian_utopia": 7.86,
+  "protector_god": 12.98,
+  "gatekeeper": 15.22,
+  "enslaved_god": 34.33,
+  "conquerors": 32.0,
+  "descendants": 21.98,
+  "zookeeper": 21.73,
+  "orwell_1984": 24.24,
+  "reversion": 10.95,
+  "self_destruction": 31.93
+ },
+ "momentum_7d": {
+  "libertarian_utopia": 0.36,
+  "benevolent_dictator": 0.14,
+  "egalitarian_utopia": 0.26,
+  "protector_god": -0.29,
+  "gatekeeper": -0.37,
+  "enslaved_god": -0.18,
+  "conquerors": -0.69,
+  "descendants": -0.26,
+  "zookeeper": -0.57,
+  "orwell_1984": 0.28,
+  "reversion": 1.25,
+  "self_destruction": -0.21
+ },
+ "factors": {
+  "F1": 76.33,
+  "F2": 52.08,
+  "F3": 32.79,
+  "F4": 25.41,
+  "F5": 63.77,
+  "F6": 45.96,
+  "F7": 33.53,
+  "F8": 64.5,
+  "F9": 46.15,
+  "F10": 20.92
+ },
+ "factor_deltas": {
+  "F1": -0.14,
+  "F2": -0.03,
+  "F3": 0.01,
+  "F4": -0.02,
+  "F5": -0.01,
+  "F6": -0.0,
+  "F7": 0.01,
+  "F8": -0.05,
+  "F9": -0.03,
+  "F10": -0.01
+ },
+ "composites": {
+  "horizon_balance": -12.05,
+  "families": {
+   "flourishing": 15.43,
+   "contained": 24.78,
+   "successors": 25.24,
+   "stalled": 22.37
+  },
+  "news_heat": 0.0,
+  "evidence": "low",
+  "event_count": 0
+ },
+ "badges": [
+  "quiet_day"
+ ],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.04,
+  "protector_god": -0.08,
+  "gatekeeper": -0.07,
+  "enslaved_god": -0.08,
+  "conquerors": -0.11,
+  "descendants": -0.11,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.03,
+  "reversion": 0.04,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "Quiet day with no qualifying AI events",
+  "body": "No events met the bar today. Rumours that AI had broken widely used encryption circulated, but nothing was confirmed and they stay on watch. With no new events, the endings drifted as earlier news faded, led by small falls in Conquerors, Descendants and Zookeeper. Successors still leads. The Horizon Balance rose to -12.05 from -12.10.",
+  "movers_note": "Conquerors -0.1, from fading earlier news (-0.11). Descendants -0.1, from fading earlier news (-0.11). Zookeeper -0.1, from fading earlier news (-0.10).",
+  "coming_up": []
+ },
+ "events": []
+}

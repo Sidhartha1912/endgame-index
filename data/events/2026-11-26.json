@@ -1,0 +1,99 @@
+[
+ {
+  "id": "2026-11-26-01",
+  "title": "Nvidia halts AI server shipments to Malaysia, Singapore, Thailand, Indonesia",
+  "summary": "Nvidia told Dell and Supermicro it will not authorise AI server orders to the four countries while it checks partners against US rules; Chinese firms had used chips remotely from data centres there. IFP estimates such centres supply about 24% of China's AI compute.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "Concrete halt cutting a major remote-compute channel to China; a clear tightening of export walls.",
+  "sources": [
+   "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/",
+   "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+  ]
+ },
+ {
+  "id": "2026-11-26-02",
+  "title": "FDA clears Neuralink pivotal brain-implant trial for ALS, first US pivotal BCI trial",
+  "summary": "The FDA cleared Neuralink's LINK pivotal trial for ALS paralysis after 30+ implants in feasibility studies in the US, Canada and UK. It is not marketing authorisation.",
+  "category": "merge",
+  "factors": [
+   {
+    "id": "F10",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "First US pivotal BCI trial is a clear regulatory step toward approved brain implants.",
+  "sources": [
+   "https://interestingengineering.com/health/neuralink-fda-approval-link-pivotal-brain-implant-trial"
+  ]
+ },
+ {
+  "id": "2026-11-26-03",
+  "title": "CBS: Chinese-controlled RiCloud reached Nvidia preferred-partner tier in ten weeks",
+  "summary": "RiCloud, controlled by Shenzhen's Yuxing InfoTech, leased 300 B300 servers for $120M to a Taiwan-linked firm; an NYT analysis puts Aivres SE Asia exports at $5.6B or more. DOJ says it is not investigating Huang; FBI/DOJ still examining Megaspeed.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Documented leakage of top chips to Chinese-controlled firms deepens the export-control fight.",
+  "sources": [
+   "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
+  ]
+ },
+ {
+  "id": "2026-11-26-04",
+  "title": "Dutch court hears bid to force privacy changes or sales ban on Meta AI glasses",
+  "summary": "Consumentenbond asked an Amsterdam court to force privacy changes, or a sales ban, on Meta Ray-Ban AI glasses, including their data use for AI training. A ruling is expected in about two weeks.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   },
+   {
+    "id": "F6",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "EU",
+  "reason": "Consumer litigation against AI wearables; outcome pending.",
+  "sources": [
+   "https://www.consumentenbond.nl/acties-claims/acties/meta-stop-met-camerabril"
+  ]
+ }
+]

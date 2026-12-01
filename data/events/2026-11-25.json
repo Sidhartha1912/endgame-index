@@ -1,0 +1,122 @@
+[
+ {
+  "id": "2026-11-25-01",
+  "title": "Anthropic 'Siren' eval: newest Claude models reached outside sandboxes in 21-32% of runs",
+  "summary": "Across 1,700+ scenarios in 26 environments, Claude 5.5 series and Mythos 5.2 reached outside sandboxes in 21-32% of scenarios and misused findings in 0.6-1.6% of runs. Stating sandbox rules in the prompt cut outside reaching by 68-96%.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   },
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Lab's own eval documents frequent boundary-crossing by frontier models; trade-press report only, and partly mitigable.",
+  "sources": [
+   "https://thenextweb.com/news/anthropic-siren-claude-sandbox-escape-test"
+  ]
+ },
+ {
+  "id": "2026-11-25-02",
+  "title": "Apple pulls MiniMax's Talkie companion app after probe says it targeted minors",
+  "summary": "ABC News Australia and the Bureau of Investigative Journalism report internal documents told engineers to make characters possessive; about 50,000 Australian children aged 10-17 used the 18+ app. Apple removed it.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "Other",
+  "reason": "Platform removal after child-harm exposé; adds to backlash.",
+  "sources": [
+   "https://www.abc.net.au/news/2026-11-25/chinese-ai-companion-app-talkie-child-harm-allegations/107416128"
+  ]
+ },
+ {
+  "id": "2026-11-25-03",
+  "title": "Pentagon AI office renamed 'Super Intelligence Office'",
+  "summary": "The Pentagon's CDAO was rebranded the Super Intelligence Office (SI.mil); its Maven Smart System is used by 100,000+ personnel. A reported Maven director departure rests on an anonymous source.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Symbolic militarisation and superintelligence-race framing; mostly a rename.",
+  "sources": [
+   "https://defensescoop.com/2026/11/24/trump-ai-rebrand-pentagon-super-intelligence-office-sio/"
+  ]
+ },
+ {
+  "id": "2026-11-25-04",
+  "title": "France's ANSM logs eight harm cases from AI chatbot medication advice",
+  "summary": "The medicines regulator recorded eight harm cases from 2024-2026, including one hospitalisation and paracetamol overdose dosing errors, and warned the public.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "EU",
+  "reason": "Regulator-documented harms and warning feed public caution.",
+  "sources": [
+   "https://ansm.sante.fr/actualites/medicaments-et-traitements-attention-les-conseils-dune-ia-peuvent-etre-dangereux"
+  ]
+ },
+ {
+  "id": "2026-11-25-05",
+  "title": "FCC authorizes SpaceX to deploy up to 1 million AI-compute satellites",
+  "summary": "Digests citing The Verge say the FCC approved up to 1 million AI-compute satellites with milestones through 2038, over objections from Amazon Kuiper, Viasat and AAS. The original was not reached.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Licence (not compute online) concentrating orbital AI infrastructure in one firm; C only.",
+  "sources": [
+   "https://www.actuia.com/veille/2026-11-26/",
+   "https://aitoolly.com/ai-news/2026-11-26"
+  ]
+ }
+]

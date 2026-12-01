@@ -1,0 +1,234 @@
+{
+ "date": "2026-11-24",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 19.87,
+  "benevolent_dictator": 21.0,
+  "egalitarian_utopia": 7.88,
+  "protector_god": 13.33,
+  "gatekeeper": 15.9,
+  "enslaved_god": 34.66,
+  "conquerors": 32.31,
+  "descendants": 22.13,
+  "zookeeper": 22.01,
+  "orwell_1984": 24.33,
+  "reversion": 10.34,
+  "self_destruction": 31.7
+ },
+ "deltas": {
+  "libertarian_utopia": -0.02,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": -0.01,
+  "protector_god": 0.02,
+  "gatekeeper": 0.0,
+  "enslaved_god": 0.04,
+  "conquerors": 0.02,
+  "descendants": 0.01,
+  "zookeeper": -0.0,
+  "orwell_1984": -0.03,
+  "reversion": 0.56,
+  "self_destruction": 0.07
+ },
+ "targets": {
+  "libertarian_utopia": 19.87,
+  "benevolent_dictator": 21.0,
+  "egalitarian_utopia": 7.88,
+  "protector_god": 13.33,
+  "gatekeeper": 15.9,
+  "enslaved_god": 34.66,
+  "conquerors": 32.31,
+  "descendants": 22.13,
+  "zookeeper": 22.01,
+  "orwell_1984": 24.33,
+  "reversion": 10.34,
+  "self_destruction": 31.7
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.58,
+  "benevolent_dictator": 0.09,
+  "egalitarian_utopia": -0.46,
+  "protector_god": -0.05,
+  "gatekeeper": -0.07,
+  "enslaved_god": 0.15,
+  "conquerors": 0.93,
+  "descendants": 0.45,
+  "zookeeper": 0.51,
+  "orwell_1984": 0.27,
+  "reversion": 1.0,
+  "self_destruction": 1.37
+ },
+ "factors": {
+  "F1": 76.93,
+  "F2": 52.16,
+  "F3": 32.86,
+  "F4": 25.95,
+  "F5": 63.7,
+  "F6": 46.05,
+  "F7": 33.5,
+  "F8": 64.56,
+  "F9": 45.87,
+  "F10": 20.6
+ },
+ "factor_deltas": {
+  "F1": 0.05,
+  "F2": -0.03,
+  "F3": 0.01,
+  "F4": -0.02,
+  "F5": -0.01,
+  "F6": -0.0,
+  "F7": 0.01,
+  "F8": 0.06,
+  "F9": 0.57,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -12.07,
+  "families": {
+   "flourishing": 15.52,
+   "contained": 25.28,
+   "successors": 25.48,
+   "stalled": 22.12
+  },
+  "news_heat": 0.97,
+  "evidence": "medium",
+  "event_count": 3
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.08,
+  "gatekeeper": -0.08,
+  "enslaved_god": -0.08,
+  "conquerors": -0.11,
+  "descendants": -0.11,
+  "zookeeper": -0.11,
+  "orwell_1984": 0.03,
+  "reversion": 0.05,
+  "self_destruction": -0.04
+ },
+ "summary": {
+  "headline": "New York bans AI-chatbot toys for five years",
+  "body": "Governor Kathy Hochul signed a five-year ban on making or selling internet-connected toys with AI chatbots in New York, with fines of up to $15,000 a day per violation. That raised Tech Backlash by 0.60. OpenAI said its GPT-6 models designed protein binders by reasoning alone, with 35 of 322 designs binding their targets in lab tests. The work is a preprint, and it added 0.16 to Capability Velocity and 0.10 to Catastrophic Risk for its dual-use potential. An OpenAI preprint also claimed the matrix-multiplication exponent is exactly 9/4 (+0.04). An Axios report that insiders at OpenAI and Anthropic doubt they can control unreleased models stays on watch, since it rests on anonymous sources. Reversion rose most. Successors still leads. The Horizon Balance slipped to -12.07 from -12.04.",
+  "movers_note": "Reversion +0.6, almost all from New York's AI-toy ban (+0.60) and fading earlier news (+0.05), partly offset by OpenAI's protein-design result (-0.06) and the omega claim (-0.02). Self-Destruction +0.1, from the protein-design result (+0.12), partly offset by fading earlier news (-0.04). Enslaved God edged up (+0.04), from the protein-design result (+0.10) and the omega claim (+0.02), partly offset by fading earlier news (-0.08).",
+  "coming_up": [
+   "New York's AI-chatbot toy ban takes effect 90 days after signing"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-11-24-01",
+   "title": "New York signs five-year ban on AI-chatbot toys for children",
+   "summary": "Gov. Hochul signed S.9408A/A.11144B banning AI-chatbot toys for children for five years, effective in 90 days. Penalties reach $15,000 a day, enforced by the attorney general.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "Enacted product ban by a major state is a clear backlash step.",
+   "sources": [
+    "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+   ],
+   "points": 0.6,
+   "contribution": {
+    "reversion": 0.6
+   },
+   "factor_effect": {
+    "F9": 0.6
+   }
+  },
+  {
+   "id": "2026-11-24-02",
+   "title": "OpenAI: GPT-6 models design protein binders by reasoning alone; 10.9% wet-lab hit rate",
+   "summary": "OpenAI says 35 of 322 minibinders designed by GPT-6 models bound their targets, and 128 of 182 antibody-loop redesigns bound IL-4Rα. It is a preprint labelled research only.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    },
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Wet-lab-validated capability with bio dual-use relevance; self-reported preprint.",
+   "sources": [
+    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+   ],
+   "points": 0.21,
+   "contribution": {
+    "libertarian_utopia": -0.05,
+    "egalitarian_utopia": -0.04,
+    "protector_god": 0.08,
+    "gatekeeper": 0.07,
+    "enslaved_god": 0.1,
+    "conquerors": 0.11,
+    "descendants": 0.1,
+    "zookeeper": 0.08,
+    "orwell_1984": -0.05,
+    "reversion": -0.06,
+    "self_destruction": 0.12
+   },
+   "factor_effect": {
+    "F1": 0.16,
+    "F8": 0.1
+   }
+  },
+  {
+   "id": "2026-11-24-03",
+   "title": "OpenAI preprint claims matrix-multiplication exponent omega equals exactly 9/4",
+   "summary": "An OpenAI preprint claims a lower bound matching the October upper bound, fixing omega at 9/4. Scott Aaronson commented; it is not peer reviewed.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "D",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Potentially major AI-aided maths result but unverified and reached via a blog; conservative.",
+   "sources": [
+    "https://scottaaronson.blog/?p=10379"
+   ],
+   "points": 0.05,
+   "contribution": {
+    "protector_god": 0.02,
+    "gatekeeper": 0.02,
+    "enslaved_god": 0.02,
+    "conquerors": 0.02,
+    "descendants": 0.02,
+    "zookeeper": 0.02,
+    "orwell_1984": -0.01,
+    "reversion": -0.02
+   },
+   "factor_effect": {
+    "F1": 0.04
+   }
+  }
+ ]
+}

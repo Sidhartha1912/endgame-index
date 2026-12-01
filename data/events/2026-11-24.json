@@ -1,0 +1,75 @@
+[
+ {
+  "id": "2026-11-24-01",
+  "title": "New York signs five-year ban on AI-chatbot toys for children",
+  "summary": "Gov. Hochul signed S.9408A/A.11144B banning AI-chatbot toys for children for five years, effective in 90 days. Penalties reach $15,000 a day, enforced by the attorney general.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Enacted product ban by a major state is a clear backlash step.",
+  "sources": [
+   "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+  ]
+ },
+ {
+  "id": "2026-11-24-02",
+  "title": "OpenAI: GPT-6 models design protein binders by reasoning alone; 10.9% wet-lab hit rate",
+  "summary": "OpenAI says 35 of 322 minibinders designed by GPT-6 models bound their targets, and 128 of 182 antibody-loop redesigns bound IL-4Rα. It is a preprint labelled research only.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   },
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Wet-lab-validated capability with bio dual-use relevance; self-reported preprint.",
+  "sources": [
+   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+  ]
+ },
+ {
+  "id": "2026-11-24-03",
+  "title": "OpenAI preprint claims matrix-multiplication exponent omega equals exactly 9/4",
+  "summary": "An OpenAI preprint claims a lower bound matching the October upper bound, fixing omega at 9/4. Scott Aaronson commented; it is not peer reviewed.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "D",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Potentially major AI-aided maths result but unverified and reached via a blog; conservative.",
+  "sources": [
+   "https://scottaaronson.blog/?p=10379"
+  ]
+ }
+]

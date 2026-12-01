@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-01",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.73,
+  "benevolent_dictator": 21.29,
+  "egalitarian_utopia": 8.6,
+  "protector_god": 13.56,
+  "gatekeeper": 15.83,
+  "enslaved_god": 34.51,
+  "conquerors": 30.92,
+  "descendants": 21.69,
+  "zookeeper": 20.85,
+  "orwell_1984": 24.24,
+  "reversion": 11.33,
+  "self_destruction": 31.14
+ },
+ "deltas": {
+  "libertarian_utopia": 0.36,
+  "benevolent_dictator": 0.26,
+  "egalitarian_utopia": 0.35,
+  "protector_god": 0.44,
+  "gatekeeper": 0.57,
+  "enslaved_god": 0.36,
+  "conquerors": -0.4,
+  "descendants": 0.04,
+  "zookeeper": -0.26,
+  "orwell_1984": 0.07,
+  "reversion": -0.16,
+  "self_destruction": -0.51
+ },
+ "targets": {
+  "libertarian_utopia": 20.73,
+  "benevolent_dictator": 21.29,
+  "egalitarian_utopia": 8.6,
+  "protector_god": 13.56,
+  "gatekeeper": 15.83,
+  "enslaved_god": 34.51,
+  "conquerors": 30.92,
+  "descendants": 21.69,
+  "zookeeper": 20.85,
+  "orwell_1984": 24.24,
+  "reversion": 11.33,
+  "self_destruction": 31.14
+ },
+ "momentum_7d": {
+  "libertarian_utopia": 0.86,
+  "benevolent_dictator": 0.3,
+  "egalitarian_utopia": 0.72,
+  "protector_god": 0.22,
+  "gatekeeper": -0.07,
+  "enslaved_god": -0.15,
+  "conquerors": -1.38,
+  "descendants": -0.44,
+  "zookeeper": -1.15,
+  "orwell_1984": -0.09,
+  "reversion": 1.0,
+  "self_destruction": -0.56
+ },
+ "factors": {
+  "F1": 75.88,
+  "F2": 52.06,
+  "F3": 33.9,
+  "F4": 25.6,
+  "F5": 63.57,
+  "F6": 45.81,
+  "F7": 33.55,
+  "F8": 64.28,
+  "F9": 46.35,
+  "F10": 20.9
+ },
+ "factor_deltas": {
+  "F1": 0.11,
+  "F2": -0.03,
+  "F3": 0.57,
+  "F4": 0.27,
+  "F5": -0.01,
+  "F6": 0.0,
+  "F7": 0.01,
+  "F8": -0.13,
+  "F9": -0.04,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -10.74,
+  "families": {
+   "flourishing": 16.04,
+   "contained": 25.17,
+   "successors": 24.49,
+   "stalled": 22.24
+  },
+  "news_heat": 1.23,
+  "evidence": "medium",
+  "event_count": 3
+ },
+ "badges": [
+  "crossover"
+ ],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.07,
+  "gatekeeper": -0.06,
+  "enslaved_god": -0.07,
+  "conquerors": -0.11,
+  "descendants": -0.1,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.03,
+  "reversion": 0.02,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "OpenAI backs safety-tied limits on superintelligence, discloses September training pause",
+  "body": "Sam Altman and Greg Brockman backed evolving limits on superintelligence tied to safety progress, echoing Anthropic's call a day earlier, though without an enforcement mechanism. OpenAI also said it paused training of its most capable models in September after safety incidents. That raised Alignment & Control by 0.56 and Global Coordination by 0.28. Anthropic posted Lean-checked lattice-cryptography attack papers, which outside cryptographers and Cloudflare said do not threaten deployed post-quantum encryption, settling recent rumours (Capability Velocity +0.24). The FBI launched a 90-day AI-era cyber defence campaign (Catastrophic Risk -0.09). Gatekeeper and Protector God rose, while Self-Destruction and Conquerors fell. Contained extended its lead over Successors. The Horizon Balance rose to -10.74 from -11.37.",
+  "movers_note": "Gatekeeper +0.6, mostly from OpenAI's superintelligence-limits post (+0.53) and the lattice-crypto papers (+0.10), partly offset by fading earlier news (-0.06). Self-Destruction -0.5, from OpenAI's post (-0.36), the FBI campaign (-0.10) and fading earlier news (-0.05). Protector God +0.4, from OpenAI's post (+0.39) and the lattice-crypto papers (+0.12), partly offset by fading earlier news (-0.07).",
+  "coming_up": [
+   "FBI Countershift campaign runs through March 1",
+   "Anthropic's December 4 deadline on the unredacted METR report"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-01-01",
+   "title": "Altman and Brockman back safety-tied superintelligence limits; OpenAI paused training",
+   "summary": "OpenAI's leaders echoed Anthropic's call for evolving limits on superintelligence tied to safety progress, with no enforcement mechanism. OpenAI said it paused training of its most capable models in September after safety incidents.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": 1
+    },
+    {
+     "id": "F4",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "B",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Second top lab joins pacing and discloses a past pause; clear step toward coordinated limits, but no details. Incidents behind the pause are likely already scored, so no F3 cut (echo rule).",
+   "sources": [
+    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+   ],
+   "points": 0.56,
+   "contribution": {
+    "libertarian_utopia": 0.28,
+    "benevolent_dictator": 0.28,
+    "egalitarian_utopia": 0.28,
+    "protector_god": 0.39,
+    "gatekeeper": 0.53,
+    "enslaved_god": 0.28,
+    "conquerors": -0.39,
+    "zookeeper": -0.28,
+    "orwell_1984": 0.11,
+    "self_destruction": -0.36
+   },
+   "factor_effect": {
+    "F3": 0.56,
+    "F4": 0.28
+   }
+  },
+  {
+   "id": "2026-12-01-02",
+   "title": "Anthropic posts Lean-proved lattice-crypto attacks; experts say deployed PQ crypto safe",
+   "summary": "Anthropic released four papers with 132 main theorems proved in Lean. CIRG calls the quantum attack 'galactic' and Cloudflare says ML-KEM/ML-DSA stay safe (the attack would need billions of logical qubits), settling the encryption rumours.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Formally verified AI-aided cryptanalysis research shows capability; independent experts confirm there is no practical threat, so F8 is unchanged.",
+   "sources": [
+    "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "https://cirg.org/statements/1/",
+    "https://blog.cloudflare.com/pq-is-still-safe/"
+   ],
+   "points": 0.3,
+   "contribution": {
+    "protector_god": 0.12,
+    "gatekeeper": 0.1,
+    "enslaved_god": 0.15,
+    "conquerors": 0.12,
+    "descendants": 0.15,
+    "zookeeper": 0.12,
+    "orwell_1984": -0.07,
+    "reversion": -0.15
+   },
+   "factor_effect": {
+    "F1": 0.24
+   }
+  },
+  {
+   "id": "2026-12-01-03",
+   "title": "FBI launches 90-day 'Countershift' AI-era cyber defence campaign",
+   "summary": "With CISA and NSA, the FBI is running a campaign through March 1 for essential-service operators, with six focus areas including securing AI systems. No FBI primary release was reached.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "US",
+   "reason": "Defensive campaign announced; C source only.",
+   "sources": [
+    "https://enmnews.com/2026/11/30/fbi-rolls-out-new-ai-cyber-defense-push/"
+   ],
+   "points": 0.09,
+   "contribution": {
+    "libertarian_utopia": 0.04,
+    "egalitarian_utopia": 0.04,
+    "conquerors": -0.03,
+    "reversion": -0.04,
+    "self_destruction": -0.1
+   },
+   "factor_effect": {
+    "F8": -0.09
+   }
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "date": "2026-11-23",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 19.89,
+  "benevolent_dictator": 21.02,
+  "egalitarian_utopia": 7.89,
+  "protector_god": 13.31,
+  "gatekeeper": 15.9,
+  "enslaved_god": 34.62,
+  "conquerors": 32.29,
+  "descendants": 22.12,
+  "zookeeper": 22.01,
+  "orwell_1984": 24.36,
+  "reversion": 9.77,
+  "self_destruction": 31.62
+ },
+ "deltas": {
+  "libertarian_utopia": 0.15,
+  "benevolent_dictator": 0.03,
+  "egalitarian_utopia": 0.14,
+  "protector_god": 0.04,
+  "gatekeeper": 0.17,
+  "enslaved_god": 0.03,
+  "conquerors": -0.17,
+  "descendants": -0.05,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.08,
+  "reversion": -0.02,
+  "self_destruction": -0.34
+ },
+ "targets": {
+  "libertarian_utopia": 19.89,
+  "benevolent_dictator": 21.02,
+  "egalitarian_utopia": 7.89,
+  "protector_god": 13.31,
+  "gatekeeper": 15.9,
+  "enslaved_god": 34.62,
+  "conquerors": 32.29,
+  "descendants": 22.12,
+  "zookeeper": 22.01,
+  "orwell_1984": 24.36,
+  "reversion": 9.77,
+  "self_destruction": 31.62
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.56,
+  "benevolent_dictator": 0.06,
+  "egalitarian_utopia": -0.45,
+  "protector_god": 0.09,
+  "gatekeeper": 0.04,
+  "enslaved_god": 0.31,
+  "conquerors": 1.14,
+  "descendants": 0.68,
+  "zookeeper": 0.73,
+  "orwell_1984": 0.16,
+  "reversion": 0.39,
+  "self_destruction": 1.28
+ },
+ "factors": {
+  "F1": 76.87,
+  "F2": 52.19,
+  "F3": 32.85,
+  "F4": 25.97,
+  "F5": 63.71,
+  "F6": 46.05,
+  "F7": 33.49,
+  "F8": 64.5,
+  "F9": 45.3,
+  "F10": 20.6
+ },
+ "factor_deltas": {
+  "F1": -0.04,
+  "F2": -0.03,
+  "F3": 0.11,
+  "F4": 0.19,
+  "F5": -0.01,
+  "F6": -0.0,
+  "F7": 0.01,
+  "F8": -0.18,
+  "F9": 0.03,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -12.04,
+  "families": {
+   "flourishing": 15.53,
+   "contained": 25.26,
+   "successors": 25.47,
+   "stalled": 21.92
+  },
+  "news_heat": 0.92,
+  "evidence": "low",
+  "event_count": 6
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.08,
+  "gatekeeper": -0.07,
+  "enslaved_god": -0.08,
+  "conquerors": -0.12,
+  "descendants": -0.12,
+  "zookeeper": -0.11,
+  "orwell_1984": 0.03,
+  "reversion": 0.05,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "UN chief urges global AI risk framework at Bridgetown safety summit",
+  "body": "At the Bridgetown Special Summit on AI Safety in Barbados, UN Secretary-General Antonio Guterres asked states to negotiate a multilateral AI risk framework within a year, with independent evaluation of advanced models. That lifted Global Coordination by 0.20 and Alignment & Control by 0.10. Nvidia's board reinstated Jensen Huang as CEO, citing US government input, and set up an export-control committee (Power Concentration +0.14). Ant Group's inclusionAI released a 560B open-weight medical model under the MIT licence (-0.14). Google DeepMind said teams of Gemini 4 agents found cheaper quantum algorithms, each checked in Lean (Capability Velocity +0.11). OpenAI and Cisco released Shirudo, an open-source tool for temporary exploit shields (Catastrophic Risk -0.14). Virginia and Oregon sued SpaceX over Grok sexual deepfakes (Tech Backlash +0.06). Self-Destruction fell most and Gatekeeper rose. The Horizon Balance rose to -12.04 from -12.27.",
+  "movers_note": "Self-Destruction -0.3, from Shirudo (-0.15), the Bridgetown call for a risk framework (-0.14) and fading earlier news (-0.05). Gatekeeper +0.2, from the Bridgetown call (+0.20) and DeepMind's quantum-algorithm agents (+0.04), partly offset by fading earlier news (-0.07). Conquerors -0.2, from fading earlier news (-0.12), the Bridgetown call (-0.07) and Shirudo (-0.04), partly offset by DeepMind's quantum work (+0.05).",
+  "coming_up": [
+   "Bridgetown Call to Action asks states to develop an AI Risk Management Framework within a year",
+   "Nvidia's independent-director probe of the reported foreign intelligence effort continues"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-11-23-01",
+   "title": "UN's Guterres urges multilateral AI risk framework at Bridgetown AI safety summit",
+   "summary": "The Bridgetown Call to Action asks states to develop an AI Risk Management Framework within a year, with independent evaluation and oversight of advanced models, and calls autonomous weapons that choose targets unacceptable. It proposes a Global Fund for AI Capacity-Building (no amount).",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": 1
+    },
+    {
+     "id": "F3",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "Global",
+   "reason": "Multilateral call for shared oversight; proposals only, with no binding commitments or funding.",
+   "sources": [
+    "https://news.un.org/en/story/2026/11/1168861"
+   ],
+   "points": 0.2,
+   "contribution": {
+    "libertarian_utopia": 0.05,
+    "benevolent_dictator": 0.05,
+    "egalitarian_utopia": 0.05,
+    "protector_god": 0.07,
+    "gatekeeper": 0.2,
+    "enslaved_god": 0.05,
+    "conquerors": -0.07,
+    "zookeeper": -0.05,
+    "orwell_1984": 0.08,
+    "self_destruction": -0.14
+   },
+   "factor_effect": {
+    "F3": 0.1,
+    "F4": 0.2
+   }
+  },
+  {
+   "id": "2026-11-23-02",
+   "title": "Nvidia reinstates Huang as CEO citing US government input; adds export-control panel",
+   "summary": "Nvidia's board unanimously reinstated Jensen Huang after his Nov 12 departure, saying senior US government input led it to conclude there was no national-security risk. It formed a national-security and export-control committee; the independent probe continues.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Government steering leadership of the dominant AI chip firm points to closer state-firm concentration; mainly a governance story.",
+   "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+   ],
+   "points": 0.14,
+   "offset_by_opposing": true,
+   "contribution": {
+    "libertarian_utopia": -0.08,
+    "benevolent_dictator": 0.07,
+    "egalitarian_utopia": -0.06,
+    "enslaved_god": 0.08,
+    "zookeeper": 0.06,
+    "orwell_1984": 0.06
+   },
+   "factor_effect": {
+    "F5": 0.14
+   }
+  },
+  {
+   "id": "2026-11-23-03",
+   "title": "DeepMind: Gemini 4 agent teams find cheaper quantum algorithms verified in Lean",
+   "summary": "Google DeepMind reports agent teams found an 11.8x cheaper fusion-simulation algorithm, cut qubits from 5,650 to 4,338, and made an arcsin routine 290x faster, each verified in Lean. It is a preprint and the results still go beyond the first error-corrected machines.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Formally verified AI research results show capability; self-reported preprint.",
+   "sources": [
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "protector_god": 0.05,
+    "gatekeeper": 0.04,
+    "enslaved_god": 0.07,
+    "conquerors": 0.05,
+    "descendants": 0.07,
+    "zookeeper": 0.05,
+    "orwell_1984": -0.03,
+    "reversion": -0.07
+   },
+   "factor_effect": {
+    "F1": 0.11
+   }
+  },
+  {
+   "id": "2026-11-23-04",
+   "title": "Virginia and Oregon AGs sue SpaceX/xAI over Grok sexualized deepfakes",
+   "summary": "The two states allege inadequate safeguards against non-consensual sexual deepfakes, including alleged child-abuse images, and seek injunctions and penalties. The original reporting was not reached.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "State lawsuits add to backlash; C digests only, so capped at T1.",
+   "sources": [
+    "https://aiweekly.co/alerts/virginia-oregon-sue-spacex-over-grok-spicy-mode-deepfakes",
+    "https://www.actuia.com/veille/2026-11-24/"
+   ],
+   "points": 0.06,
+   "contribution": {
+    "reversion": 0.06
+   },
+   "factor_effect": {
+    "F9": 0.06
+   }
+  },
+  {
+   "id": "2026-11-23-05",
+   "title": "Ant Group's inclusionAI open-sources 560B medical MoE LingSante-3.1-flash (MIT)",
+   "summary": "inclusionAI released LingSante-3.1-flash, a 560B mixture-of-experts medical model with 25B active parameters and 1M context, under the MIT licence.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "China",
+   "reason": "Large permissive open-weight release spreads capability.",
+   "sources": [
+    "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
+   ],
+   "points": 0.14,
+   "offset_by_opposing": true,
+   "contribution": {
+    "libertarian_utopia": 0.08,
+    "benevolent_dictator": -0.07,
+    "egalitarian_utopia": 0.06,
+    "enslaved_god": -0.08,
+    "zookeeper": -0.06,
+    "orwell_1984": -0.06
+   },
+   "factor_effect": {
+    "F5": -0.14
+   }
+  },
+  {
+   "id": "2026-11-23-06",
+   "title": "OpenAI and Cisco release Shirudo open-source runtime for AI-made exploit shields",
+   "summary": "OpenAI and Cisco released Shirudo, an open-source eBPF runtime that deploys temporary AI-generated shields against exploits.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Released defensive cyber tooling; small, self-described.",
+   "sources": [
+    "https://openai.com/index/introducing-shirudo"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "libertarian_utopia": 0.07,
+    "egalitarian_utopia": 0.06,
+    "conquerors": -0.04,
+    "reversion": -0.06,
+    "self_destruction": -0.15
+   },
+   "factor_effect": {
+    "F8": -0.14
+   }
+  }
+ ]
+}

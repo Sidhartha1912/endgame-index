@@ -1,0 +1,344 @@
+{
+ "date": "2026-11-22",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 19.73,
+  "benevolent_dictator": 20.99,
+  "egalitarian_utopia": 7.75,
+  "protector_god": 13.27,
+  "gatekeeper": 15.73,
+  "enslaved_god": 34.59,
+  "conquerors": 32.46,
+  "descendants": 22.17,
+  "zookeeper": 22.12,
+  "orwell_1984": 24.28,
+  "reversion": 9.79,
+  "self_destruction": 31.97
+ },
+ "deltas": {
+  "libertarian_utopia": 0.14,
+  "benevolent_dictator": 0.21,
+  "egalitarian_utopia": 0.14,
+  "protector_god": 0.01,
+  "gatekeeper": 0.14,
+  "enslaved_god": 0.07,
+  "conquerors": -0.23,
+  "descendants": -0.07,
+  "zookeeper": -0.18,
+  "orwell_1984": 0.32,
+  "reversion": 0.1,
+  "self_destruction": -0.17
+ },
+ "targets": {
+  "libertarian_utopia": 19.73,
+  "benevolent_dictator": 20.99,
+  "egalitarian_utopia": 7.75,
+  "protector_god": 13.27,
+  "gatekeeper": 15.73,
+  "enslaved_god": 34.59,
+  "conquerors": 32.46,
+  "descendants": 22.17,
+  "zookeeper": 22.12,
+  "orwell_1984": 24.28,
+  "reversion": 9.79,
+  "self_destruction": 31.97
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.91,
+  "benevolent_dictator": 0.26,
+  "egalitarian_utopia": -0.72,
+  "protector_god": 0.14,
+  "gatekeeper": -0.1,
+  "enslaved_god": 0.25,
+  "conquerors": 1.38,
+  "descendants": 0.76,
+  "zookeeper": 0.86,
+  "orwell_1984": 0.16,
+  "reversion": 0.62,
+  "self_destruction": 2.03
+ },
+ "factors": {
+  "F1": 76.92,
+  "F2": 52.23,
+  "F3": 32.74,
+  "F4": 25.79,
+  "F5": 63.73,
+  "F6": 46.05,
+  "F7": 33.49,
+  "F8": 64.69,
+  "F9": 45.26,
+  "F10": 20.61
+ },
+ "factor_deltas": {
+  "F1": -0.08,
+  "F2": -0.03,
+  "F3": 0.23,
+  "F4": 0.06,
+  "F5": -0.01,
+  "F6": 0.31,
+  "F7": 0.01,
+  "F8": -0.04,
+  "F9": 0.07,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -12.27,
+  "families": {
+   "flourishing": 15.44,
+   "contained": 25.16,
+   "successors": 25.58,
+   "stalled": 22.01
+  },
+  "news_heat": 0.89,
+  "evidence": "low",
+  "event_count": 6
+ },
+ "badges": [
+  "crossover"
+ ],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.04,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.04,
+  "protector_god": -0.08,
+  "gatekeeper": -0.07,
+  "enslaved_god": -0.08,
+  "conquerors": -0.12,
+  "descendants": -0.12,
+  "zookeeper": -0.11,
+  "orwell_1984": 0.03,
+  "reversion": 0.05,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "OpenAI proposes shared perplexity limits; OpenRouter pulls 125 endpoints over data leaks",
+  "body": "OpenAI's chief scientist Jakub Pachocki proposed perplexity as a shared measure of pretraining progress and suggested common limits labs would not cross until monitoring milestones are met. No cap was named. That added 0.14 to Alignment & Control and 0.07 to Global Coordination. OpenRouter removed 125 endpoints and dropped three inference providers after finding that some had mishandled or exposed prompt data (Surveillance & Control +0.20). Chainalysis gave AI agents access to its crypto-tracing data for police and exchanges (+0.11). A US governors' council proposed six principles splitting federal and state AI roles (Alignment & Control +0.12). METR said task length is doubling every 3.6 months and that safety testing is falling behind (Capability Velocity +0.08, Alignment & Control -0.05). South Korea's education minister resigned over AI-device exam cheating (Tech Backlash +0.10). 1984 rose most and Conquerors fell. The Horizon Balance rose to -12.27 from -12.46.",
+  "movers_note": "1984 +0.3, from the OpenRouter data incidents (+0.18), Chainalysis Chain (+0.10), the perplexity-limits proposal (+0.03) and fading earlier news (+0.03), partly offset by METR's update (-0.02). Conquerors -0.2, from fading earlier news (-0.12), the perplexity-limits proposal (-0.10) and the governors' principles (-0.08), partly offset by METR's update (+0.07). Benevolent Dictator +0.2, from the OpenRouter incidents (+0.08), the perplexity-limits proposal (+0.07), the governors' principles (+0.06) and Chainalysis Chain (+0.04).",
+  "coming_up": [
+   "Incoming Congress drafting a federal AI framework that the governors' principles target"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-11-22-01",
+   "title": "OpenAI chief scientist proposes perplexity metric and shared industry limits",
+   "summary": "Jakub Pachocki published internal log-perplexity figures (~0.99 GPT-3.5, ~0.91 GPT-4, <0.8 recent models, ~0.76 for a model producing results on open maths problems). He proposed limits labs would not cross until monitoring milestones are met, but named no numeric cap.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": 1
+    },
+    {
+     "id": "F4",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Proposal from a frontier lab for shared capability limits tied to oversight; words only with no cap or commitment.",
+   "sources": [
+    "https://openai.com/index/perplexity-and-intelligence/"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "libertarian_utopia": 0.07,
+    "benevolent_dictator": 0.07,
+    "egalitarian_utopia": 0.07,
+    "protector_god": 0.1,
+    "gatekeeper": 0.13,
+    "enslaved_god": 0.07,
+    "conquerors": -0.1,
+    "zookeeper": -0.07,
+    "orwell_1984": 0.03,
+    "self_destruction": -0.09
+   },
+   "factor_effect": {
+    "F3": 0.14,
+    "F4": 0.07
+   }
+  },
+  {
+   "id": "2026-11-22-02",
+   "title": "OpenRouter pulls 125 endpoints, off-boards 3 providers after prompt-data incidents",
+   "summary": "Researchers using canary tokens found some inference providers compromised data or ignored data policies. OpenRouter removed 125 endpoints from zero-data-retention, off-boarded three providers, and warned customers their prompts may have been read.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F6",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "Global",
+   "reason": "Confirmed case of user prompts being read by AI providers despite policies; a privacy failure, though remediated.",
+   "sources": [
+    "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
+   ],
+   "points": 0.2,
+   "contribution": {
+    "benevolent_dictator": 0.08,
+    "protector_god": -0.06,
+    "orwell_1984": 0.18
+   },
+   "factor_effect": {
+    "F6": 0.2
+   }
+  },
+  {
+   "id": "2026-11-22-03",
+   "title": "METR: AI task length doubling every 3.6 months; safety testing falling behind",
+   "summary": "METR's Q4 update says the length of tasks AI can do doubles every 3.6 months and drastic acceleration cannot be ruled out; naive extrapolation gives 50% success on 200-hour tasks by July 2027. It warns risk testing is falling behind.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    },
+    {
+     "id": "F3",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "Global",
+   "reason": "Independent benchmark trend shows faster capability growth and evaluator warning of lagging oversight; reached via trade press only.",
+   "sources": [
+    "https://the-decoder.com/ai-is-getting-better-faster-than-experts-can-reliably-test-whether-new-systems-are-safe-metr-warns/"
+   ],
+   "points": 0.1,
+   "contribution": {
+    "libertarian_utopia": -0.02,
+    "benevolent_dictator": -0.02,
+    "egalitarian_utopia": -0.02,
+    "enslaved_god": 0.02,
+    "conquerors": 0.07,
+    "descendants": 0.05,
+    "zookeeper": 0.06,
+    "orwell_1984": -0.02,
+    "reversion": -0.05,
+    "self_destruction": 0.02
+   },
+   "factor_effect": {
+    "F1": 0.08,
+    "F3": -0.05
+   }
+  },
+  {
+   "id": "2026-11-22-04",
+   "title": "South Korea's education minister resigns over AI-device cheating in CSAT exam",
+   "summary": "President Lee accepted Education Minister Choi Kyo-jin's resignation after 111 suspected device-assisted cheating cases in the national CSAT exam. A review of exam management was ordered.",
+   "category": "society",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "Other",
+   "reason": "Political fallout from AI misuse fuels public backlash; national scope.",
+   "sources": [
+    "https://www.koreajoongangdaily.com/korea/lee-accepts-education-ministers-resignation-after-csat-anticheating-measures-trigger-nationwide-confusion/12984387"
+   ],
+   "points": 0.1,
+   "contribution": {
+    "reversion": 0.1
+   },
+   "factor_effect": {
+    "F9": 0.1
+   }
+  },
+  {
+   "id": "2026-11-22-05",
+   "title": "US governors' council proposes six principles splitting federal and state AI roles",
+   "summary": "An NGA council chaired by Gov. Wes Moore proposed assigning national and international AI risks to the federal government and local AI uses to states. It is aimed at the incoming Congress drafting a federal framework.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "US",
+   "reason": "Bipartisan proposal toward a governance framework; words only.",
+   "sources": [
+    "https://www.nga.org/news/press-releases/governors-call-for-ai-action/"
+   ],
+   "points": 0.12,
+   "contribution": {
+    "libertarian_utopia": 0.06,
+    "benevolent_dictator": 0.06,
+    "egalitarian_utopia": 0.06,
+    "protector_god": 0.08,
+    "gatekeeper": 0.07,
+    "enslaved_god": 0.06,
+    "conquerors": -0.08,
+    "zookeeper": -0.06,
+    "self_destruction": -0.05
+   },
+   "factor_effect": {
+    "F3": 0.12
+   }
+  },
+  {
+   "id": "2026-11-22-06",
+   "title": "Chainalysis launches 'Chain' giving AI agents blockchain-tracing data for police",
+   "summary": "Chainalysis launched a limited preview of Chain, which lets AI agents query its blockchain-tracing data for exchanges and law enforcement.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F6",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Extends AI-agent-driven financial surveillance for police; limited preview.",
+   "sources": [
+    "https://gizmodo.com/ai-cops-are-now-tracking-crypto-transactions-through-the-dystopian-blockchain-panopticon-2000843186"
+   ],
+   "points": 0.11,
+   "contribution": {
+    "benevolent_dictator": 0.04,
+    "protector_god": -0.03,
+    "orwell_1984": 0.1
+   },
+   "factor_effect": {
+    "F6": 0.11
+   }
+  }
+ ]
+}

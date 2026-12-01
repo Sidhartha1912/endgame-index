@@ -1,0 +1,9 @@
+{
+ "headline": "OpenAI backs safety-tied limits on superintelligence, discloses September training pause",
+ "body": "Sam Altman and Greg Brockman backed evolving limits on superintelligence tied to safety progress, echoing Anthropic's call a day earlier, though without an enforcement mechanism. OpenAI also said it paused training of its most capable models in September after safety incidents. That raised Alignment & Control by 0.56 and Global Coordination by 0.28. Anthropic posted Lean-checked lattice-cryptography attack papers, which outside cryptographers and Cloudflare said do not threaten deployed post-quantum encryption, settling recent rumours (Capability Velocity +0.24). The FBI launched a 90-day AI-era cyber defence campaign (Catastrophic Risk -0.09). Gatekeeper and Protector God rose, while Self-Destruction and Conquerors fell. Contained extended its lead over Successors. The Horizon Balance rose to -10.74 from -11.37.",
+ "movers_note": "Gatekeeper +0.6, mostly from OpenAI's superintelligence-limits post (+0.53) and the lattice-crypto papers (+0.10), partly offset by fading earlier news (-0.06). Self-Destruction -0.5, from OpenAI's post (-0.36), the FBI campaign (-0.10) and fading earlier news (-0.05). Protector God +0.4, from OpenAI's post (+0.39) and the lattice-crypto papers (+0.12), partly offset by fading earlier news (-0.07).",
+ "coming_up": [
+  "FBI Countershift campaign runs through March 1",
+  "Anthropic's December 4 deadline on the unredacted METR report"
+ ]
+}

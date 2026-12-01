@@ -1,0 +1,9 @@
+{
+ "headline": "UN chief urges global AI risk framework at Bridgetown safety summit",
+ "body": "At the Bridgetown Special Summit on AI Safety in Barbados, UN Secretary-General Antonio Guterres asked states to negotiate a multilateral AI risk framework within a year, with independent evaluation of advanced models. That lifted Global Coordination by 0.20 and Alignment & Control by 0.10. Nvidia's board reinstated Jensen Huang as CEO, citing US government input, and set up an export-control committee (Power Concentration +0.14). Ant Group's inclusionAI released a 560B open-weight medical model under the MIT licence (-0.14). Google DeepMind said teams of Gemini 4 agents found cheaper quantum algorithms, each checked in Lean (Capability Velocity +0.11). OpenAI and Cisco released Shirudo, an open-source tool for temporary exploit shields (Catastrophic Risk -0.14). Virginia and Oregon sued SpaceX over Grok sexual deepfakes (Tech Backlash +0.06). Self-Destruction fell most and Gatekeeper rose. The Horizon Balance rose to -12.04 from -12.27.",
+ "movers_note": "Self-Destruction -0.3, from Shirudo (-0.15), the Bridgetown call for a risk framework (-0.14) and fading earlier news (-0.05). Gatekeeper +0.2, from the Bridgetown call (+0.20) and DeepMind's quantum-algorithm agents (+0.04), partly offset by fading earlier news (-0.07). Conquerors -0.2, from fading earlier news (-0.12), the Bridgetown call (-0.07) and Shirudo (-0.04), partly offset by DeepMind's quantum work (+0.05).",
+ "coming_up": [
+  "Bridgetown Call to Action asks states to develop an AI Risk Management Framework within a year",
+  "Nvidia's independent-director probe of the reported foreign intelligence effort continues"
+ ]
+}
