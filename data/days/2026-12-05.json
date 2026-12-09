@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-05",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.56,
+  "benevolent_dictator": 21.54,
+  "egalitarian_utopia": 8.2,
+  "protector_god": 13.88,
+  "gatekeeper": 16.02,
+  "enslaved_god": 34.78,
+  "conquerors": 31.01,
+  "descendants": 21.83,
+  "zookeeper": 20.86,
+  "orwell_1984": 24.21,
+  "reversion": 12.12,
+  "self_destruction": 31.72
+ },
+ "deltas": {
+  "libertarian_utopia": -0.03,
+  "benevolent_dictator": 0.02,
+  "egalitarian_utopia": -0.01,
+  "protector_god": -0.02,
+  "gatekeeper": -0.02,
+  "enslaved_god": -0.03,
+  "conquerors": -0.11,
+  "descendants": -0.11,
+  "zookeeper": -0.14,
+  "orwell_1984": 0.03,
+  "reversion": 0.11,
+  "self_destruction": 0.15
+ },
+ "targets": {
+  "libertarian_utopia": 20.56,
+  "benevolent_dictator": 21.54,
+  "egalitarian_utopia": 8.2,
+  "protector_god": 13.88,
+  "gatekeeper": 16.02,
+  "enslaved_god": 34.78,
+  "conquerors": 31.01,
+  "descendants": 21.83,
+  "zookeeper": 20.86,
+  "orwell_1984": 24.21,
+  "reversion": 12.12,
+  "self_destruction": 31.72
+ },
+ "momentum_7d": {
+  "libertarian_utopia": 0.61,
+  "benevolent_dictator": 0.63,
+  "egalitarian_utopia": 0.34,
+  "protector_god": 0.9,
+  "gatekeeper": 0.8,
+  "enslaved_god": 0.45,
+  "conquerors": -0.99,
+  "descendants": -0.16,
+  "zookeeper": -0.87,
+  "orwell_1984": -0.02,
+  "reversion": 1.17,
+  "self_destruction": -0.21
+ },
+ "factors": {
+  "F1": 76.07,
+  "F2": 52.13,
+  "F3": 34.2,
+  "F4": 25.47,
+  "F5": 63.62,
+  "F6": 45.89,
+  "F7": 33.13,
+  "F8": 64.85,
+  "F9": 47.02,
+  "F10": 20.88
+ },
+ "factor_deltas": {
+  "F1": -0.14,
+  "F2": -0.03,
+  "F3": 0.1,
+  "F4": -0.02,
+  "F5": -0.01,
+  "F6": 0.0,
+  "F7": 0.01,
+  "F8": 0.17,
+  "F9": -0.04,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -10.91,
+  "families": {
+   "flourishing": 16.04,
+   "contained": 25.4,
+   "successors": 24.56,
+   "stalled": 22.68
+  },
+  "news_heat": 0.32,
+  "evidence": "medium",
+  "event_count": 1
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.02,
+  "benevolent_dictator": -0.03,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.09,
+  "gatekeeper": -0.08,
+  "enslaved_god": -0.08,
+  "conquerors": -0.09,
+  "descendants": -0.11,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "reversion": 0.02,
+  "self_destruction": -0.03
+ },
+ "summary": {
+  "headline": "Anthropic and OpenAI disclose AI-found weaknesses in some internet cryptography",
+  "body": "Anthropic and OpenAI said in a joint statement that their researchers separately found mathematical weaknesses in some internet cryptography while testing unreleased models. NIST's post-quantum standards are not affected, and both labs reported the findings to the US government and moved their own post-quantum migration up to the first half of 2027. That raised Catastrophic Risk by 0.21 and Alignment & Control by 0.10. Self-Destruction rose, while Zookeeper and Conquerors slipped as earlier news faded. Contained still leads. The Horizon Balance rose to -10.91 from -10.92.",
+  "movers_note": "Self-Destruction +0.1, from the cryptography statement (+0.19), partly offset by fading earlier news (-0.03). Zookeeper -0.1, from fading earlier news (-0.09) and the cryptography statement (-0.05). Conquerors -0.1, mostly from fading earlier news (-0.09) and the cryptography statement (-0.01).",
+  "coming_up": [
+   "Anthropic and OpenAI target their own post-quantum migration for the first half of 2027"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-05-01",
+   "title": "Anthropic and OpenAI jointly disclose AI-found weaknesses in some internet cryptography",
+   "summary": "In a joint statement, Anthropic and OpenAI said their researchers separately found mathematical weaknesses in some cryptography protecting the internet while testing unreleased models; NIST post-quantum standards are not affected. Both reported the findings to the US government, restricted internal access, and moved their own post-quantum migration up to H1 2027.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    },
+    {
+     "id": "F3",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "development",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Two frontier labs report unreleased models exposing flaws in deployed internet crypto (cyber risk up), handled via government-coordinated disclosure and restricted access (control up); a new step beyond the Dec 1 lattice-attack post, kept at T2 because the weaknesses are unspecified and unconfirmed by outsiders.",
+   "sources": [
+    "https://www.anthropic.com/news/joint-statement-cryptography"
+   ],
+   "points": 0.21,
+   "contribution": {
+    "libertarian_utopia": -0.05,
+    "benevolent_dictator": 0.05,
+    "egalitarian_utopia": -0.03,
+    "protector_god": 0.07,
+    "gatekeeper": 0.06,
+    "enslaved_god": 0.05,
+    "conquerors": -0.01,
+    "zookeeper": -0.05,
+    "reversion": 0.08,
+    "self_destruction": 0.19
+   },
+   "factor_effect": {
+    "F3": 0.1,
+    "F8": 0.21
+   }
+  }
+ ]
+}

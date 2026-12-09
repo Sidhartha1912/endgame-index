@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-02",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.75,
+  "benevolent_dictator": 21.38,
+  "egalitarian_utopia": 8.64,
+  "protector_god": 13.87,
+  "gatekeeper": 16.08,
+  "enslaved_god": 34.79,
+  "conquerors": 31.01,
+  "descendants": 21.87,
+  "zookeeper": 20.85,
+  "orwell_1984": 24.13,
+  "reversion": 11.74,
+  "self_destruction": 31.42
+ },
+ "deltas": {
+  "libertarian_utopia": 0.02,
+  "benevolent_dictator": 0.08,
+  "egalitarian_utopia": 0.04,
+  "protector_god": 0.31,
+  "gatekeeper": 0.24,
+  "enslaved_god": 0.29,
+  "conquerors": 0.08,
+  "descendants": 0.19,
+  "zookeeper": -0.01,
+  "orwell_1984": -0.1,
+  "reversion": 0.41,
+  "self_destruction": 0.28
+ },
+ "targets": {
+  "libertarian_utopia": 20.75,
+  "benevolent_dictator": 21.38,
+  "egalitarian_utopia": 8.64,
+  "protector_god": 13.87,
+  "gatekeeper": 16.08,
+  "enslaved_god": 34.79,
+  "conquerors": 31.01,
+  "descendants": 21.87,
+  "zookeeper": 20.85,
+  "orwell_1984": 24.13,
+  "reversion": 11.74,
+  "self_destruction": 31.42
+ },
+ "momentum_7d": {
+  "libertarian_utopia": 1.04,
+  "benevolent_dictator": 0.37,
+  "egalitarian_utopia": 0.89,
+  "protector_god": 0.67,
+  "gatekeeper": 0.31,
+  "enslaved_god": 0.22,
+  "conquerors": -1.34,
+  "descendants": -0.18,
+  "zookeeper": -1.2,
+  "orwell_1984": -0.27,
+  "reversion": 1.06,
+  "self_destruction": -0.41
+ },
+ "factors": {
+  "F1": 76.24,
+  "F2": 52.02,
+  "F3": 34.15,
+  "F4": 25.55,
+  "F5": 63.47,
+  "F6": 45.88,
+  "F7": 33.56,
+  "F8": 64.6,
+  "F9": 46.85,
+  "F10": 20.9
+ },
+ "factor_deltas": {
+  "F1": 0.35,
+  "F2": -0.03,
+  "F3": 0.25,
+  "F4": -0.05,
+  "F5": -0.1,
+  "F6": 0.07,
+  "F7": 0.01,
+  "F8": 0.32,
+  "F9": 0.5,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -10.69,
+  "families": {
+   "flourishing": 16.16,
+   "contained": 25.43,
+   "successors": 24.58,
+   "stalled": 22.43
+  },
+  "news_heat": 1.95,
+  "evidence": "medium",
+  "event_count": 8
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.02,
+  "benevolent_dictator": -0.03,
+  "egalitarian_utopia": 0.02,
+  "protector_god": -0.09,
+  "gatekeeper": -0.08,
+  "enslaved_god": -0.08,
+  "conquerors": -0.09,
+  "descendants": -0.1,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "reversion": 0.03,
+  "self_destruction": -0.03
+ },
+ "summary": {
+  "headline": "GPT-6.2 Astra solves UK AISI's hardest cyber range; EU nudification ban applies",
+  "body": "The UK AI Security Institute said OpenAI's GPT-6.2 Astra solved its hardest cyber range, Zero Energy, in all 12 runs with safeguards off, raising Capability Velocity by 0.40 and Catastrophic Risk by 0.25. The EU's AI Act ban on nudification apps and AI child-abuse generators began to apply, lifting Tech Backlash by 0.50 and Alignment & Control by 0.25. CISA and Microsoft reported more AI-assisted intrusions (Catastrophic Risk +0.04 and +0.07), and Rep. Gregory Meeks said Jensen Huang admitted under oath that some Nvidia chips reached China (Global Coordination -0.03). Bankrupt Character.AI moved to sell data from 21 million accounts as 42 attorneys general objected. Reversion, Protector God and Enslaved God rose. Contained still leads. The Horizon Balance rose to -10.69 from -10.74.",
+  "movers_note": "Reversion +0.4, mostly from the EU ban (+0.50), partly offset by the AISI cyber-range result (-0.14) and Gemini 4 Live (-0.05). Protector God +0.3, from the AISI result (+0.20) and the EU ban (+0.17), partly offset by fading earlier news (-0.09). Enslaved God +0.3, from the AISI result (+0.24) and the EU ban (+0.12), partly offset by fading earlier news (-0.08).",
+  "coming_up": [
+   "Feedback on the EU's draft guidelines for the nudification ban closes January 8, 2027",
+   "The UK Sovereign AI procurement programme's next round opens December 7"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-02-01",
+   "title": "UK AISI: GPT-6.2 Astra solves its hardest 'Zero Energy' cyber range in 12 of 12 runs",
+   "summary": "The UK AI Security Institute reported OpenAI's GPT-6.2 Astra solved its hardest cyber range in all 12 runs and GPT-6 Astra in 11 of 12, while GPT-5.6 Sol failed every run. Fastest solve took 5h18m at about $50 (median cost $168); tests ran with cyber safeguards disabled.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    },
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "UK",
+   "reason": "Independent government eval shows a clear jump in offensive cyber capability (F1 up) that raises cyber-attack risk (F8 up); clear step, not landmark.",
+   "sources": [
+    "https://www.aisi.gov.uk/work/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test"
+   ],
+   "points": 0.5,
+   "contribution": {
+    "libertarian_utopia": -0.12,
+    "egalitarian_utopia": -0.1,
+    "protector_god": 0.2,
+    "gatekeeper": 0.16,
+    "enslaved_god": 0.24,
+    "conquerors": 0.28,
+    "descendants": 0.24,
+    "zookeeper": 0.2,
+    "orwell_1984": -0.12,
+    "reversion": -0.14,
+    "self_destruction": 0.27
+   },
+   "factor_effect": {
+    "F1": 0.4,
+    "F8": 0.25
+   }
+  },
+  {
+   "id": "2026-12-02-02",
+   "title": "EU AI Act ban on nudification apps and AI CSAM generators starts to apply",
+   "summary": "From 2 Dec 2026 the AI Act prohibits AI systems that generate non-consensual sexually explicit content or CSAM, covering nudification apps, with fines up to EUR 35m or 7% of turnover. Draft guidelines are open for feedback until 8 Jan 2027.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    },
+    {
+     "id": "F3",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "EU",
+   "reason": "A binding EU-wide prohibition on a class of AI systems taking effect is a ban (F9 up) and an enforceable safety rule (F3 up); clear step.",
+   "sources": [
+    "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+   ],
+   "points": 0.5,
+   "contribution": {
+    "libertarian_utopia": 0.12,
+    "benevolent_dictator": 0.12,
+    "egalitarian_utopia": 0.12,
+    "protector_god": 0.17,
+    "gatekeeper": 0.15,
+    "enslaved_god": 0.12,
+    "conquerors": -0.17,
+    "zookeeper": -0.12,
+    "reversion": 0.5,
+    "self_destruction": -0.1
+   },
+   "factor_effect": {
+    "F3": 0.25,
+    "F9": 0.5
+   }
+  },
+  {
+   "id": "2026-12-02-03",
+   "title": "CISA says it is responding to numerous AI-driven intrusions at agencies and infrastructure",
+   "summary": "CISA said it has responded to numerous incidents across federal civilian agencies, state and local governments and critical infrastructure involving agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI. Reporting cites one Chinese-speaking operator behind at least 105 attacks compromising at least 27 companies.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Follow-on to the FBI Countershift launch scored Dec 1, but adds official confirmation of many real AI-framework intrusions on US government and infrastructure (F8 up); kept at T1 to avoid double counting.",
+   "sources": [
+    "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+    "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "libertarian_utopia": -0.02,
+    "egalitarian_utopia": -0.01,
+    "conquerors": 0.01,
+    "reversion": 0.01,
+    "self_destruction": 0.04
+   },
+   "factor_effect": {
+    "F8": 0.04
+   }
+  },
+  {
+   "id": "2026-12-02-04",
+   "title": "Microsoft ties AI-assisted ISP breach and seven similar intrusions to CyberStrikeAI",
+   "summary": "Microsoft reported an intrusion into an unnamed ISP's Linux systems linked to the CyberStrikeAI framework: web shells on three peer servers within 13 minutes and subscriber records queried about 7 minutes after the first command. It found seven similar intrusions (government, telecom, payments, rail and others) and said AI assisted parts but there was no evidence of full autonomy.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "Global",
+   "reason": "Confirmed AI-assisted intrusions against critical sectors raise cyber risk (F8 up); no full autonomy shown and reported via trade press, so T1.",
+   "sources": [
+    "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "https://bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "libertarian_utopia": -0.04,
+    "egalitarian_utopia": -0.03,
+    "conquerors": 0.02,
+    "reversion": 0.03,
+    "self_destruction": 0.08
+   },
+   "factor_effect": {
+    "F8": 0.07
+   }
+  },
+  {
+   "id": "2026-12-02-05",
+   "title": "Rep. Meeks: Huang admitted under oath that some Nvidia chips were diverted to China",
+   "summary": "Rep. Gregory Meeks said Jensen Huang acknowledged in an ~11-hour closed-door transcribed interview that some Nvidia chips reached China, reversing earlier denials. Huang said he did not know Megaspeed executive Alice Huang was a spy and denied national-security violations.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Development in the already-scored Nvidia chip-diversion story; congressional follow-up moves only F4, down as US-China chip leakage deepens the race and enforcement fight.",
+   "sources": [
+    "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+    "https://engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "gatekeeper": -0.02,
+    "orwell_1984": -0.01,
+    "self_destruction": 0.02
+   },
+   "factor_effect": {
+    "F4": -0.03
+   }
+  },
+  {
+   "id": "2026-12-02-06",
+   "title": "Bankrupt Character.AI moves to sell data of 21M US accounts for $10M; 42 AGs object",
+   "summary": "Character.AI is auctioning data from 21 million US accounts, including 2.1 million teens, covering conversations, IPs, location metadata and risk scores; the sole bidder offers $10m. North Carolina's AG and 41 other AGs filed an objection saying the buyer need not honour the privacy policy.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F6",
+     "dir": 1
+    },
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "Planned sale of intimate chatbot data to an anonymous buyer raises surveillance exposure (F6 up); the 42-AG legal objection is backlash (F9 up); sale not yet approved, so T1.",
+   "sources": [
+    "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "benevolent_dictator": 0.03,
+    "protector_god": -0.02,
+    "orwell_1984": 0.06,
+    "reversion": 0.04
+   },
+   "factor_effect": {
+    "F6": 0.07,
+    "F9": 0.04
+   }
+  },
+  {
+   "id": "2026-12-02-07",
+   "title": "Google releases Gemini 4 Live voice model and Live Translate for 70+ languages",
+   "summary": "Google launched the Gemini 4 Live real-time voice model with 0.39 s initial latency (vs over 1 s before) and Gemini 4 Live Translate for live speech translation in 70+ languages, available via the Live API, AI Studio and Google Translate.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Released model with incremental latency and translation gains (F1 up); company-reported figures and a product-level step, so T1.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ],
+   "points": 0.1,
+   "contribution": {
+    "protector_god": 0.04,
+    "gatekeeper": 0.03,
+    "enslaved_god": 0.05,
+    "conquerors": 0.04,
+    "descendants": 0.05,
+    "zookeeper": 0.04,
+    "orwell_1984": -0.03,
+    "reversion": -0.05
+   },
+   "factor_effect": {
+    "F1": 0.08
+   }
+  },
+  {
+   "id": "2026-12-02-08",
+   "title": "UK awards first Sovereign AI contracts: £3.1m Arondite MoD deal, £2m open-weight access",
+   "summary": "The UK named the first two winners of its £180m Sovereign AI R&D Procurement Programme: Arondite (£3.1m) for a harness letting the MoD swap AI models across systems including frontline, and Doubleword (£2m) for government access to open-weight models on UK sovereign infrastructure.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "UK",
+   "reason": "Small contracts that reduce state dependence on single frontier vendors and expand open-weight use (F5 down); national and modest, so T1.",
+   "sources": [
+    "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs"
+   ],
+   "points": 0.09,
+   "contribution": {
+    "libertarian_utopia": 0.05,
+    "benevolent_dictator": -0.04,
+    "egalitarian_utopia": 0.04,
+    "enslaved_god": -0.05,
+    "zookeeper": -0.04,
+    "orwell_1984": -0.04
+   },
+   "factor_effect": {
+    "F5": -0.09
+   }
+  }
+ ]
+}

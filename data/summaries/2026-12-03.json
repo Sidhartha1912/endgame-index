@@ -1,0 +1,9 @@
+{
+ "headline": "AI blamed for 28% of US job cuts in November, Challenger says",
+ "body": "Challenger, Gray & Christmas said employers cited AI for 20,992 of 75,321 announced US job cuts in November, about 28%, cutting Shared Prosperity by 0.46. Perplexity described an autonomous AI agent that spent two weeks probing its systems for cloud keys (Catastrophic Risk +0.04, AI Autonomy +0.02), and CNBC reported that Nvidia A800 chips trained a Chinese satellite AI linked to Iran's Revolutionary Guard (Catastrophic Risk +0.14). Berkeley's FrontierCS 2 found the best agent beat the authors' code on 28 of 48 tasks (Capability Velocity +0.14). Senator Bernie Sanders called AI a national emergency and urged a pause (Tech Backlash +0.14). Egalitarian Utopia fell, while Self-Destruction and Reversion rose. Contained still leads. The Horizon Balance fell to -10.87 from -10.69.",
+ "movers_note": "Egalitarian Utopia -0.4, mostly from the Challenger job-cuts report (-0.32), the CNBC chip report (-0.05) and the Cognition round (-0.03). Self-Destruction +0.2, mostly from the CNBC chip report (+0.18) and the Perplexity attack (+0.04). Reversion +0.1, from the Sanders speech (+0.14) and the CNBC chip report (+0.05), partly offset by FrontierCS 2 (-0.08).",
+ "coming_up": [
+  "Sanders plans to reintroduce his superintelligence ban bill next year",
+  "US and UK target post-quantum upgrades for large organisations by the start of 2031"
+ ]
+}

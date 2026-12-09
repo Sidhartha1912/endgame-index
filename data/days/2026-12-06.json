@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-06",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.58,
+  "benevolent_dictator": 21.52,
+  "egalitarian_utopia": 8.23,
+  "protector_god": 13.79,
+  "gatekeeper": 15.94,
+  "enslaved_god": 34.7,
+  "conquerors": 30.92,
+  "descendants": 21.72,
+  "zookeeper": 20.77,
+  "orwell_1984": 24.24,
+  "reversion": 12.14,
+  "self_destruction": 31.68
+ },
+ "deltas": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.03,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.09,
+  "gatekeeper": -0.08,
+  "enslaved_god": -0.08,
+  "conquerors": -0.09,
+  "descendants": -0.1,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "reversion": 0.02,
+  "self_destruction": -0.04
+ },
+ "targets": {
+  "libertarian_utopia": 20.58,
+  "benevolent_dictator": 21.52,
+  "egalitarian_utopia": 8.23,
+  "protector_god": 13.79,
+  "gatekeeper": 15.94,
+  "enslaved_god": 34.7,
+  "conquerors": 30.92,
+  "descendants": 21.72,
+  "zookeeper": 20.77,
+  "orwell_1984": 24.24,
+  "reversion": 12.14,
+  "self_destruction": 31.68
+ },
+ "momentum_7d": {
+  "libertarian_utopia": 0.55,
+  "benevolent_dictator": 0.57,
+  "egalitarian_utopia": 0.29,
+  "protector_god": 0.83,
+  "gatekeeper": 0.73,
+  "enslaved_god": 0.4,
+  "conquerors": -0.91,
+  "descendants": -0.15,
+  "zookeeper": -0.81,
+  "orwell_1984": -0.03,
+  "reversion": 0.85,
+  "self_destruction": -0.16
+ },
+ "factors": {
+  "F1": 75.94,
+  "F2": 52.09,
+  "F3": 34.2,
+  "F4": 25.45,
+  "F5": 63.61,
+  "F6": 45.89,
+  "F7": 33.14,
+  "F8": 64.81,
+  "F9": 46.98,
+  "F10": 20.88
+ },
+ "factor_deltas": {
+  "F1": -0.13,
+  "F2": -0.03,
+  "F3": -0.0,
+  "F4": -0.02,
+  "F5": -0.01,
+  "F6": 0.0,
+  "F7": 0.01,
+  "F8": -0.04,
+  "F9": -0.04,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -10.87,
+  "families": {
+   "flourishing": 16.03,
+   "contained": 25.32,
+   "successors": 24.47,
+   "stalled": 22.69
+  },
+  "news_heat": 0.0,
+  "evidence": "low",
+  "event_count": 0
+ },
+ "badges": [
+  "quiet_day"
+ ],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.03,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.09,
+  "gatekeeper": -0.08,
+  "enslaved_god": -0.08,
+  "conquerors": -0.09,
+  "descendants": -0.1,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "reversion": 0.02,
+  "self_destruction": -0.04
+ },
+ "summary": {
+  "headline": "Quiet Sunday with no qualifying AI events",
+  "body": "No events met the bar today. A Harvard study on low paid uptake of AI chatbots stays on watch because its direction for the index is unclear. With no new events, the endings drifted as earlier news faded, led by small falls in Descendants, Protector God and Conquerors. Contained still leads. The Horizon Balance rose to -10.87 from -10.91.",
+  "movers_note": "Descendants -0.1, from fading earlier news (-0.10). Protector God -0.1, from fading earlier news (-0.09). Conquerors -0.1, from fading earlier news (-0.09).",
+  "coming_up": []
+ },
+ "events": []
+}

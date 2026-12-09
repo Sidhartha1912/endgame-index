@@ -1,0 +1,202 @@
+[
+ {
+  "id": "2026-12-02-01",
+  "title": "UK AISI: GPT-6.2 Astra solves its hardest 'Zero Energy' cyber range in 12 of 12 runs",
+  "summary": "The UK AI Security Institute reported OpenAI's GPT-6.2 Astra solved its hardest cyber range in all 12 runs and GPT-6 Astra in 11 of 12, while GPT-5.6 Sol failed every run. Fastest solve took 5h18m at about $50 (median cost $168); tests ran with cyber safeguards disabled.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   },
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "UK",
+  "reason": "Independent government eval shows a clear jump in offensive cyber capability (F1 up) that raises cyber-attack risk (F8 up); clear step, not landmark.",
+  "sources": [
+   "https://www.aisi.gov.uk/work/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test"
+  ]
+ },
+ {
+  "id": "2026-12-02-02",
+  "title": "EU AI Act ban on nudification apps and AI CSAM generators starts to apply",
+  "summary": "From 2 Dec 2026 the AI Act prohibits AI systems that generate non-consensual sexually explicit content or CSAM, covering nudification apps, with fines up to EUR 35m or 7% of turnover. Draft guidelines are open for feedback until 8 Jan 2027.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   },
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "EU",
+  "reason": "A binding EU-wide prohibition on a class of AI systems taking effect is a ban (F9 up) and an enforceable safety rule (F3 up); clear step.",
+  "sources": [
+   "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+  ]
+ },
+ {
+  "id": "2026-12-02-03",
+  "title": "CISA says it is responding to numerous AI-driven intrusions at agencies and infrastructure",
+  "summary": "CISA said it has responded to numerous incidents across federal civilian agencies, state and local governments and critical infrastructure involving agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI. Reporting cites one Chinese-speaking operator behind at least 105 attacks compromising at least 27 companies.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Follow-on to the FBI Countershift launch scored Dec 1, but adds official confirmation of many real AI-framework intrusions on US government and infrastructure (F8 up); kept at T1 to avoid double counting.",
+  "sources": [
+   "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+   "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/"
+  ]
+ },
+ {
+  "id": "2026-12-02-04",
+  "title": "Microsoft ties AI-assisted ISP breach and seven similar intrusions to CyberStrikeAI",
+  "summary": "Microsoft reported an intrusion into an unnamed ISP's Linux systems linked to the CyberStrikeAI framework: web shells on three peer servers within 13 minutes and subscriber records queried about 7 minutes after the first command. It found seven similar intrusions (government, telecom, payments, rail and others) and said AI assisted parts but there was no evidence of full autonomy.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "Confirmed AI-assisted intrusions against critical sectors raise cyber risk (F8 up); no full autonomy shown and reported via trade press, so T1.",
+  "sources": [
+   "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "https://bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data"
+  ]
+ },
+ {
+  "id": "2026-12-02-05",
+  "title": "Rep. Meeks: Huang admitted under oath that some Nvidia chips were diverted to China",
+  "summary": "Rep. Gregory Meeks said Jensen Huang acknowledged in an ~11-hour closed-door transcribed interview that some Nvidia chips reached China, reversing earlier denials. Huang said he did not know Megaspeed executive Alice Huang was a spy and denied national-security violations.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Development in the already-scored Nvidia chip-diversion story; congressional follow-up moves only F4, down as US-China chip leakage deepens the race and enforcement fight.",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+   "https://engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/"
+  ]
+ },
+ {
+  "id": "2026-12-02-06",
+  "title": "Bankrupt Character.AI moves to sell data of 21M US accounts for $10M; 42 AGs object",
+  "summary": "Character.AI is auctioning data from 21 million US accounts, including 2.1 million teens, covering conversations, IPs, location metadata and risk scores; the sole bidder offers $10m. North Carolina's AG and 41 other AGs filed an objection saying the buyer need not honour the privacy policy.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": 1
+   },
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Planned sale of intimate chatbot data to an anonymous buyer raises surveillance exposure (F6 up); the 42-AG legal objection is backlash (F9 up); sale not yet approved, so T1.",
+  "sources": [
+   "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder"
+  ]
+ },
+ {
+  "id": "2026-12-02-07",
+  "title": "Google releases Gemini 4 Live voice model and Live Translate for 70+ languages",
+  "summary": "Google launched the Gemini 4 Live real-time voice model with 0.39 s initial latency (vs over 1 s before) and Gemini 4 Live Translate for live speech translation in 70+ languages, available via the Live API, AI Studio and Google Translate.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Released model with incremental latency and translation gains (F1 up); company-reported figures and a product-level step, so T1.",
+  "sources": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  ]
+ },
+ {
+  "id": "2026-12-02-08",
+  "title": "UK awards first Sovereign AI contracts: £3.1m Arondite MoD deal, £2m open-weight access",
+  "summary": "The UK named the first two winners of its £180m Sovereign AI R&D Procurement Programme: Arondite (£3.1m) for a harness letting the MoD swap AI models across systems including frontline, and Doubleword (£2m) for government access to open-weight models on UK sovereign infrastructure.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "UK",
+  "reason": "Small contracts that reduce state dependence on single frontier vendors and expand open-weight use (F5 down); national and modest, so T1.",
+  "sources": [
+   "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs"
+  ]
+ }
+]

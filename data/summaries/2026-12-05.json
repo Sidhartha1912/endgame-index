@@ -1,0 +1,8 @@
+{
+ "headline": "Anthropic and OpenAI disclose AI-found weaknesses in some internet cryptography",
+ "body": "Anthropic and OpenAI said in a joint statement that their researchers separately found mathematical weaknesses in some internet cryptography while testing unreleased models. NIST's post-quantum standards are not affected, and both labs reported the findings to the US government and moved their own post-quantum migration up to the first half of 2027. That raised Catastrophic Risk by 0.21 and Alignment & Control by 0.10. Self-Destruction rose, while Zookeeper and Conquerors slipped as earlier news faded. Contained still leads. The Horizon Balance rose to -10.91 from -10.92.",
+ "movers_note": "Self-Destruction +0.1, from the cryptography statement (+0.19), partly offset by fading earlier news (-0.03). Zookeeper -0.1, from fading earlier news (-0.09) and the cryptography statement (-0.05). Conquerors -0.1, mostly from fading earlier news (-0.09) and the cryptography statement (-0.01).",
+ "coming_up": [
+  "Anthropic and OpenAI target their own post-quantum migration for the first half of 2027"
+ ]
+}

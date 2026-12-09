@@ -1,0 +1,29 @@
+[
+ {
+  "id": "2026-12-05-01",
+  "title": "Anthropic and OpenAI jointly disclose AI-found weaknesses in some internet cryptography",
+  "summary": "In a joint statement, Anthropic and OpenAI said their researchers separately found mathematical weaknesses in some cryptography protecting the internet while testing unreleased models; NIST post-quantum standards are not affected. Both reported the findings to the US government, restricted internal access, and moved their own post-quantum migration up to H1 2027.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   },
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Two frontier labs report unreleased models exposing flaws in deployed internet crypto (cyber risk up), handled via government-coordinated disclosure and restricted access (control up); a new step beyond the Dec 1 lattice-attack post, kept at T2 because the weaknesses are unspecified and unconfirmed by outsiders.",
+  "sources": [
+   "https://www.anthropic.com/news/joint-statement-cryptography"
+  ]
+ }
+]

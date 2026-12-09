@@ -1,0 +1,98 @@
+[
+ {
+  "id": "2026-12-07-01",
+  "title": "CBS: Nvidia's 2020 Beijing deal tied Mellanox approval to chip supply for state firms",
+  "summary": "CBS, citing Chinese regulatory filings, reports Nvidia agreed with Beijing in 2020, as a condition for clearing its $6.9B Mellanox deal, to supply chips to Chinese state-controlled firms. The documents reference an $18m Shanghai server deal and name Hangjin Technology and DeepSeek.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "Global",
+  "reason": "Follow-up to the much-scored Nvidia/China chip story, so it can only move F4. Document-based report deepens US-China chip friction; a revelation about past conduct, so T1.",
+  "sources": [
+   "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
+  ]
+ },
+ {
+  "id": "2026-12-07-02",
+  "title": "Anthropic RCT: Claude Code lifted project starts 14%; paper output gain not significant",
+  "summary": "In an Anthropic randomised trial of 960 quantitative social scientists, the 400 given Claude Code started 14% more empirical projects. The ~4% lift in paper submissions was not statistically significant, and quality did not differ (+0.02 SD).",
+  "category": "economy",
+  "factors": [
+   {
+    "id": "F7",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Controlled evidence that AI added to workers' output without replacing them, but the gain was small, not significant for papers, and measured by the vendor itself: T1. Not F1, because it is not an independent benchmark.",
+  "sources": [
+   "https://www.anthropic.com/research/social-science-rct"
+  ]
+ },
+ {
+  "id": "2026-12-07-03",
+  "title": "New Hampshire DOJ reviews Apple Watch always-listening AI features",
+  "summary": "New Hampshire's DOJ Data Privacy Unit is reviewing Apple Watch Live Rewind (transcribes the last 15 s) and Siri Recap (all-day AI summaries that capture nearby conversations) and has contacted Apple. The Illinois AG's office is also looking at the features, which are in beta on Series 12/Ultra 4.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   },
+   {
+    "id": "F6",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "State regulators pushing back on ambient AI recording raises backlash and leans toward privacy protection. Only a review so far (no action), with a trade-press source: T1.",
+  "sources": [
+   "https://404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features"
+  ]
+ },
+ {
+  "id": "2026-12-07-04",
+  "title": "Meta drops NDA requirements for officials on its data-center projects",
+  "summary": "Meta said state and local officials no longer need to sign NDAs for its data center projects and began terminating active NDAs. It is the third firm to do so, after Amazon and Microsoft, amid a congressional probe of NDAs tied to its $50B Richland Parish, Louisiana deal.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "A concession to community and congressional pressure over secretive AI data-center deals shows backlash having effect. A policy change at one firm: T1.",
+  "sources": [
+   "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"
+  ]
+ }
+]

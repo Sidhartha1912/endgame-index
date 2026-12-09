@@ -1,0 +1,179 @@
+[
+ {
+  "id": "2026-12-03-01",
+  "title": "Challenger: AI cited for 20,992 of 75,321 US job cuts in November, about 28%",
+  "summary": "Challenger, Gray & Christmas counted 75,321 announced US job cuts in November, up 71% from October; employers attributed 20,992 (~28%) to AI versus 1,265 in October. Year to date AI accounts for 142,393 of 692,510 cuts (~21%).",
+  "category": "economy",
+  "factors": [
+   {
+    "id": "F7",
+    "dir": -1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Reported layoffs attributed to AI jumped ~16x month on month to over a quarter of all cuts; clear labour-displacement step lowering F7.",
+  "sources": [
+   "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+   "https://news.bgov.com/daily-labor-report/us-companies-announce-most-november-job-cuts-in-four-years"
+  ]
+ },
+ {
+  "id": "2026-12-03-02",
+  "title": "Perplexity says an autonomous AI agent probed its systems for two weeks for Bedrock keys",
+  "summary": "Perplexity's postmortem says an autonomous agent attacked from late October for about two weeks, peaking at ~48,000 requests in 13 minutes against ~28,000 potential endpoints, seeking AWS Bedrock credentials; it says controls blocked it with no access to internal services or customer data. The activity was linked to the open-source Cairn pentest tool.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   },
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Confirmed new incident of an autonomous AI agent running a sustained intrusion attempt (F8 up, F2 up); blocked with no breach, so small step.",
+  "sources": [
+   "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+  ]
+ },
+ {
+  "id": "2026-12-03-03",
+  "title": "Berkeley FrontierCS 2: best agent beats authors' code on 28 of 48 CS-paper tasks",
+  "summary": "UC Berkeley BAIR's FrontierCS 2 removes the key contribution from 48 published CS papers and gives agents 5 hours to beat the authors' code. Claude Opus 5.5 passed 28/48 (58%), highest of 20 models, with Gemini 4 Carbon/Argon at 26 and Claude Sonnet 5.5 at 24; Capabilities Index 51.3/51.0/50.7 is a statistical tie.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   },
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Independent benchmark shows agents autonomously reproducing and improving on published research in most tasks (F1 up, F2 up); new benchmark with no trend yet, so T1.",
+  "sources": [
+   "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+  ]
+ },
+ {
+  "id": "2026-12-03-04",
+  "title": "CNBC: Nvidia A800 chips trained Chinese satellite AI linked to IRGC targeting",
+  "summary": "CNBC reported that 16 Nvidia A800 chips trained CGEarthEye, the image-analysis model of US-sanctioned Chang Guang Satellite Technology, whose TEE-01B satellite the IRGC agreed in Sept 2024 to pay ~$36.6m to control and used to photograph US bases. Nvidia said it has not sold the chip since 2023 and its sales complied with rules.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   },
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "Original reporting ties US AI chips to military targeting AI used by Iran (F8 up) and shows export-control leakage across rival blocs (F4 down); single report, past sales, so T1.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+  ]
+ },
+ {
+  "id": "2026-12-03-05",
+  "title": "Sanders calls AI a 'national emergency' in Senate speech, urges pause on advanced AI",
+  "summary": "Sen. Bernie Sanders used a Senate floor speech to call AI a national emergency, urge a pause on advanced AI and a ban on superintelligence, citing the Ban Artificial Superintelligence Act he plans to reintroduce next year. Only the president can declare an emergency and no vote followed.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Prominent senator calling for a pause and superintelligence ban adds to political backlash (F9 up); words only, no vote, so T1 signal.",
+  "sources": [
+   "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/",
+   "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action"
+  ]
+ },
+ {
+  "id": "2026-12-03-06",
+  "title": "NSA, CISA and ONCD urge fast post-quantum upgrade; major AI firms back the call",
+  "summary": "NSA, ONCD and CISA urged organisations to adopt quantum-resistant encryption, with a shared US/UK goal for large high-value organisations to upgrade by the start of 2031; OpenAI, Anthropic, Google, Amazon, Apple and Microsoft backed the call and Cloudflare moved its own deadline from 2029 to 2027.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Follow-up to the already-scored AI-found crypto weaknesses (Dec 1), so per no-echo rule only F4: joint US/UK goal plus government-industry alignment; a call, not a mandate.",
+  "sources": [
+   "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/03/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount"
+  ]
+ },
+ {
+  "id": "2026-12-03-07",
+  "title": "Cognition raises more than $3B at a $78B valuation",
+  "summary": "Cognition, maker of the Devin coding agent, closed a round of more than $3B at a $78B valuation led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir, and says its revenue run-rate rose from about $900m to over $1.4b.",
+  "category": "economy",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Money-only news: large capital concentration in a leading AI-agent firm (F5 up); funding never moves F1.",
+  "sources": [
+   "https://cognition.com/blog/cognition-at-78b",
+   "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round"
+  ]
+ }
+]

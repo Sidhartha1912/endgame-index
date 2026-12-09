@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-03",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.65,
+  "benevolent_dictator": 21.45,
+  "egalitarian_utopia": 8.25,
+  "protector_god": 13.9,
+  "gatekeeper": 16.06,
+  "enslaved_god": 34.81,
+  "conquerors": 31.08,
+  "descendants": 21.91,
+  "zookeeper": 20.91,
+  "orwell_1984": 24.14,
+  "reversion": 11.9,
+  "self_destruction": 31.59
+ },
+ "deltas": {
+  "libertarian_utopia": -0.11,
+  "benevolent_dictator": 0.07,
+  "egalitarian_utopia": -0.39,
+  "protector_god": 0.03,
+  "gatekeeper": -0.01,
+  "enslaved_god": 0.01,
+  "conquerors": 0.07,
+  "descendants": 0.04,
+  "zookeeper": 0.07,
+  "orwell_1984": 0.01,
+  "reversion": 0.15,
+  "self_destruction": 0.17
+ },
+ "targets": {
+  "libertarian_utopia": 20.65,
+  "benevolent_dictator": 21.45,
+  "egalitarian_utopia": 8.25,
+  "protector_god": 13.9,
+  "gatekeeper": 16.06,
+  "enslaved_god": 34.81,
+  "conquerors": 31.08,
+  "descendants": 21.91,
+  "zookeeper": 20.91,
+  "orwell_1984": 24.14,
+  "reversion": 11.9,
+  "self_destruction": 31.59
+ },
+ "momentum_7d": {
+  "libertarian_utopia": 0.77,
+  "benevolent_dictator": 0.49,
+  "egalitarian_utopia": 0.46,
+  "protector_god": 0.77,
+  "gatekeeper": 0.66,
+  "enslaved_god": 0.32,
+  "conquerors": -1.15,
+  "descendants": -0.29,
+  "zookeeper": -1.02,
+  "orwell_1984": -0.06,
+  "reversion": 1.03,
+  "self_destruction": -0.41
+ },
+ "factors": {
+  "F1": 76.23,
+  "F2": 52.09,
+  "F3": 34.14,
+  "F4": 25.51,
+  "F5": 63.54,
+  "F6": 45.88,
+  "F7": 33.11,
+  "F8": 64.73,
+  "F9": 46.95,
+  "F10": 20.89
+ },
+ "factor_deltas": {
+  "F1": -0.0,
+  "F2": 0.07,
+  "F3": -0.0,
+  "F4": -0.04,
+  "F5": 0.06,
+  "F6": 0.0,
+  "F7": -0.45,
+  "F8": 0.13,
+  "F9": 0.1,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -10.87,
+  "families": {
+   "flourishing": 16.06,
+   "contained": 25.44,
+   "successors": 24.64,
+   "stalled": 22.54
+  },
+  "news_heat": 1.22,
+  "evidence": "medium",
+  "event_count": 7
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.02,
+  "benevolent_dictator": -0.03,
+  "egalitarian_utopia": 0.02,
+  "protector_god": -0.09,
+  "gatekeeper": -0.08,
+  "enslaved_god": -0.08,
+  "conquerors": -0.1,
+  "descendants": -0.11,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "reversion": 0.03,
+  "self_destruction": -0.04
+ },
+ "summary": {
+  "headline": "AI blamed for 28% of US job cuts in November, Challenger says",
+  "body": "Challenger, Gray & Christmas said employers cited AI for 20,992 of 75,321 announced US job cuts in November, about 28%, cutting Shared Prosperity by 0.46. Perplexity described an autonomous AI agent that spent two weeks probing its systems for cloud keys (Catastrophic Risk +0.04, AI Autonomy +0.02), and CNBC reported that Nvidia A800 chips trained a Chinese satellite AI linked to Iran's Revolutionary Guard (Catastrophic Risk +0.14). Berkeley's FrontierCS 2 found the best agent beat the authors' code on 28 of 48 tasks (Capability Velocity +0.14). Senator Bernie Sanders called AI a national emergency and urged a pause (Tech Backlash +0.14). Egalitarian Utopia fell, while Self-Destruction and Reversion rose. Contained still leads. The Horizon Balance fell to -10.87 from -10.69.",
+  "movers_note": "Egalitarian Utopia -0.4, mostly from the Challenger job-cuts report (-0.32), the CNBC chip report (-0.05) and the Cognition round (-0.03). Self-Destruction +0.2, mostly from the CNBC chip report (+0.18) and the Perplexity attack (+0.04). Reversion +0.1, from the Sanders speech (+0.14) and the CNBC chip report (+0.05), partly offset by FrontierCS 2 (-0.08).",
+  "coming_up": [
+   "Sanders plans to reintroduce his superintelligence ban bill next year",
+   "US and UK target post-quantum upgrades for large organisations by the start of 2031"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-03-01",
+   "title": "Challenger: AI cited for 20,992 of 75,321 US job cuts in November, about 28%",
+   "summary": "Challenger, Gray & Christmas counted 75,321 announced US job cuts in November, up 71% from October; employers attributed 20,992 (~28%) to AI versus 1,265 in October. Year to date AI accounts for 142,393 of 692,510 cuts (~21%).",
+   "category": "economy",
+   "factors": [
+    {
+     "id": "F7",
+     "dir": -1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Reported layoffs attributed to AI jumped ~16x month on month to over a quarter of all cuts; clear labour-displacement step lowering F7.",
+   "sources": [
+    "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+    "https://news.bgov.com/daily-labor-report/us-companies-announce-most-november-job-cuts-in-four-years"
+   ],
+   "points": 0.46,
+   "contribution": {
+    "egalitarian_utopia": -0.32
+   },
+   "factor_effect": {
+    "F7": -0.46
+   }
+  },
+  {
+   "id": "2026-12-03-02",
+   "title": "Perplexity says an autonomous AI agent probed its systems for two weeks for Bedrock keys",
+   "summary": "Perplexity's postmortem says an autonomous agent attacked from late October for about two weeks, peaking at ~48,000 requests in 13 minutes against ~28,000 potential endpoints, seeking AWS Bedrock credentials; it says controls blocked it with no access to internal services or customer data. The activity was linked to the open-source Cairn pentest tool.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    },
+    {
+     "id": "F2",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "Confirmed new incident of an autonomous AI agent running a sustained intrusion attempt (F8 up, F2 up); blocked with no breach, so small step.",
+   "sources": [
+    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "libertarian_utopia": -0.02,
+    "benevolent_dictator": 0.01,
+    "egalitarian_utopia": -0.01,
+    "protector_god": 0.01,
+    "gatekeeper": 0.01,
+    "enslaved_god": -0.01,
+    "conquerors": 0.02,
+    "descendants": 0.01,
+    "zookeeper": 0.01,
+    "reversion": 0.01,
+    "self_destruction": 0.04
+   },
+   "factor_effect": {
+    "F2": 0.02,
+    "F8": 0.04
+   }
+  },
+  {
+   "id": "2026-12-03-03",
+   "title": "Berkeley FrontierCS 2: best agent beats authors' code on 28 of 48 CS-paper tasks",
+   "summary": "UC Berkeley BAIR's FrontierCS 2 removes the key contribution from 48 published CS papers and gives agents 5 hours to beat the authors' code. Claude Opus 5.5 passed 28/48 (58%), highest of 20 models, with Gemini 4 Carbon/Argon at 26 and Claude Sonnet 5.5 at 24; Capabilities Index 51.3/51.0/50.7 is a statistical tie.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    },
+    {
+     "id": "F2",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Independent benchmark shows agents autonomously reproducing and improving on published research in most tasks (F1 up, F2 up); new benchmark with no trend yet, so T1.",
+   "sources": [
+    "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+   ],
+   "points": 0.17,
+   "contribution": {
+    "benevolent_dictator": 0.05,
+    "protector_god": 0.11,
+    "gatekeeper": 0.08,
+    "enslaved_god": 0.06,
+    "conquerors": 0.11,
+    "descendants": 0.13,
+    "zookeeper": 0.12,
+    "orwell_1984": -0.04,
+    "reversion": -0.08
+   },
+   "factor_effect": {
+    "F1": 0.14,
+    "F2": 0.09
+   }
+  },
+  {
+   "id": "2026-12-03-04",
+   "title": "CNBC: Nvidia A800 chips trained Chinese satellite AI linked to IRGC targeting",
+   "summary": "CNBC reported that 16 Nvidia A800 chips trained CGEarthEye, the image-analysis model of US-sanctioned Chang Guang Satellite Technology, whose TEE-01B satellite the IRGC agreed in Sept 2024 to pay ~$36.6m to control and used to photograph US bases. Nvidia said it has not sold the chip since 2023 and its sales complied with rules.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    },
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "Global",
+   "reason": "Original reporting ties US AI chips to military targeting AI used by Iran (F8 up) and shows export-control leakage across rival blocs (F4 down); single report, past sales, so T1.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "libertarian_utopia": -0.07,
+    "egalitarian_utopia": -0.05,
+    "gatekeeper": -0.04,
+    "conquerors": 0.04,
+    "orwell_1984": -0.02,
+    "reversion": 0.05,
+    "self_destruction": 0.18
+   },
+   "factor_effect": {
+    "F4": -0.06,
+    "F8": 0.14
+   }
+  },
+  {
+   "id": "2026-12-03-05",
+   "title": "Sanders calls AI a 'national emergency' in Senate speech, urges pause on advanced AI",
+   "summary": "Sen. Bernie Sanders used a Senate floor speech to call AI a national emergency, urge a pause on advanced AI and a ban on superintelligence, citing the Ban Artificial Superintelligence Act he plans to reintroduce next year. Only the president can declare an emergency and no vote followed.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Prominent senator calling for a pause and superintelligence ban adds to political backlash (F9 up); words only, no vote, so T1 signal.",
+   "sources": [
+    "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/",
+    "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "reversion": 0.14
+   },
+   "factor_effect": {
+    "F9": 0.14
+   }
+  },
+  {
+   "id": "2026-12-03-06",
+   "title": "NSA, CISA and ONCD urge fast post-quantum upgrade; major AI firms back the call",
+   "summary": "NSA, ONCD and CISA urged organisations to adopt quantum-resistant encryption, with a shared US/UK goal for large high-value organisations to upgrade by the start of 2031; OpenAI, Anthropic, Google, Amazon, Apple and Microsoft backed the call and Cloudflare moved its own deadline from 2029 to 2027.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Follow-up to the already-scored AI-found crypto weaknesses (Dec 1), so per no-echo rule only F4: joint US/UK goal plus government-industry alignment; a call, not a mandate.",
+   "sources": [
+    "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/03/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "gatekeeper": 0.02,
+    "orwell_1984": 0.01,
+    "self_destruction": -0.02
+   },
+   "factor_effect": {
+    "F4": 0.04
+   }
+  },
+  {
+   "id": "2026-12-03-07",
+   "title": "Cognition raises more than $3B at a $78B valuation",
+   "summary": "Cognition, maker of the Devin coding agent, closed a round of more than $3B at a $78B valuation led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir, and says its revenue run-rate rose from about $900m to over $1.4b.",
+   "category": "economy",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "Money-only news: large capital concentration in a leading AI-agent firm (F5 up); funding never moves F1.",
+   "sources": [
+    "https://cognition.com/blog/cognition-at-78b",
+    "https://www.thestar.com.my/tech/tech-news/2026/12/04/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "libertarian_utopia": -0.04,
+    "benevolent_dictator": 0.04,
+    "egalitarian_utopia": -0.03,
+    "enslaved_god": 0.04,
+    "zookeeper": 0.03,
+    "orwell_1984": 0.03
+   },
+   "factor_effect": {
+    "F5": 0.07
+   }
+  }
+ ]
+}

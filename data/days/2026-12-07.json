@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-07",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.61,
+  "benevolent_dictator": 21.47,
+  "egalitarian_utopia": 8.4,
+  "protector_god": 13.72,
+  "gatekeeper": 15.82,
+  "enslaved_god": 34.62,
+  "conquerors": 30.82,
+  "descendants": 21.62,
+  "zookeeper": 20.68,
+  "orwell_1984": 24.2,
+  "reversion": 12.4,
+  "self_destruction": 31.68
+ },
+ "deltas": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.05,
+  "egalitarian_utopia": 0.17,
+  "protector_god": -0.07,
+  "gatekeeper": -0.12,
+  "enslaved_god": -0.08,
+  "conquerors": -0.09,
+  "descendants": -0.1,
+  "zookeeper": -0.09,
+  "orwell_1984": -0.04,
+  "reversion": 0.26,
+  "self_destruction": -0.01
+ },
+ "targets": {
+  "libertarian_utopia": 20.61,
+  "benevolent_dictator": 21.47,
+  "egalitarian_utopia": 8.4,
+  "protector_god": 13.72,
+  "gatekeeper": 15.82,
+  "enslaved_god": 34.62,
+  "conquerors": 30.82,
+  "descendants": 21.62,
+  "zookeeper": 20.68,
+  "orwell_1984": 24.2,
+  "reversion": 12.4,
+  "self_destruction": 31.68
+ },
+ "momentum_7d": {
+  "libertarian_utopia": 0.24,
+  "benevolent_dictator": 0.44,
+  "egalitarian_utopia": 0.15,
+  "protector_god": 0.6,
+  "gatekeeper": 0.55,
+  "enslaved_god": 0.47,
+  "conquerors": -0.5,
+  "descendants": -0.03,
+  "zookeeper": -0.43,
+  "orwell_1984": 0.04,
+  "reversion": 0.91,
+  "self_destruction": 0.03
+ },
+ "factors": {
+  "F1": 75.8,
+  "F2": 52.06,
+  "F3": 34.2,
+  "F4": 25.37,
+  "F5": 63.6,
+  "F6": 45.84,
+  "F7": 33.36,
+  "F8": 64.77,
+  "F9": 47.17,
+  "F10": 20.88
+ },
+ "factor_deltas": {
+  "F1": -0.13,
+  "F2": -0.03,
+  "F3": -0.0,
+  "F4": -0.08,
+  "F5": -0.01,
+  "F6": -0.04,
+  "F7": 0.22,
+  "F8": -0.04,
+  "F9": 0.19,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -10.8,
+  "families": {
+   "flourishing": 16.05,
+   "contained": 25.22,
+   "successors": 24.37,
+   "stalled": 22.76
+  },
+  "news_heat": 0.56,
+  "evidence": "low",
+  "event_count": 4
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.03,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.08,
+  "gatekeeper": -0.08,
+  "enslaved_god": -0.08,
+  "conquerors": -0.09,
+  "descendants": -0.1,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "reversion": 0.02,
+  "self_destruction": -0.04
+ },
+ "summary": {
+  "headline": "Anthropic trial finds modest research gains; Meta drops data-centre NDAs",
+  "body": "An Anthropic randomised trial found social scientists with Claude Code started 14% more empirical projects, with no significant gain in papers (Shared Prosperity +0.21). Meta said officials no longer need to sign NDAs for its data-centre projects, following Amazon and Microsoft (Tech Backlash +0.14). New Hampshire's justice department is reviewing Apple Watch's always-listening AI features (Tech Backlash +0.09, Surveillance & Control -0.04). CBS reported that Nvidia's 2020 deal with Beijing tied chip supply to its Mellanox approval (Global Coordination -0.06). Reports that the NSA asked labs to pause AI cryptography research stay on watch. Reversion and Egalitarian Utopia rose, while Gatekeeper fell. Contained still leads. The Horizon Balance rose to -10.80 from -10.87.",
+  "movers_note": "Reversion +0.3, from Meta's NDA decision (+0.14) and the Apple Watch review (+0.09), plus fading earlier news (+0.02). Egalitarian Utopia +0.2, mostly from Anthropic's trial (+0.15) and fading earlier news (+0.03). Gatekeeper -0.1, from fading earlier news (-0.08) and the CBS Nvidia report (-0.04).",
+  "coming_up": []
+ },
+ "events": [
+  {
+   "id": "2026-12-07-01",
+   "title": "CBS: Nvidia's 2020 Beijing deal tied Mellanox approval to chip supply for state firms",
+   "summary": "CBS, citing Chinese regulatory filings, reports Nvidia agreed with Beijing in 2020, as a condition for clearing its $6.9B Mellanox deal, to supply chips to Chinese state-controlled firms. The documents reference an $18m Shanghai server deal and name Hangjin Technology and DeepSeek.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "signal",
+   "region": "Global",
+   "reason": "Follow-up to the much-scored Nvidia/China chip story, so it can only move F4. Document-based report deepens US-China chip friction; a revelation about past conduct, so T1.",
+   "sources": [
+    "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "gatekeeper": -0.04,
+    "orwell_1984": -0.02,
+    "self_destruction": 0.03
+   },
+   "factor_effect": {
+    "F4": -0.06
+   }
+  },
+  {
+   "id": "2026-12-07-02",
+   "title": "Anthropic RCT: Claude Code lifted project starts 14%; paper output gain not significant",
+   "summary": "In an Anthropic randomised trial of 960 quantitative social scientists, the 400 given Claude Code started 14% more empirical projects. The ~4% lift in paper submissions was not statistically significant, and quality did not differ (+0.02 SD).",
+   "category": "economy",
+   "factors": [
+    {
+     "id": "F7",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Controlled evidence that AI added to workers' output without replacing them, but the gain was small, not significant for papers, and measured by the vendor itself: T1. Not F1, because it is not an independent benchmark.",
+   "sources": [
+    "https://www.anthropic.com/research/social-science-rct"
+   ],
+   "points": 0.21,
+   "contribution": {
+    "egalitarian_utopia": 0.15
+   },
+   "factor_effect": {
+    "F7": 0.21
+   }
+  },
+  {
+   "id": "2026-12-07-03",
+   "title": "New Hampshire DOJ reviews Apple Watch always-listening AI features",
+   "summary": "New Hampshire's DOJ Data Privacy Unit is reviewing Apple Watch Live Rewind (transcribes the last 15 s) and Siri Recap (all-day AI summaries that capture nearby conversations) and has contacted Apple. The Illinois AG's office is also looking at the features, which are in beta on Series 12/Ultra 4.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    },
+    {
+     "id": "F6",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "US",
+   "reason": "State regulators pushing back on ambient AI recording raises backlash and leans toward privacy protection. Only a review so far (no action), with a trade-press source: T1.",
+   "sources": [
+    "https://404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features"
+   ],
+   "points": 0.09,
+   "contribution": {
+    "benevolent_dictator": -0.02,
+    "protector_god": 0.01,
+    "orwell_1984": -0.04,
+    "reversion": 0.09
+   },
+   "factor_effect": {
+    "F6": -0.04,
+    "F9": 0.09
+   }
+  },
+  {
+   "id": "2026-12-07-04",
+   "title": "Meta drops NDA requirements for officials on its data-center projects",
+   "summary": "Meta said state and local officials no longer need to sign NDAs for its data center projects and began terminating active NDAs. It is the third firm to do so, after Amazon and Microsoft, amid a congressional probe of NDAs tied to its $50B Richland Parish, Louisiana deal.",
+   "category": "society",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "A concession to community and congressional pressure over secretive AI data-center deals shows backlash having effect. A policy change at one firm: T1.",
+   "sources": [
+    "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "reversion": 0.14
+   },
+   "factor_effect": {
+    "F9": 0.14
+   }
+  }
+ ]
+}
