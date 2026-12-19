@@ -1,0 +1,176 @@
+[
+ {
+  "id": "2026-12-10-01",
+  "title": "Group-IB: AI-agent intrusions hit 54 financial firms since August, up from one in H1",
+  "summary": "Group-IB counts AI-agent-driven intrusions at 54 financial organisations from August to early December 2026, versus one in the first half. At one unnamed South American lender an operator using the ARTEX and CyberStrikeAI frameworks spent over 54 hours inside systems holding 15.6M records; full exfiltration is not established.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   },
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "New victims of the already-tracked CyberStrikeAI/ARTEX family (new incidents, not the Dec 2 ones) and a sharp rise in agent-run intrusions; vendor count via trade press, so T1.",
+  "sources": [
+   "https://www.ibtimes.co.uk/ai-cyberattacks-financial-records-lender-breach-1838050",
+   "https://www.explainx.ai/blog/group-ib-heist-on-autopilot-ai-agents-54-financial-firms-15-6-million-records-december-2026"
+  ]
+ },
+ {
+  "id": "2026-12-10-02",
+  "title": "FLI Safety Index: Anthropic C, OpenAI and DeepMind D+; none above D- on existential safety",
+  "summary": "The Future of Life Institute's Winter 2026 index grades 11 developers: Anthropic C (2.20), Google DeepMind D+ (1.66), OpenAI D+ (1.58). No company scored above D- on existential safety and seven received an F.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "Global",
+  "reason": "Independent assessment finding weak safety practice across frontier labs; an evaluation, not a new incident, so T1 signal.",
+  "sources": [
+   "https://futureoflife.org/ai-safety-index-winter-2026/",
+   "https://mlq.ai/news/anthropic-tops-fli-ai-safety-grades-with-a-c-as-openai-slides-to-third/"
+  ]
+ },
+ {
+  "id": "2026-12-10-03",
+  "title": "Gottheimer and Moolenaar unveil bill requiring open-model providers to track users",
+  "summary": "A bipartisan House bill unveiled Dec 9, aimed at stopping Chinese hackers from using open-weight AI, would require open-model providers to track their users. No bill number yet.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": 1
+   },
+   {
+    "id": "F5",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Proposed user tracking would expand monitoring and burden open-weight distribution (concentration up); proposal only.",
+  "sources": [
+   "https://www.yahoo.com/news/politics/articles/nvidia-microsoft-rallied-tech-execs-120100847.html"
+  ]
+ },
+ {
+  "id": "2026-12-10-04",
+  "title": "Huang tells Congress Nvidia will own systems it supplies to regional clouds",
+  "summary": "Jensen Huang told Congress that Nvidia will keep ownership of systems supplied to regional cloud providers and will offer Vera Rubin only under that model.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Follow-up to the chip-diversion testimony scored Dec 2: new anti-diversion control step, so only F4 (tighter export wall) per no-echo rule.",
+  "sources": [
+   "https://aiweekly.co/alerts/huang-apologizes-to-congress-nvidia-to-own-regional-cloud-gpus",
+   "https://www.explainx.ai/blog/nvidia-keep-ownership-systems-regional-cloud-providers-vera-rubin-huang-house-intelligence-december-2026"
+  ]
+ },
+ {
+  "id": "2026-12-10-05",
+  "title": "Schiff and Ocasio-Cortez propose resolution against any taxpayer bailout of AI firms",
+  "summary": "Sen. Adam Schiff and Rep. Alexandria Ocasio-Cortez planned a nonbinding resolution on Dec 10 putting Congress on record against a taxpayer rescue of AI companies or heavily invested financial firms, directing any response to an AI downturn toward workers and households.",
+  "category": "economy",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Political pushback against the AI industry amid bubble worries; nonbinding resolution, signal only.",
+  "sources": [
+   "https://politicalwire.com/2026/12/10/democrats-draw-a-line-against-an-ai-bailout/",
+   "https://gvwire.com/2026/12/10/democrats-propose-bill-putting-congress-on-record-against-an-ai-bailout/"
+  ]
+ },
+ {
+  "id": "2026-12-10-06",
+  "title": "India's Technology Advisory Group discusses a National Framework for Neurotechnology",
+  "summary": "The sixth meeting of India's Technology Advisory Group, chaired by Principal Scientific Adviser Ajay Kumar Sood on Dec 9, discussed brain-computer interfaces, neural-data governance and mental privacy; the government is exploring a national neurotechnology framework. No budget or deadline.",
+  "category": "merge",
+  "factors": [
+   {
+    "id": "F10",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "India",
+  "reason": "Government signals support and governance planning for BCI development; discussion stage only.",
+  "sources": [
+   "https://biospectrumindia.com/news/16/28983/government-lays-focus-on-development-of-national-framework-for-neurotechnology.html",
+   "https://www.newkerala.com/news/a/india-weighs-national-neurotechnology-framework-task-force-as-380.htm"
+  ]
+ },
+ {
+  "id": "2026-12-10-07",
+  "title": "Google releases Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models",
+  "summary": "Google released Gemini Transcribe 1 and Transcribe Live 1 speech-recognition models, reporting a 2.2% word error rate.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Released model with self-reported accuracy; narrow, incremental capability.",
+  "sources": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  ]
+ }
+]

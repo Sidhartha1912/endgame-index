@@ -1,0 +1,72 @@
+[
+ {
+  "id": "2026-12-17-01",
+  "title": "Ex-OpenAI and Anthropic researchers swear safety was loosened before launches",
+  "summary": "Four former researchers filed sworn statements in the four-state AG lawsuit; Mrinank Sharma says Anthropic narrowed Claude Opus 4's threat model eight days before its May 2025 launch, and Jasmine Wang says OpenAI launch teams approved their own safety cases.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Follow-up to the Dec 16 lawsuit; under no-echo it moves only F9; allegations, T1.",
+  "sources": [
+   "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "https://aiweekly.co/alerts/former-openai-and-anthropic-researchers-swear-safety-was-loosened-pre-launch-in"
+  ]
+ },
+ {
+  "id": "2026-12-17-02",
+  "title": "EU fines TikTok EUR1.91B under DSA over addictive design incl. recommender feeds",
+  "summary": "The European Commission fined TikTok EUR1.91B for addictive design including personalised recommender feeds and ordered safeguards; TikTok will appeal.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "EU",
+  "reason": "Large penalty on algorithmic engagement design curbs algorithmic control of users (F6 down); not frontier AI-specific, T1.",
+  "sources": [
+   "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+  ]
+ },
+ {
+  "id": "2026-12-17-03",
+  "title": "Google launches Gemini Live Duplex 1, tops Artificial Analysis speech-to-speech index",
+  "summary": "Google released the full-duplex voice model Gemini Live Duplex 1, reporting 88.4% on Full-Duplex-Bench v1.5 and the #1 spot on the Artificial Analysis Speech-to-Speech Index.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Model release with a third-party leaderboard top spot (F1 up); voice modality, T1.",
+  "sources": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  ]
+ }
+]

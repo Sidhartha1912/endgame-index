@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-17",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.38,
+  "benevolent_dictator": 20.91,
+  "egalitarian_utopia": 8.13,
+  "protector_god": 13.25,
+  "gatekeeper": 15.1,
+  "enslaved_god": 33.74,
+  "conquerors": 31.64,
+  "descendants": 21.82,
+  "zookeeper": 20.99,
+  "orwell_1984": 23.81,
+  "reversion": 13.67,
+  "self_destruction": 32.66
+ },
+ "deltas": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.14,
+  "egalitarian_utopia": 0.03,
+  "protector_god": 0.1,
+  "gatekeeper": 0.01,
+  "enslaved_god": 0.04,
+  "conquerors": -0.02,
+  "descendants": -0.0,
+  "zookeeper": -0.01,
+  "orwell_1984": -0.29,
+  "reversion": -0.03,
+  "self_destruction": -0.05
+ },
+ "targets": {
+  "libertarian_utopia": 20.38,
+  "benevolent_dictator": 20.91,
+  "egalitarian_utopia": 8.13,
+  "protector_god": 13.25,
+  "gatekeeper": 15.1,
+  "enslaved_god": 33.74,
+  "conquerors": 31.64,
+  "descendants": 21.82,
+  "zookeeper": 20.99,
+  "orwell_1984": 23.81,
+  "reversion": 13.67,
+  "self_destruction": 32.66
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.14,
+  "benevolent_dictator": -0.23,
+  "egalitarian_utopia": -0.14,
+  "protector_god": -0.25,
+  "gatekeeper": -0.51,
+  "enslaved_god": -0.69,
+  "conquerors": 0.41,
+  "descendants": 0.05,
+  "zookeeper": 0.13,
+  "orwell_1984": -0.28,
+  "reversion": 0.95,
+  "self_destruction": 0.67
+ },
+ "factors": {
+  "F1": 75.75,
+  "F2": 52.33,
+  "F3": 33.36,
+  "F4": 24.97,
+  "F5": 63.0,
+  "F6": 45.83,
+  "F7": 33.45,
+  "F8": 65.17,
+  "F9": 48.25,
+  "F10": 20.97
+ },
+ "factor_deltas": {
+  "F1": 0.05,
+  "F2": -0.04,
+  "F3": 0.01,
+  "F4": -0.0,
+  "F5": -0.01,
+  "F6": -0.3,
+  "F7": 0.01,
+  "F8": -0.04,
+  "F9": 0.02,
+  "F10": -0.01
+ },
+ "composites": {
+  "horizon_balance": -11.61,
+  "families": {
+   "flourishing": 15.67,
+   "contained": 24.42,
+   "successors": 24.82,
+   "stalled": 23.38
+  },
+  "news_heat": 0.58,
+  "evidence": "low",
+  "event_count": 3
+ },
+ "badges": [
+  "crossover"
+ ],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.07,
+  "gatekeeper": -0.06,
+  "enslaved_god": -0.07,
+  "conquerors": -0.1,
+  "descendants": -0.1,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "EU fines TikTok €1.91B over addictive design",
+  "body": "The European Commission fined TikTok €1.91B under the Digital Services Act for addictive design, including personalised recommendation feeds, lowering Surveillance & Control by 0.30. Google launched Gemini Live Duplex 1, a voice model that can listen and talk at once and tops an independent speech benchmark (Capability Velocity +0.17). Four former OpenAI and Anthropic researchers filed sworn statements in the states' lawsuit saying safety checks were loosened before launches (Tech Backlash +0.07). 1984 and Benevolent Dictator fell, while Protector God rose. Successors still lead. The Horizon Balance rose to -11.61 from -11.70.",
+  "movers_note": "1984 -0.3, mostly from the TikTok fine (-0.27) and Gemini Live Duplex 1 (-0.05). Benevolent Dictator -0.1, mostly from the TikTok fine (-0.12). Protector God +0.1, from the TikTok fine (+0.09) and Gemini Live Duplex 1 (+0.09), partly offset by fading earlier news (-0.07).",
+  "coming_up": []
+ },
+ "events": [
+  {
+   "id": "2026-12-17-01",
+   "title": "Ex-OpenAI and Anthropic researchers swear safety was loosened before launches",
+   "summary": "Four former researchers filed sworn statements in the four-state AG lawsuit; Mrinank Sharma says Anthropic narrowed Claude Opus 4's threat model eight days before its May 2025 launch, and Jasmine Wang says OpenAI launch teams approved their own safety cases.",
+   "category": "society",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Follow-up to the Dec 16 lawsuit; under no-echo it moves only F9; allegations, T1.",
+   "sources": [
+    "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "https://aiweekly.co/alerts/former-openai-and-anthropic-researchers-swear-safety-was-loosened-pre-launch-in"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "reversion": 0.07
+   },
+   "factor_effect": {
+    "F9": 0.07
+   }
+  },
+  {
+   "id": "2026-12-17-02",
+   "title": "EU fines TikTok EUR1.91B under DSA over addictive design incl. recommender feeds",
+   "summary": "The European Commission fined TikTok EUR1.91B for addictive design including personalised recommender feeds and ordered safeguards; TikTok will appeal.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F6",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "EU",
+   "reason": "Large penalty on algorithmic engagement design curbs algorithmic control of users (F6 down); not frontier AI-specific, T1.",
+   "sources": [
+    "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+   ],
+   "points": 0.3,
+   "contribution": {
+    "benevolent_dictator": -0.12,
+    "protector_god": 0.09,
+    "orwell_1984": -0.27
+   },
+   "factor_effect": {
+    "F6": -0.3
+   }
+  },
+  {
+   "id": "2026-12-17-03",
+   "title": "Google launches Gemini Live Duplex 1, tops Artificial Analysis speech-to-speech index",
+   "summary": "Google released the full-duplex voice model Gemini Live Duplex 1, reporting 88.4% on Full-Duplex-Bench v1.5 and the #1 spot on the Artificial Analysis Speech-to-Speech Index.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Model release with a third-party leaderboard top spot (F1 up); voice modality, T1.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+   ],
+   "points": 0.21,
+   "contribution": {
+    "protector_god": 0.09,
+    "gatekeeper": 0.07,
+    "enslaved_god": 0.1,
+    "conquerors": 0.09,
+    "descendants": 0.1,
+    "zookeeper": 0.09,
+    "orwell_1984": -0.05,
+    "reversion": -0.1
+   },
+   "factor_effect": {
+    "F1": 0.17
+   }
+  }
+ ]
+}

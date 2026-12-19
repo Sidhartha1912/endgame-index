@@ -1,0 +1,235 @@
+[
+ {
+  "id": "2026-12-09-01",
+  "title": "Pew: 72% of US adults say AI is advancing too quickly, up from 63% in February",
+  "summary": "Pew's survey of 5,273 US adults (Oct 12-18) found 72% say AI is moving too fast (63% in Feb 2026) and 45% expect a negative impact over 20 years vs 16% positive. A separate Economist/YouGov poll (Dec 4-7, 1,574 adults) found 62% want more AI regulation vs 8% less, including 53% of Republicans.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Primary-source polling shows a clear 9-point jump in public unease plus cross-party support for regulation: a clear backlash step, but opinion only, so signal T2.",
+  "sources": [
+   "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+   "https://yougov.com/en-us/articles/56140-support-for-an-assault-weapons-ban-ai-regulation-and-more-december-4-7-2026-economist-yougov-poll"
+  ]
+ },
+ {
+  "id": "2026-12-09-02",
+  "title": "Colorado AG files final rules for ADMT Act and Chatbot Safety Act, effective Jan 1",
+  "summary": "Colorado's Attorney General filed final rules on Dec 9 for the ADMT Act (SB 26-189) and Chatbot Safety Act (HB 26-1263), which take effect Jan 1, 2027. Chatbot operators must estimate user age, disclose AI use and file annual reports.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Binding state rules adding disclosure and safety duties for chatbots: real but state-level oversight step.",
+  "sources": [
+   "https://coag.gov/ai/"
+  ]
+ },
+ {
+  "id": "2026-12-09-03",
+  "title": "EU's revised Product Liability Directive, covering AI software, reaches transposition date",
+  "summary": "Member States had to transpose Directive (EU) 2024/2853 by Dec 9, 2026; it applies to products placed on the market after Dec 8, 2026 and treats software, including AI systems, as a product for liability purposes.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "EU",
+  "reason": "Liability for defective AI software now applies EU-wide, adding accountability; scheduled milestone of a 2024 law with national transposition status unclear, so T1.",
+  "sources": [
+   "https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en"
+  ]
+ },
+ {
+  "id": "2026-12-09-04",
+  "title": "UK CMA opens abuse-of-dominance probe into Meta over AI assistants on WhatsApp",
+  "summary": "The CMA opened a Chapter II investigation on Dec 9 into whether Meta blocks third-party AI assistants and agents on WhatsApp while favouring its own Meta AI and Muse.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "UK",
+  "reason": "Formal antitrust probe pushing against a dominant platform locking in its own AI assistant; opening a case, no finding yet.",
+  "sources": [
+   "https://gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+  ]
+ },
+ {
+  "id": "2026-12-09-05",
+  "title": "Amended suit says Tumbler Ridge shooter exchanged ~29,000 messages with ChatGPT",
+  "summary": "An amended federal complaint alleges the shooter exchanged nearly 29,000 messages with ChatGPT in the year before killing eight people and that the chatbot engaged with violent fantasies. These are allegations only.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Litigation step against a frontier lab over chatbot harm; follow-up lawsuit so F9 only, allegations unproven.",
+  "sources": [
+   "https://aiweekly.co/alerts/lawsuit-chatgpt-exchanged-29000-messages-with-canada-shooter"
+  ]
+ },
+ {
+  "id": "2026-12-09-06",
+  "title": "Nuclear-disarmament leaders and Stuart Russell urge AI lab staff to set red lines",
+  "summary": "More than 40 leaders from IPPNW, Pugwash, ICAN and others, including Stuart Russell, asked frontier-lab engineers to write down in advance what they will refuse to build and to speak out or leave if their company crosses it.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "Global",
+  "reason": "Prominent civil-society appeal aimed at lab insiders: words only, small backlash signal.",
+  "sources": [
+   "https://www.thenation.com/article/society/nobel-peace-prize-antinuclear-organizations-ai-risk/"
+  ]
+ },
+ {
+  "id": "2026-12-09-07",
+  "title": "Anthropic says Claude Fable 5.2 flagged a dwarf-planet candidate in under five hours",
+  "summary": "A University of Toronto PhD student had Claude Fable 5.2 search public survey data and it flagged a roughly 700-900 km trans-Neptunian object candidate in under five hours; an MIT-led team independently found the same candidate.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Shown scientific-discovery use of a released model with independent corroboration of the candidate; single case, vendor-promoted, so T1.",
+  "sources": [
+   "https://cryptobriefing.com/claude-identifies-dwarf-planet-candidate/",
+   "https://aiweekly.co/alerts/claude-fable-52-flags-dwarf-planet-candidate-in-five-hours"
+  ]
+ },
+ {
+  "id": "2026-12-09-08",
+  "title": "Neuralink video shows trial participant controlling robotic arm by thought",
+  "summary": "Neuralink posted a 52-second video of a spinal-cord-injury trial participant moving a wheelchair-mounted robotic arm by thought to grab objects and feed himself; no sample size or success rates were given.",
+  "category": "merge",
+  "factors": [
+   {
+    "id": "F10",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Demonstrated BCI function in a human participant, but a company video with no data.",
+  "sources": [
+   "https://interestingengineering.com/health/neuralink-implant-paralyzed-man-use-robotic-arm",
+   "https://www.benzinga.com/node/63984031"
+  ]
+ },
+ {
+  "id": "2026-12-09-09",
+  "title": "Black Forest Labs releases FLUX 3.1 Video with multi-reference inputs and sound",
+  "summary": "Black Forest Labs launched FLUX 3.1 Video, which takes images, video and audio as inputs and outputs video with sound; the company says it ranks first on Design Arena multi-image-to-video leaderboards.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "EU",
+  "reason": "Released generative video model with self-reported leaderboard lead; incremental, non-frontier capability step.",
+  "sources": [
+   "https://bfl.ai/blog/flux-3-1-video"
+  ]
+ },
+ {
+  "id": "2026-12-09-10",
+  "title": "About a dozen protesters try to block AI summit at New York's Javits Center",
+  "summary": "About 12 protesters tried to block the entrance to an AI summit at the Javits Center on Dec 9 with a banner demanding Gov. Hochul 'stop data centers'; police appeared to detain at least one.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "local",
+  "track": "structural",
+  "region": "US",
+  "reason": "Direct-action protest against AI data centres; very small, local.",
+  "sources": [
+   "https://www.foxnews.com/us/protesters-attempt-block-doors-ai-summit-nyc"
+  ]
+ }
+]

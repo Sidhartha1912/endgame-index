@@ -1,0 +1,336 @@
+{
+ "date": "2026-12-16",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.36,
+  "benevolent_dictator": 21.05,
+  "egalitarian_utopia": 8.1,
+  "protector_god": 13.15,
+  "gatekeeper": 15.09,
+  "enslaved_god": 33.7,
+  "conquerors": 31.65,
+  "descendants": 21.82,
+  "zookeeper": 21.0,
+  "orwell_1984": 24.1,
+  "reversion": 13.7,
+  "self_destruction": 32.7
+ },
+ "deltas": {
+  "libertarian_utopia": 0.0,
+  "benevolent_dictator": 0.12,
+  "egalitarian_utopia": -0.06,
+  "protector_god": 0.06,
+  "gatekeeper": -0.0,
+  "enslaved_god": -0.01,
+  "conquerors": -0.08,
+  "descendants": -0.02,
+  "zookeeper": -0.0,
+  "orwell_1984": -0.0,
+  "reversion": 0.66,
+  "self_destruction": -0.06
+ },
+ "targets": {
+  "libertarian_utopia": 20.36,
+  "benevolent_dictator": 21.05,
+  "egalitarian_utopia": 8.1,
+  "protector_god": 13.15,
+  "gatekeeper": 15.09,
+  "enslaved_god": 33.7,
+  "conquerors": 31.65,
+  "descendants": 21.82,
+  "zookeeper": 21.0,
+  "orwell_1984": 24.1,
+  "reversion": 13.7,
+  "self_destruction": 32.7
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.24,
+  "benevolent_dictator": -0.13,
+  "egalitarian_utopia": -0.26,
+  "protector_god": -0.52,
+  "gatekeeper": -0.66,
+  "enslaved_god": -0.82,
+  "conquerors": 0.52,
+  "descendants": 0.08,
+  "zookeeper": 0.21,
+  "orwell_1984": 0.1,
+  "reversion": 1.02,
+  "self_destruction": 0.79
+ },
+ "factors": {
+  "F1": 75.71,
+  "F2": 52.36,
+  "F3": 33.35,
+  "F4": 24.98,
+  "F5": 63.01,
+  "F6": 46.13,
+  "F7": 33.45,
+  "F8": 65.21,
+  "F9": 48.24,
+  "F10": 20.98
+ },
+ "factor_deltas": {
+  "F1": -0.13,
+  "F2": 0.11,
+  "F3": 0.08,
+  "F4": -0.04,
+  "F5": 0.09,
+  "F6": -0.06,
+  "F7": -0.11,
+  "F8": -0.04,
+  "F9": 0.6,
+  "F10": -0.01
+ },
+ "composites": {
+  "horizon_balance": -11.7,
+  "families": {
+   "flourishing": 15.66,
+   "contained": 24.4,
+   "successors": 24.83,
+   "stalled": 23.5
+  },
+  "news_heat": 1.19,
+  "evidence": "medium",
+  "event_count": 6
+ },
+ "badges": [
+  "crossover"
+ ],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.07,
+  "gatekeeper": -0.06,
+  "enslaved_god": -0.07,
+  "conquerors": -0.1,
+  "descendants": -0.1,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "reversion": 0.01,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "Four US states sue nine AI labs, seek halt to frontier training",
+  "body": "Attorneys general from New Mexico, Rhode Island, Kentucky and New Hampshire sued nine AI developers, calling frontier AI an 'ultrahazardous activity' and seeking an injunction to halt new frontier training, raising Tech Backlash by 0.53. Google agreed with the FTC to let schools and parents switch off AI features in Search (Tech Backlash +0.12, Surveillance & Control -0.06). Anthropic's Economic Index found AI is lifting US productivity but not pay (Shared Prosperity -0.12). Anthropic, Arm and partners published a standard for AI agents to control physical devices (AI Autonomy +0.14, Alignment & Control +0.07), and an EU court annulled the review of Nvidia's Run:ai deal (Power Concentration +0.10). Reversion jumped and Benevolent Dictator rose. Successors still lead. The Horizon Balance rose to -11.70 from -11.77.",
+  "movers_note": "Reversion +0.7, mostly from the four-state lawsuit (+0.53) and Google's school AI controls (+0.12). Benevolent Dictator +0.1, from the device-control standard (+0.12) and the Run:ai ruling (+0.05), partly offset by fading earlier news (-0.02). Conquerors -0.1, mostly from fading earlier news (-0.10).",
+  "coming_up": []
+ },
+ "events": [
+  {
+   "id": "2026-12-16-01",
+   "title": "Four US states sue nine AI labs, call frontier AI 'ultrahazardous', seek training halt",
+   "summary": "AGs of New Mexico, Rhode Island, Kentucky and New Hampshire filed a 110-page federal complaint in Rhode Island against OpenAI, Anthropic, Google, Meta, SpaceX/xAI, Alibaba, DeepSeek, Moonshot and Z.ai, seeking a preliminary injunction halting new frontier training until independent safety oversight exists.",
+   "category": "society",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "First government suit to treat frontier AI as ultrahazardous and seek to halt training across nine labs: major backlash shift. Skeptic: four smaller states, injunction unlikely -> T2, only one tier lower, so T3 kept. Held at T2: a filing, not yet a ruling.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+    "https://aiweekly.co/alerts/four-us-states-sue-openai-anthropic-google-meta-and-spacex-as-ultrahazardous-ai"
+   ],
+   "points": 0.53,
+   "contribution": {
+    "reversion": 0.53
+   },
+   "factor_effect": {
+    "F9": 0.53
+   }
+  },
+  {
+   "id": "2026-12-16-02",
+   "title": "Anthropic Economic Index: AI lifted US productivity 0.3-1 pt a year but not pay",
+   "summary": "Anthropic estimates AI added 0.3-1 percentage points a year to US labour productivity growth since 2025 without reaching paychecks; labour's share of output hit 52.7% in Q3 2026, the lowest since 1947.",
+   "category": "economy",
+   "factors": [
+    {
+     "id": "F7",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "Evidence that AI gains accrue to capital not wages lowers shared prosperity; research estimate, T1.",
+   "sources": [
+    "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "https://aiweekly.co/alerts/anthropic-finds-ai-added-03-1-points-to-us-productivity-not-pay"
+   ],
+   "points": 0.12,
+   "contribution": {
+    "egalitarian_utopia": -0.08
+   },
+   "factor_effect": {
+    "F7": -0.12
+   }
+  },
+  {
+   "id": "2026-12-16-03",
+   "title": "Google lets schools and parents switch off AI in Search under FTC agreement",
+   "summary": "Google says K-12 admins and parents via Family Link will be able to choose Search without AI Overviews, AI Mode or Lens in coming months under an agreement with the FTC; the FTC separately lists a $1bn Gemini/children settlement dated Dec 16.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    },
+    {
+     "id": "F6",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "Regulator-forced opt-outs for children push back on AI deployment (F9 up) and add user protections (F6 down); T1.",
+   "sources": [
+    "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+    "https://labmemo.com/ai-news-roundup-2026-12-17/"
+   ],
+   "points": 0.12,
+   "contribution": {
+    "benevolent_dictator": -0.02,
+    "protector_god": 0.02,
+    "orwell_1984": -0.05,
+    "reversion": 0.12
+   },
+   "factor_effect": {
+    "F6": -0.06,
+    "F9": 0.12
+   }
+  },
+  {
+   "id": "2026-12-16-04",
+   "title": "Anthropic, Arm and partners publish standard for AI agents to control physical devices",
+   "summary": "A research-preview Model Hardware Standard lets AI agents operate physical devices through one interface with per-device safety limits; partners include Arm, HHMI Janelia, Infineon, NXP, Universal Robots, AWS and Oracle, with open-sourcing planned.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F2",
+     "dir": 1
+    },
+    {
+     "id": "F3",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Common plumbing for agents acting in the physical world (F2 up) with built-in per-device limits (F3 up); preview announcement, T1.",
+   "sources": [
+    "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "https://labmemo.com/ai-news-roundup-2026-12-17/"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "libertarian_utopia": 0.03,
+    "benevolent_dictator": 0.12,
+    "egalitarian_utopia": 0.03,
+    "protector_god": 0.12,
+    "gatekeeper": 0.08,
+    "enslaved_god": -0.01,
+    "conquerors": 0.02,
+    "descendants": 0.08,
+    "zookeeper": 0.05,
+    "self_destruction": -0.03
+   },
+   "factor_effect": {
+    "F2": 0.14,
+    "F3": 0.07
+   }
+  },
+  {
+   "id": "2026-12-16-05",
+   "title": "CBS/Strider: China's PLA sought Nvidia chips in 304 procurement projects since 2023",
+   "summary": "Strider records shared with CBS show 304 PLA procurement projects for Nvidia hardware from June 2023 to Sept 2026, 64 requesting restricted chips, with uses including nuclear-weapons design support and surveillance imagery analysis.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "structural",
+   "region": "China",
+   "reason": "Documented new evidence in the long-running chip-diversion story; under no-echo only F4 moves, T1, and the other diversion follow-ups this week are not stacked.",
+   "sources": [
+    "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+    "https://aiweekly.co/alerts/strider-chinas-pla-pursued-nvidia-chips-across-304-procurement-projects-since"
+   ],
+   "points": 0.05,
+   "contribution": {
+    "gatekeeper": -0.03,
+    "orwell_1984": -0.02,
+    "self_destruction": 0.02
+   },
+   "factor_effect": {
+    "F4": -0.04
+   }
+  },
+  {
+   "id": "2026-12-16-06",
+   "title": "EU General Court annuls Commission review of Nvidia's Run:ai deal",
+   "summary": "The General Court annulled the Commission's acceptance of Italy's Article 22 referral of Nvidia's ~$700M Run:ai acquisition over a missed deadline; the deal is not unwound.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "EU",
+   "reason": "Ruling narrows EU tools to review below-threshold AI acquisitions by dominant firms (F5 up); procedural, T1.",
+   "sources": [
+    "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
+   ],
+   "points": 0.1,
+   "contribution": {
+    "libertarian_utopia": -0.06,
+    "benevolent_dictator": 0.05,
+    "egalitarian_utopia": -0.04,
+    "enslaved_god": 0.06,
+    "zookeeper": 0.04,
+    "orwell_1984": 0.04
+   },
+   "factor_effect": {
+    "F5": 0.1
+   }
+  }
+ ]
+}

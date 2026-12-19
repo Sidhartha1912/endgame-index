@@ -1,0 +1,8 @@
+{
+ "headline": "Pew finds most Americans think AI is moving too fast",
+ "body": "A Pew survey found 72% of US adults think AI is advancing too quickly, up from 63% in February, raising Tech Backlash by 0.24. Nuclear-disarmament leaders and Stuart Russell urged AI lab staff to set personal red lines (Tech Backlash +0.10), and about a dozen protesters tried to block an AI summit in New York (+0.03). Colorado filed final rules for its chatbot and automated-decision laws (Alignment & Control +0.07), the EU's revised Product Liability Directive now covers AI software (+0.04), and the UK competition regulator opened a probe into Meta over AI assistants on WhatsApp (Power Concentration -0.07). Black Forest Labs' new video model lifted Capability Velocity by 0.07. Reversion rose most, Libertarian Utopia also gained and Conquerors fell. Contained still leads. The Horizon Balance rose to -11.01 from -11.17.",
+ "movers_note": "Reversion +0.3, mostly from the Pew poll (+0.24) and the red-lines letter (+0.10), partly offset by the FLUX 3.1 Video release (-0.04). Libertarian Utopia +0.1, from the Colorado rules (+0.04), the CMA probe of Meta (+0.04), fading earlier news (+0.03) and the EU liability directive (+0.02). Conquerors -0.1, mostly from fading earlier news (-0.10) and the Colorado rules (-0.05), partly offset by FLUX 3.1 Video (+0.03).",
+ "coming_up": [
+  "Colorado ADMT Act and Chatbot Safety Act take effect on 1 January 2027"
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-14",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.62,
+  "benevolent_dictator": 20.9,
+  "egalitarian_utopia": 8.4,
+  "protector_god": 13.37,
+  "gatekeeper": 15.29,
+  "enslaved_god": 33.98,
+  "conquerors": 31.46,
+  "descendants": 21.86,
+  "zookeeper": 20.86,
+  "orwell_1984": 23.82,
+  "reversion": 12.87,
+  "self_destruction": 32.36
+ },
+ "deltas": {
+  "libertarian_utopia": 0.2,
+  "benevolent_dictator": -0.16,
+  "egalitarian_utopia": 0.24,
+  "protector_god": -0.03,
+  "gatekeeper": -0.17,
+  "enslaved_god": -0.19,
+  "conquerors": -0.06,
+  "descendants": -0.05,
+  "zookeeper": -0.16,
+  "orwell_1984": -0.19,
+  "reversion": 0.2,
+  "self_destruction": 0.06
+ },
+ "targets": {
+  "libertarian_utopia": 20.62,
+  "benevolent_dictator": 20.9,
+  "egalitarian_utopia": 8.4,
+  "protector_god": 13.37,
+  "gatekeeper": 15.29,
+  "enslaved_god": 33.98,
+  "conquerors": 31.46,
+  "descendants": 21.86,
+  "zookeeper": 20.86,
+  "orwell_1984": 23.82,
+  "reversion": 12.87,
+  "self_destruction": 32.36
+ },
+ "momentum_7d": {
+  "libertarian_utopia": 0.01,
+  "benevolent_dictator": -0.57,
+  "egalitarian_utopia": -0.01,
+  "protector_god": -0.34,
+  "gatekeeper": -0.53,
+  "enslaved_god": -0.64,
+  "conquerors": 0.64,
+  "descendants": 0.24,
+  "zookeeper": 0.18,
+  "orwell_1984": -0.38,
+  "reversion": 0.48,
+  "self_destruction": 0.69
+ },
+ "factors": {
+  "F1": 75.97,
+  "F2": 52.14,
+  "F3": 33.57,
+  "F4": 25.03,
+  "F5": 62.93,
+  "F6": 45.92,
+  "F7": 33.55,
+  "F8": 65.0,
+  "F9": 47.65,
+  "F10": 20.99
+ },
+ "factor_deltas": {
+  "F1": -0.05,
+  "F2": -0.03,
+  "F3": 0.01,
+  "F4": -0.21,
+  "F5": -0.29,
+  "F6": -0.0,
+  "F7": 0.15,
+  "F8": -0.04,
+  "F9": 0.18,
+  "F10": -0.01
+ },
+ "composites": {
+  "horizon_balance": -11.3,
+  "families": {
+   "flourishing": 15.82,
+   "contained": 24.63,
+   "successors": 24.72,
+   "stalled": 23.02
+  },
+  "news_heat": 1.01,
+  "evidence": "low",
+  "event_count": 4
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.08,
+  "gatekeeper": -0.07,
+  "enslaved_god": -0.07,
+  "conquerors": -0.1,
+  "descendants": -0.1,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "reversion": 0.01,
+  "self_destruction": -0.04
+ },
+ "summary": {
+  "headline": "DeepSeek ships open model trained partly on Huawei chips",
+  "body": "DeepSeek released the open-weight V4.1-Flash-1214, trained on both Nvidia and Huawei Ascend chips, lowering Power Concentration by 0.21 and lifting Capability Velocity by 0.08. Sen. Josh Hawley introduced a bill to ban US AI chip exports, research and investment involving China (Global Coordination -0.20). Unsealed court filings showed Meta planned to scan millions of physical books to train its AI (Tech Backlash +0.24). South Korea launched a free public AI service run by three telecom-led groups (Shared Prosperity +0.14, Power Concentration -0.07). Egalitarian Utopia, Libertarian Utopia and Reversion rose. Successors still lead Contained. The Horizon Balance rose to -11.30 from -11.45.",
+  "movers_note": "Egalitarian Utopia +0.2, from South Korea's public AI service (+0.13), the DeepSeek release (+0.08) and fading earlier news (+0.03). Libertarian Utopia +0.2, mostly from the DeepSeek release (+0.13), South Korea's service (+0.04) and fading earlier news (+0.03). Reversion +0.2, from the Meta book-scanning filings (+0.24), partly offset by the DeepSeek release (-0.05).",
+  "coming_up": []
+ },
+ "events": [
+  {
+   "id": "2026-12-14-01",
+   "title": "DeepSeek releases open-weight V4.1-Flash-1214, co-trained on Nvidia and Huawei Ascend",
+   "summary": "DeepSeek posted the 763B-parameter V4.1-Flash-1214 under MIT licence with 1M context, saying it was jointly trained on Nvidia and Huawei Ascend 950DT chips; self-reported Terminal-Bench 4.1 rose from 39.2 to 61.1; priced $0.30/$1.20 per million tokens.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": -1
+    },
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "China",
+   "reason": "Near-frontier agentic scores in a cheap MIT-licensed model diffuse capability (F5 down) and show training on Chinese chips (F1 up); self-reported checkpoint update, so T1.",
+   "sources": [
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://aiweekly.co/alerts/deepseek-v41-flash-1214-co-trained-on-nvidia-and-ascend-950dt"
+   ],
+   "points": 0.21,
+   "contribution": {
+    "libertarian_utopia": 0.13,
+    "benevolent_dictator": -0.1,
+    "egalitarian_utopia": 0.08,
+    "protector_god": 0.04,
+    "gatekeeper": 0.03,
+    "enslaved_god": -0.08,
+    "conquerors": 0.04,
+    "descendants": 0.05,
+    "zookeeper": -0.04,
+    "orwell_1984": -0.11,
+    "reversion": -0.05
+   },
+   "factor_effect": {
+    "F1": 0.08,
+    "F5": -0.21
+   }
+  },
+  {
+   "id": "2026-12-14-02",
+   "title": "Hawley introduces No AI Chips to China Act banning AI exports, research and investment",
+   "summary": "Hawley's bill would prohibit exporting or diverting US AI chips, IP and technology to China, bar US firms from AI research in China and ban US investment in Chinese AI, building on his data-centre moratorium bill the week before.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Proposed hard decoupling from China widens the export wall (F4 down); bill only, T1.",
+   "sources": [
+    "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
+    "https://aiweekly.co/alerts/hawley-introduces-no-ai-chips-to-china-act-banning-us-ai-exports-research-and"
+   ],
+   "points": 0.24,
+   "contribution": {
+    "gatekeeper": -0.14,
+    "orwell_1984": -0.08,
+    "self_destruction": 0.1
+   },
+   "factor_effect": {
+    "F4": -0.2
+   }
+  },
+  {
+   "id": "2026-12-14-03",
+   "title": "Unsealed filings show Meta planned mass book scanning for AI training (Project Vellum)",
+   "summary": "Unsealed court documents show Meta planned a Texas 'supersite' to scan at least 3 million physical books and considered buying book chains or libraries; filings do not show books were bought or destroyed, and Meta denies infringement.",
+   "category": "society",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Court-record revelations in copyright litigation feed backlash over training data (F9 up); claims contested, T1.",
+   "sources": [
+    "https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai",
+    "https://aiweekly.co/alerts/meta-project-vellum-eyed-scanning-20-million-books-for-ai"
+   ],
+   "points": 0.24,
+   "contribution": {
+    "reversion": 0.24
+   },
+   "factor_effect": {
+    "F9": 0.24
+   }
+  },
+  {
+   "id": "2026-12-14-04",
+   "title": "South Korea launches free public 'AI for All' service via SKT, KT and Kakao",
+   "summary": "South Korea's science ministry launched a government-backed public AI service delivered by three consortia; the 2027 budget is 250B won (170B for infrastructure), the basic chatbot stays free and support runs through 2030.",
+   "category": "economy",
+   "factors": [
+    {
+     "id": "F7",
+     "dir": 1
+    },
+    {
+     "id": "F5",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "Other",
+   "reason": "Free state-funded public AI access spreads benefits (F7 up) and reduces reliance on a few firms (F5 down); national scope, T1.",
+   "sources": [
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450345.html",
+    "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188092"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "libertarian_utopia": 0.04,
+    "benevolent_dictator": -0.04,
+    "egalitarian_utopia": 0.13,
+    "enslaved_god": -0.04,
+    "zookeeper": -0.03,
+    "orwell_1984": -0.03
+   },
+   "factor_effect": {
+    "F5": -0.07,
+    "F7": 0.14
+   }
+  }
+ ]
+}

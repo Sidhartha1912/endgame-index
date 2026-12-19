@@ -1,0 +1,460 @@
+{
+ "date": "2026-12-11",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.56,
+  "benevolent_dictator": 21.13,
+  "egalitarian_utopia": 8.28,
+  "protector_god": 13.44,
+  "gatekeeper": 15.55,
+  "enslaved_god": 34.34,
+  "conquerors": 31.21,
+  "descendants": 21.79,
+  "zookeeper": 20.85,
+  "orwell_1984": 24.1,
+  "reversion": 12.7,
+  "self_destruction": 31.96
+ },
+ "deltas": {
+  "libertarian_utopia": 0.04,
+  "benevolent_dictator": -0.0,
+  "egalitarian_utopia": 0.01,
+  "protector_god": -0.06,
+  "gatekeeper": -0.06,
+  "enslaved_god": -0.09,
+  "conquerors": -0.02,
+  "descendants": 0.02,
+  "zookeeper": -0.01,
+  "orwell_1984": 0.02,
+  "reversion": -0.02,
+  "self_destruction": -0.02
+ },
+ "targets": {
+  "libertarian_utopia": 20.56,
+  "benevolent_dictator": 21.13,
+  "egalitarian_utopia": 8.28,
+  "protector_god": 13.44,
+  "gatekeeper": 15.55,
+  "enslaved_god": 34.34,
+  "conquerors": 31.21,
+  "descendants": 21.79,
+  "zookeeper": 20.85,
+  "orwell_1984": 24.1,
+  "reversion": 12.7,
+  "self_destruction": 31.96
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.02,
+  "benevolent_dictator": -0.39,
+  "egalitarian_utopia": 0.07,
+  "protector_god": -0.45,
+  "gatekeeper": -0.49,
+  "enslaved_god": -0.47,
+  "conquerors": 0.09,
+  "descendants": -0.14,
+  "zookeeper": -0.15,
+  "orwell_1984": -0.08,
+  "reversion": 0.69,
+  "self_destruction": 0.39
+ },
+ "factors": {
+  "F1": 75.95,
+  "F2": 52.03,
+  "F3": 33.75,
+  "F4": 25.3,
+  "F5": 63.34,
+  "F6": 45.92,
+  "F7": 33.39,
+  "F8": 64.82,
+  "F9": 47.54,
+  "F10": 21.01
+ },
+ "factor_deltas": {
+  "F1": -0.1,
+  "F2": 0.04,
+  "F3": -0.04,
+  "F4": -0.01,
+  "F5": -0.01,
+  "F6": -0.0,
+  "F7": 0.01,
+  "F8": -0.04,
+  "F9": -0.06,
+  "F10": 0.07
+ },
+ "composites": {
+  "horizon_balance": -11.18,
+  "families": {
+   "flourishing": 15.85,
+   "contained": 24.94,
+   "successors": 24.62,
+   "stalled": 22.92
+  },
+  "news_heat": 0.57,
+  "evidence": "medium",
+  "event_count": 9
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.08,
+  "gatekeeper": -0.07,
+  "enslaved_god": -0.07,
+  "conquerors": -0.1,
+  "descendants": -0.1,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "reversion": 0.01,
+  "self_destruction": -0.04
+ },
+ "summary": {
+  "headline": "Anthropic raises its own misalignment risk rating to 'low'",
+  "body": "Anthropic's updated risk report raised its catastrophic misalignment rating from 'very low' to 'low' and its automated AI R&D rating to 'uncertain', citing an unreleased internal model. That lowered Alignment & Control by 0.11 and raised AI Autonomy by 0.05. An Nvidia study found memory-safety bugs in 5.9% of test-passing AI-written CUDA kernels (Alignment & Control -0.07), and Marine officers reported that AI planning tools invented targets (-0.04). Pulling the other way, Virginia's governor proposed frontier-model safety rules with $1M-a-day fines and Sen. Slotkin proposed a joint AI committee (+0.06 each), and both NDAA drafts include Pentagon AI incident reporting (+0.04). A Chinese lab said about 120 people have carried brain implants for over a month (Human-AI Merging +0.07). Enslaved God, Protector God and Gatekeeper slipped. The Horizon Balance held at -11.18.",
+  "movers_note": "Enslaved God -0.1, mostly from Anthropic's risk rating change (-0.07) and fading earlier news (-0.07), partly offset by the Virginia and Slotkin proposals (+0.03 each). Protector God -0.1, from fading earlier news (-0.08), Anthropic's rating change (-0.05) and the Nvidia kernel study (-0.05), partly offset by the Virginia and Slotkin proposals (+0.04 each). Gatekeeper -0.1, from fading earlier news (-0.07), Anthropic's rating change (-0.05) and the Nvidia kernel study (-0.04), partly offset by the Virginia and Slotkin proposals (+0.04 each).",
+  "coming_up": [
+   "Virginia's 2027 General Assembly session takes up the governor's AI package",
+   "Slotkin hopes Senate Republicans and the House join the joint AI committee by early January"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-11-01",
+   "title": "Anthropic raises misalignment risk rating to 'low' and AI R&D automation to 'uncertain'",
+   "summary": "Anthropic's 81-page Risk Report update moved catastrophic misalignment risk from 'very low' to 'low' and automated AI R&D risk from 'low' to 'uncertain', citing an unreleased internal Model 7, and said 100+ staff were moved to alignment and security work.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": -1
+    },
+    {
+     "id": "F2",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "A frontier lab's own formal risk ratings worsened for misalignment and AI-driven R&D; the new step is the rating change (pretraining delay already scored Nov 30 and not re-scored). Skeptic: still rated 'low', so T2 not T3.",
+   "sources": [
+    "https://www.aljazeera.com/amp/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+    "https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining"
+   ],
+   "points": 0.11,
+   "contribution": {
+    "libertarian_utopia": -0.05,
+    "benevolent_dictator": -0.02,
+    "egalitarian_utopia": -0.05,
+    "protector_god": -0.05,
+    "gatekeeper": -0.05,
+    "enslaved_god": -0.07,
+    "conquerors": 0.1,
+    "descendants": 0.03,
+    "zookeeper": 0.09,
+    "self_destruction": 0.04
+   },
+   "factor_effect": {
+    "F2": 0.05,
+    "F3": -0.11
+   }
+  },
+  {
+   "id": "2026-12-11-02",
+   "title": "Virginia governor proposes frontier-model safety rules with $1M-a-day fines",
+   "summary": "Gov. Abigail Spanberger announced a 2027 AI package: safety controls for model developers, power to restrict compute for dangerous models in a declared emergency, fines up to $1M a day, and criminal penalties for stripping safeguards from open-weight models to commit crimes.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "US",
+   "reason": "Proposed state oversight with emergency compute powers; announcement only, not yet legislation.",
+   "sources": [
+    "https://www.wsls.com/news/local/2026/12/10/gov-spanberger-announces-sweeping-ai-regulation/"
+   ],
+   "points": 0.06,
+   "contribution": {
+    "libertarian_utopia": 0.03,
+    "benevolent_dictator": 0.03,
+    "egalitarian_utopia": 0.03,
+    "protector_god": 0.04,
+    "gatekeeper": 0.04,
+    "enslaved_god": 0.03,
+    "conquerors": -0.04,
+    "zookeeper": -0.03,
+    "self_destruction": -0.03
+   },
+   "factor_effect": {
+    "F3": 0.06
+   }
+  },
+  {
+   "id": "2026-12-11-03",
+   "title": "House and Senate NDAA texts both include Pentagon AI incident and near-miss reporting",
+   "summary": "Both chambers' FY2027 NDAA texts would create a centralized Pentagon programme for reporting AI incidents, vulnerabilities and near-misses, with annual reports 2027-2031 covering any AI incident that kills or harms a service member. Not yet law.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "US",
+   "reason": "Proposed military AI oversight mechanism in both chambers; the NDAA is currently stalled, so signal only.",
+   "sources": [
+    "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "libertarian_utopia": 0.02,
+    "benevolent_dictator": 0.02,
+    "egalitarian_utopia": 0.02,
+    "protector_god": 0.03,
+    "gatekeeper": 0.02,
+    "enslaved_god": 0.02,
+    "conquerors": -0.03,
+    "zookeeper": -0.02,
+    "self_destruction": -0.02
+   },
+   "factor_effect": {
+    "F3": 0.04
+   }
+  },
+  {
+   "id": "2026-12-11-04",
+   "title": "Marine officers report AI-assisted war planning sped analysis but invented targets",
+   "summary": "Four officers from the Marine Corps School of Advanced Warfighting wrote for West Point's Modern War Institute that AI-assisted planning sped up analysis but also invented targets; no figures were given.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "Reported AI misbehaviour (fabricated targets) in military planning experiments; first-hand but qualitative.",
+   "sources": [
+    "https://thedefensepost.com/2026/12/11/ai-invented-targets-usmc-experiment/"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "libertarian_utopia": -0.02,
+    "benevolent_dictator": -0.02,
+    "egalitarian_utopia": -0.02,
+    "protector_god": -0.03,
+    "gatekeeper": -0.02,
+    "enslaved_god": -0.02,
+    "conquerors": 0.03,
+    "zookeeper": 0.02,
+    "self_destruction": 0.02
+   },
+   "factor_effect": {
+    "F3": -0.04
+   }
+  },
+  {
+   "id": "2026-12-11-05",
+   "title": "Nvidia study: 5.9% of test-passing AI-written CUDA kernels had memory-safety bugs",
+   "summary": "Of 2,876 AI-written CUDA kernels from eight models that passed tests, about 5.9% had confirmed memory-safety violations; two of 12 kernels shipped as best by a production framework were unsafe.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Measured evidence that tests miss unsafe AI-generated code, weakening oversight; narrow domain.",
+   "sources": [
+    "https://aiweekly.co/alerts/nvidia-59-of-ai-written-cuda-kernels-pass-tests-but-are-unsafe"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "libertarian_utopia": -0.03,
+    "benevolent_dictator": -0.03,
+    "egalitarian_utopia": -0.03,
+    "protector_god": -0.05,
+    "gatekeeper": -0.04,
+    "enslaved_god": -0.03,
+    "conquerors": 0.05,
+    "zookeeper": 0.03,
+    "self_destruction": 0.03
+   },
+   "factor_effect": {
+    "F3": -0.07
+   }
+  },
+  {
+   "id": "2026-12-11-06",
+   "title": "Sen. Slotkin proposes 18-member Joint Select Committee on AI",
+   "summary": "Sen. Elissa Slotkin proposed a bicameral Joint Select Committee on AI (10 Democrats, 8 Republicans) to draft AI legislation for expedited consideration; Senate Democrats back it.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "US",
+   "reason": "Proposed congressional vehicle to speed AI legislation; proposal only.",
+   "sources": [
+    "https://www.newsweek.com/democrats-create-ai-joint-select-committee-what-powers-will-it-have-12813620"
+   ],
+   "points": 0.06,
+   "contribution": {
+    "libertarian_utopia": 0.03,
+    "benevolent_dictator": 0.03,
+    "egalitarian_utopia": 0.03,
+    "protector_god": 0.04,
+    "gatekeeper": 0.04,
+    "enslaved_god": 0.03,
+    "conquerors": -0.04,
+    "zookeeper": -0.03,
+    "self_destruction": -0.03
+   },
+   "factor_effect": {
+    "F3": 0.06
+   }
+  },
+  {
+   "id": "2026-12-11-07",
+   "title": "Lingang Lab: about 120 people in China have had a BCI implanted for over a month",
+   "summary": "Hong Bo of Lingang Laboratory said about 120 people in China have had a brain-computer interface implanted for more than a month; NeuroXess's Beinao-1 has over 40 human implants and Zhiran Medical expects Class III approval around late 2027-early 2028.",
+   "category": "merge",
+   "factors": [
+    {
+     "id": "F10",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "China",
+   "reason": "Shows China's human BCI implant base scaling; figures from an involved lab, not independently audited.",
+   "sources": [
+    "https://www.cnfin.com/hg-lb/detail/20261211/4507842_1.html"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "libertarian_utopia": 0.03,
+    "descendants": 0.06
+   },
+   "factor_effect": {
+    "F10": 0.07
+   }
+  },
+  {
+   "id": "2026-12-11-08",
+   "title": "Anthropic opens Claude Duet work agent to paid plans in 150+ countries",
+   "summary": "Anthropic lifted the waitlist for its Claude Duet work agent for Pro, Max, Ultra and Team subscribers in more than 150 countries.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F2",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": true,
+   "novelty": "development",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Wider deployment of an autonomous work agent; availability expansion, not new capability.",
+   "sources": [
+    "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries"
+   ],
+   "points": 0.01,
+   "contribution": {
+    "benevolent_dictator": 0.01,
+    "protector_god": 0.01,
+    "conquerors": 0.01,
+    "descendants": 0.01,
+    "zookeeper": 0.01
+   },
+   "factor_effect": {
+    "F2": 0.01
+   }
+  },
+  {
+   "id": "2026-12-11-09",
+   "title": "Google DeepMind adds AlphaFold Kinome: 150M+ kinase-site predictions",
+   "summary": "AlphaFold Kinome adds more than 150 million kinase-site predictions across six species to the AlphaFold Database.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "UK",
+   "reason": "Released scientific AI resource extending AlphaFold; incremental, applied capability.",
+   "sources": [
+    "https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits"
+   ],
+   "points": 0.05,
+   "contribution": {
+    "protector_god": 0.02,
+    "gatekeeper": 0.01,
+    "enslaved_god": 0.02,
+    "conquerors": 0.02,
+    "descendants": 0.02,
+    "zookeeper": 0.02,
+    "orwell_1984": -0.01,
+    "reversion": -0.02
+   },
+   "factor_effect": {
+    "F1": 0.04
+   }
+  }
+ ]
+}

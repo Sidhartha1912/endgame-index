@@ -1,0 +1,106 @@
+[
+ {
+  "id": "2026-12-14-01",
+  "title": "DeepSeek releases open-weight V4.1-Flash-1214, co-trained on Nvidia and Huawei Ascend",
+  "summary": "DeepSeek posted the 763B-parameter V4.1-Flash-1214 under MIT licence with 1M context, saying it was jointly trained on Nvidia and Huawei Ascend 950DT chips; self-reported Terminal-Bench 4.1 rose from 39.2 to 61.1; priced $0.30/$1.20 per million tokens.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   },
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "Near-frontier agentic scores in a cheap MIT-licensed model diffuse capability (F5 down) and show training on Chinese chips (F1 up); self-reported checkpoint update, so T1.",
+  "sources": [
+   "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "https://aiweekly.co/alerts/deepseek-v41-flash-1214-co-trained-on-nvidia-and-ascend-950dt"
+  ]
+ },
+ {
+  "id": "2026-12-14-02",
+  "title": "Hawley introduces No AI Chips to China Act banning AI exports, research and investment",
+  "summary": "Hawley's bill would prohibit exporting or diverting US AI chips, IP and technology to China, bar US firms from AI research in China and ban US investment in Chinese AI, building on his data-centre moratorium bill the week before.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Proposed hard decoupling from China widens the export wall (F4 down); bill only, T1.",
+  "sources": [
+   "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
+   "https://aiweekly.co/alerts/hawley-introduces-no-ai-chips-to-china-act-banning-us-ai-exports-research-and"
+  ]
+ },
+ {
+  "id": "2026-12-14-03",
+  "title": "Unsealed filings show Meta planned mass book scanning for AI training (Project Vellum)",
+  "summary": "Unsealed court documents show Meta planned a Texas 'supersite' to scan at least 3 million physical books and considered buying book chains or libraries; filings do not show books were bought or destroyed, and Meta denies infringement.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Court-record revelations in copyright litigation feed backlash over training data (F9 up); claims contested, T1.",
+  "sources": [
+   "https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai",
+   "https://aiweekly.co/alerts/meta-project-vellum-eyed-scanning-20-million-books-for-ai"
+  ]
+ },
+ {
+  "id": "2026-12-14-04",
+  "title": "South Korea launches free public 'AI for All' service via SKT, KT and Kakao",
+  "summary": "South Korea's science ministry launched a government-backed public AI service delivered by three consortia; the 2027 budget is 250B won (170B for infrastructure), the basic chatbot stays free and support runs through 2030.",
+  "category": "economy",
+  "factors": [
+   {
+    "id": "F7",
+    "dir": 1
+   },
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "Other",
+  "reason": "Free state-funded public AI access spreads benefits (F7 up) and reduces reliance on a few firms (F5 down); national scope, T1.",
+  "sources": [
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450345.html",
+   "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188092"
+  ]
+ }
+]

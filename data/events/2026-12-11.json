@@ -1,0 +1,214 @@
+[
+ {
+  "id": "2026-12-11-01",
+  "title": "Anthropic raises misalignment risk rating to 'low' and AI R&D automation to 'uncertain'",
+  "summary": "Anthropic's 81-page Risk Report update moved catastrophic misalignment risk from 'very low' to 'low' and automated AI R&D risk from 'low' to 'uncertain', citing an unreleased internal Model 7, and said 100+ staff were moved to alignment and security work.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   },
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "A frontier lab's own formal risk ratings worsened for misalignment and AI-driven R&D; the new step is the rating change (pretraining delay already scored Nov 30 and not re-scored). Skeptic: still rated 'low', so T2 not T3.",
+  "sources": [
+   "https://www.aljazeera.com/amp/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+   "https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining"
+  ]
+ },
+ {
+  "id": "2026-12-11-02",
+  "title": "Virginia governor proposes frontier-model safety rules with $1M-a-day fines",
+  "summary": "Gov. Abigail Spanberger announced a 2027 AI package: safety controls for model developers, power to restrict compute for dangerous models in a declared emergency, fines up to $1M a day, and criminal penalties for stripping safeguards from open-weight models to commit crimes.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Proposed state oversight with emergency compute powers; announcement only, not yet legislation.",
+  "sources": [
+   "https://www.wsls.com/news/local/2026/12/10/gov-spanberger-announces-sweeping-ai-regulation/"
+  ]
+ },
+ {
+  "id": "2026-12-11-03",
+  "title": "House and Senate NDAA texts both include Pentagon AI incident and near-miss reporting",
+  "summary": "Both chambers' FY2027 NDAA texts would create a centralized Pentagon programme for reporting AI incidents, vulnerabilities and near-misses, with annual reports 2027-2031 covering any AI incident that kills or harms a service member. Not yet law.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Proposed military AI oversight mechanism in both chambers; the NDAA is currently stalled, so signal only.",
+  "sources": [
+   "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/"
+  ]
+ },
+ {
+  "id": "2026-12-11-04",
+  "title": "Marine officers report AI-assisted war planning sped analysis but invented targets",
+  "summary": "Four officers from the Marine Corps School of Advanced Warfighting wrote for West Point's Modern War Institute that AI-assisted planning sped up analysis but also invented targets; no figures were given.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Reported AI misbehaviour (fabricated targets) in military planning experiments; first-hand but qualitative.",
+  "sources": [
+   "https://thedefensepost.com/2026/12/11/ai-invented-targets-usmc-experiment/"
+  ]
+ },
+ {
+  "id": "2026-12-11-05",
+  "title": "Nvidia study: 5.9% of test-passing AI-written CUDA kernels had memory-safety bugs",
+  "summary": "Of 2,876 AI-written CUDA kernels from eight models that passed tests, about 5.9% had confirmed memory-safety violations; two of 12 kernels shipped as best by a production framework were unsafe.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Measured evidence that tests miss unsafe AI-generated code, weakening oversight; narrow domain.",
+  "sources": [
+   "https://aiweekly.co/alerts/nvidia-59-of-ai-written-cuda-kernels-pass-tests-but-are-unsafe"
+  ]
+ },
+ {
+  "id": "2026-12-11-06",
+  "title": "Sen. Slotkin proposes 18-member Joint Select Committee on AI",
+  "summary": "Sen. Elissa Slotkin proposed a bicameral Joint Select Committee on AI (10 Democrats, 8 Republicans) to draft AI legislation for expedited consideration; Senate Democrats back it.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Proposed congressional vehicle to speed AI legislation; proposal only.",
+  "sources": [
+   "https://www.newsweek.com/democrats-create-ai-joint-select-committee-what-powers-will-it-have-12813620"
+  ]
+ },
+ {
+  "id": "2026-12-11-07",
+  "title": "Lingang Lab: about 120 people in China have had a BCI implanted for over a month",
+  "summary": "Hong Bo of Lingang Laboratory said about 120 people in China have had a brain-computer interface implanted for more than a month; NeuroXess's Beinao-1 has over 40 human implants and Zhiran Medical expects Class III approval around late 2027-early 2028.",
+  "category": "merge",
+  "factors": [
+   {
+    "id": "F10",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "Shows China's human BCI implant base scaling; figures from an involved lab, not independently audited.",
+  "sources": [
+   "https://www.cnfin.com/hg-lb/detail/20261211/4507842_1.html"
+  ]
+ },
+ {
+  "id": "2026-12-11-08",
+  "title": "Anthropic opens Claude Duet work agent to paid plans in 150+ countries",
+  "summary": "Anthropic lifted the waitlist for its Claude Duet work agent for Pro, Max, Ultra and Team subscribers in more than 150 countries.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Wider deployment of an autonomous work agent; availability expansion, not new capability.",
+  "sources": [
+   "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries"
+  ]
+ },
+ {
+  "id": "2026-12-11-09",
+  "title": "Google DeepMind adds AlphaFold Kinome: 150M+ kinase-site predictions",
+  "summary": "AlphaFold Kinome adds more than 150 million kinase-site predictions across six species to the AlphaFold Database.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "UK",
+  "reason": "Released scientific AI resource extending AlphaFold; incremental, applied capability.",
+  "sources": [
+   "https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits"
+  ]
+ }
+]

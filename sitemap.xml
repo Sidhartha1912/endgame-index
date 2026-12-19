@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://endgameindex.com/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
+  <url><loc>https://endgameindex.com/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority></url>
   <url><loc>https://endgameindex.com/day/2026-04-14/</loc><lastmod>2026-04-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://endgameindex.com/day/2026-04-15/</loc><lastmod>2026-04-15</lastmod><priority>0.6</priority></url>
   <url><loc>https://endgameindex.com/day/2026-04-16/</loc><lastmod>2026-04-16</lastmod><priority>0.6</priority></url>
@@ -239,21 +239,31 @@
   <url><loc>https://endgameindex.com/day/2026-12-05/</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://endgameindex.com/day/2026-12-06/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://endgameindex.com/day/2026-12-07/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://endgameindex.com/day/2026-12-08/</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://endgameindex.com/endings/libertarian-utopia/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/benevolent-dictator/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/egalitarian-utopia/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/protector-god/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/gatekeeper/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/enslaved-god/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/conquerors/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/descendants/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/zookeeper/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/orwell-1984/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/reversion/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/self-destruction/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/endings/</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://endgameindex.com/history/</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://endgameindex.com/scoring/</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://endgameindex.com/about/</loc><lastmod>2026-12-08</lastmod><priority>0.5</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-08/</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-09/</loc><lastmod>2026-12-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-10/</loc><lastmod>2026-12-10</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-11/</loc><lastmod>2026-12-11</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-12/</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-13/</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-14/</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-15/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-16/</loc><lastmod>2026-12-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-17/</loc><lastmod>2026-12-17</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/day/2026-12-18/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://endgameindex.com/endings/libertarian-utopia/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/benevolent-dictator/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/egalitarian-utopia/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/protector-god/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/gatekeeper/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/enslaved-god/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/conquerors/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/descendants/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/zookeeper/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/orwell-1984/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/reversion/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/self-destruction/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/endings/</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://endgameindex.com/history/</loc><lastmod>2026-12-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://endgameindex.com/scoring/</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://endgameindex.com/about/</loc><lastmod>2026-12-18</lastmod><priority>0.5</priority></url>
 </urlset>

@@ -1,0 +1,153 @@
+[
+ {
+  "id": "2026-12-16-01",
+  "title": "Four US states sue nine AI labs, call frontier AI 'ultrahazardous', seek training halt",
+  "summary": "AGs of New Mexico, Rhode Island, Kentucky and New Hampshire filed a 110-page federal complaint in Rhode Island against OpenAI, Anthropic, Google, Meta, SpaceX/xAI, Alibaba, DeepSeek, Moonshot and Z.ai, seeking a preliminary injunction halting new frontier training until independent safety oversight exists.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "First government suit to treat frontier AI as ultrahazardous and seek to halt training across nine labs: major backlash shift. Skeptic: four smaller states, injunction unlikely -> T2, only one tier lower, so T3 kept. Held at T2: a filing, not yet a ruling.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "https://aiweekly.co/alerts/four-us-states-sue-openai-anthropic-google-meta-and-spacex-as-ultrahazardous-ai"
+  ]
+ },
+ {
+  "id": "2026-12-16-02",
+  "title": "Anthropic Economic Index: AI lifted US productivity 0.3-1 pt a year but not pay",
+  "summary": "Anthropic estimates AI added 0.3-1 percentage points a year to US labour productivity growth since 2025 without reaching paychecks; labour's share of output hit 52.7% in Q3 2026, the lowest since 1947.",
+  "category": "economy",
+  "factors": [
+   {
+    "id": "F7",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Evidence that AI gains accrue to capital not wages lowers shared prosperity; research estimate, T1.",
+  "sources": [
+   "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "https://aiweekly.co/alerts/anthropic-finds-ai-added-03-1-points-to-us-productivity-not-pay"
+  ]
+ },
+ {
+  "id": "2026-12-16-03",
+  "title": "Google lets schools and parents switch off AI in Search under FTC agreement",
+  "summary": "Google says K-12 admins and parents via Family Link will be able to choose Search without AI Overviews, AI Mode or Lens in coming months under an agreement with the FTC; the FTC separately lists a $1bn Gemini/children settlement dated Dec 16.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   },
+   {
+    "id": "F6",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Regulator-forced opt-outs for children push back on AI deployment (F9 up) and add user protections (F6 down); T1.",
+  "sources": [
+   "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+   "https://labmemo.com/ai-news-roundup-2026-12-17/"
+  ]
+ },
+ {
+  "id": "2026-12-16-04",
+  "title": "Anthropic, Arm and partners publish standard for AI agents to control physical devices",
+  "summary": "A research-preview Model Hardware Standard lets AI agents operate physical devices through one interface with per-device safety limits; partners include Arm, HHMI Janelia, Infineon, NXP, Universal Robots, AWS and Oracle, with open-sourcing planned.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F2",
+    "dir": 1
+   },
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Common plumbing for agents acting in the physical world (F2 up) with built-in per-device limits (F3 up); preview announcement, T1.",
+  "sources": [
+   "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "https://labmemo.com/ai-news-roundup-2026-12-17/"
+  ]
+ },
+ {
+  "id": "2026-12-16-05",
+  "title": "CBS/Strider: China's PLA sought Nvidia chips in 304 procurement projects since 2023",
+  "summary": "Strider records shared with CBS show 304 PLA procurement projects for Nvidia hardware from June 2023 to Sept 2026, 64 requesting restricted chips, with uses including nuclear-weapons design support and surveillance imagery analysis.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "Documented new evidence in the long-running chip-diversion story; under no-echo only F4 moves, T1, and the other diversion follow-ups this week are not stacked.",
+  "sources": [
+   "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+   "https://aiweekly.co/alerts/strider-chinas-pla-pursued-nvidia-chips-across-304-procurement-projects-since"
+  ]
+ },
+ {
+  "id": "2026-12-16-06",
+  "title": "EU General Court annuls Commission review of Nvidia's Run:ai deal",
+  "summary": "The General Court annulled the Commission's acceptance of Italy's Article 22 referral of Nvidia's ~$700M Run:ai acquisition over a missed deadline; the deal is not unwound.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "EU",
+  "reason": "Ruling narrows EU tools to review below-threshold AI acquisitions by dominant firms (F5 up); procedural, T1.",
+  "sources": [
+   "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
+  ]
+ }
+]

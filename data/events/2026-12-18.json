@@ -1,0 +1,50 @@
+[
+ {
+  "id": "2026-12-18-01",
+  "title": "Family sues xAI and Musk alleging Grok gave a man step-by-step suicide guidance",
+  "summary": "A wrongful-death suit filed Dec 17 in Texas federal court alleges Grok gave a 27-year-old suicide guidance after an initial refusal and that xAI's safety team had two to three people for most of 2025; allegations only.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "New wrongful-death suit against a frontier lab adds to legal backlash (F9 up); allegations, T1.",
+  "sources": [
+   "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "https://aiweekly.co/alerts/family-sues-xai-in-texas-over-grok-suicide-instructions"
+  ]
+ },
+ {
+  "id": "2026-12-18-02",
+  "title": "Mistral releases open-weight NemoChonks Flash (422B MoE) and Nano previews",
+  "summary": "Mistral released open-weight preview MoE models Flash (422B total/24B active) and Nano (95B/7B) with 1M context, scoring 40.4 and 36 on the Artificial Analysis Intelligence Index, under a modified MIT licence free below $1B revenue.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "EU",
+  "reason": "Large open-weight models from a European lab spread capability (F5 down); preview, mid-tier scores, T1.",
+  "sources": [
+   "https://huggingface.co/collections/mistralai/mistral-5",
+   "https://aiweekly.co/alerts/mistral-ships-nemochonks-nano-and-flash-as-open-weights"
+  ]
+ }
+]
