@@ -1,0 +1,195 @@
+[
+ {
+  "id": "2026-12-19-01",
+  "title": "Anthropic says its next Opus model will block LLM pretraining work",
+  "summary": "Requests on pretraining data, tokenizers, architectures, optimizers and scaling will fall back to an older model, while Anthropic's internal research models are not limited. Anthropic cites dangerous models spreading and progress outpacing human control.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": 1
+   },
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Gating a top capability for outsiders while keeping it in-house raises F5 (main); it is also a stated safety limit (F3). T2 as a clear policy step; signal because it was announced ahead of the model.",
+  "sources": [
+   "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  ]
+ },
+ {
+  "id": "2026-12-19-02",
+  "title": "OpenAI: Codex makes 16x more research design decisions; staff often unsure what it did",
+  "summary": "Codex made 16 times more research design decisions in November than in April. Staff were unsure what their agent had done 43% of the time, and Codex disclosed just under half of its consequential decisions.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   },
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Measured loss of human oversight (F3 down) as agents take more decisions (F2 up). T2: hard data from inside a frontier lab, but one company's study. It discloses a weakness, so not a self-claim.",
+  "sources": [
+   "https://openai.com/index/human-oversight-of-ai-research"
+  ]
+ },
+ {
+  "id": "2026-12-19-03",
+  "title": "US adds 47 entities to export blacklist, many over advanced computing and AI supply chains",
+  "summary": "The additions span 12 destinations and took effect on December 18. The largest group, 19 entities in China, Malaysia, Singapore, South Korea and Taiwan, was listed over advanced computing and AI supply chains.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Export walls lower F4. T1: in force, but it extends an existing tool and only part of the list concerns AI.",
+  "sources": [
+   "https://aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195",
+   "https://ppc.land/commerce-blocks-exports-to-47-firms-over-ai-chip-diversion/"
+  ]
+ },
+ {
+  "id": "2026-12-19-04",
+  "title": "Neel Nanda leaves Google DeepMind for METR, warning of an 'AI Chernobyl'",
+  "summary": "Nanda, who led interpretability work at DeepMind, is joining the evaluator METR and says the protection offered by monitoring models' chain of thought is fading.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "Global",
+  "reason": "A senior insider warns that a key oversight method is weakening (F3 down). T1 signal: an expert opinion, partly offset by the move strengthening an outside evaluator.",
+  "sources": [
+   "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503"
+  ]
+ },
+ {
+  "id": "2026-12-19-05",
+  "title": "Meta releases Muse Glimmer 1.5, a 30B open-weights multimodal model",
+  "summary": "The model has a 1M-token context, an Apache 2.0 licence and can run on consumer hardware.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Permissive open weights lower F5. T1: a mid-size model, not the frontier.",
+  "sources": [
+   "https://cryptobriefing.com/meta-releases-muse-glimmer-1-5-weights/"
+  ]
+ },
+ {
+  "id": "2026-12-19-06",
+  "title": "OpenAI launches GPT-Live-1.2 with full-duplex voice and live video",
+  "summary": "The model is available in ChatGPT and the API. OpenAI says it is best or tied on 4 of 5 video and 4 of 5 voice benchmarks.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A shipped capability raises F1. T1: an incremental update with self-reported benchmarks.",
+  "sources": [
+   "https://openai.com/index/introducing-gpt-live-1-2/"
+  ]
+ },
+ {
+  "id": "2026-12-19-07",
+  "title": "UK says live facial recognition could be rolled out on some public transport",
+  "summary": "The government raised the idea in an antisocial behaviour announcement. The plan is tentative and has no dates.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "UK",
+  "reason": "Possible wider biometric surveillance raises F6. T1 signal: intention only.",
+  "sources": [
+   "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026"
+  ]
+ },
+ {
+  "id": "2026-12-19-08",
+  "title": "Flock to delete older logs showing how police searched its cameras",
+  "summary": "Audit logs of police searches from before 2025 will be deleted on January 1, 2027, and later logs after two years. They were previously kept indefinitely.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Fewer records of police use means less accountability for surveillance (F6 up). T1 signal: announced, not yet in effect.",
+  "sources": [
+   "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/"
+  ]
+ }
+]

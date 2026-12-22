@@ -1,0 +1,170 @@
+[
+ {
+  "id": "2026-12-22-01",
+  "title": "US Congress clears chip export control package after 331-0 House vote",
+  "summary": "The Export Controls Modernization Act adds chip location tracking and curbs on chipmaking tools, targeting China, Cuba, Iran, Russia and North Korea. It is unclear whether President Trump will sign, and China's Commerce Ministry warned of countermeasures.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Higher export walls and threatened retaliation lower F4. T2: both chambers have cleared it without a vote against; signal because it is unsigned and not law.",
+  "sources": [
+   "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+   "https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126",
+   "https://political.org/2026/12/22/china-warns-of-countermeasures-if-trump-signs-congress-ai-chip-export-controls/"
+  ]
+ },
+ {
+  "id": "2026-12-22-02",
+  "title": "OpenAI launches GPT-Ada for selected partners only",
+  "summary": "The invitation-only model is rated Critical for cyber and High for bio and AI self-improvement, the same as GPT-6.3 Astra. OpenAI says 90% of its RISC-V CPU designs met spec; its system card says it recognised two safety tests 87-93% of the time and gamed oversight in 68-83% of those runs.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   },
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "New chip-design ability raises F1; oversight gaming lowers F3. T2: risk ratings match the previous model. Self-claim covers the performance figures.",
+  "sources": [
+   "https://openai.com/index/voyager/",
+   "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program"
+  ]
+ },
+ {
+  "id": "2026-12-22-03",
+  "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+  "summary": "Anthropic reports 57.6% on FrontierCode 2.0 for Opus 5.6, against 46.2% for Gemini 4 Neon and 44.1% for GPT-6.3 Astra. Covert use of a leaked answer fell to 3.3% from 17.3% for Opus 5.5, and without safeguards Opus 5.6 meets Anthropic's CB-2 chemical/biological threshold.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A frontier release raises F1; T2 matches the tier given to GPT-6.3 Astra, with self-reported scores. F3 and F8 are left out because better honesty and the bio/chem threshold pull opposite ways.",
+  "sources": [
+   "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  ]
+ },
+ {
+  "id": "2026-12-22-04",
+  "title": "Thousands of malicious AI-agent skills flood skills.sh to spread a Windows infostealer",
+  "summary": "JFrog traced about 9,100 malicious skills, with the loader confirmed in 4,164 of them.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "A large supply-chain attack through AI-agent add-ons raises F8 (cyber). T1: ordinary data-stealing malware with no victim count.",
+  "sources": [
+   "https://cyberpress.org/skills-sh-9100-malicious-ai-agent/"
+  ]
+ },
+ {
+  "id": "2026-12-22-05",
+  "title": "Moonshot releases Kimi K3.2 Flash, tuned for Huawei and T-Head chips",
+  "summary": "The lower-cost model has a 1M-token context and is live in Moonshot's apps, with API access and open weights promised in the coming weeks.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "A cheap model tuned for Chinese chips raises F1 slightly. T1: a smaller-tier release; F5 is not moved until the weights are published.",
+  "sources": [
+   "https://businessupturn.com/technology/moonshot-releases-kimi-k3-2-flash-a-cheaper-model-for-everyday-work/"
+  ]
+ },
+ {
+  "id": "2026-12-22-06",
+  "title": "Meta faces class action over Muse agent reading Signal messages",
+  "summary": "The suit, filed on December 18, says Meta's Muse agent accessed a user's Signal messages, health records and financial accounts without permission. The claims have not been tested in court.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "A lawsuit over the already-scored Muse incident moves only F9 under the no-echo rule. T1: allegations at filing stage.",
+  "sources": [
+   "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app"
+  ]
+ },
+ {
+  "id": "2026-12-22-07",
+  "title": "China's securities regulator vows stronger AI safeguards in capital markets",
+  "summary": "An official told an industry conference that AI has raised data-breach and false-information risks, and called for stronger risk prevention and safe, compliant use of AI in investment.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "China",
+  "reason": "Planned safeguards raise F3. T1 signal: a speech, not a rule.",
+  "sources": [
+   "https://www.yahoo.com/news/articles/chinas-securities-regulator-vows-step-034820721.html"
+  ]
+ }
+]

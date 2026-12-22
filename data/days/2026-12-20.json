@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-20",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.19,
+  "benevolent_dictator": 21.08,
+  "egalitarian_utopia": 7.98,
+  "protector_god": 13.49,
+  "gatekeeper": 15.52,
+  "enslaved_god": 34.25,
+  "conquerors": 32.37,
+  "descendants": 22.49,
+  "zookeeper": 21.79,
+  "orwell_1984": 24.0,
+  "reversion": 13.08,
+  "self_destruction": 32.52
+ },
+ "deltas": {
+  "libertarian_utopia": 0.04,
+  "benevolent_dictator": 0.06,
+  "egalitarian_utopia": 0.03,
+  "protector_god": 0.49,
+  "gatekeeper": 0.69,
+  "enslaved_god": 0.69,
+  "conquerors": 0.54,
+  "descendants": 0.67,
+  "zookeeper": 0.54,
+  "orwell_1984": -0.01,
+  "reversion": -0.69,
+  "self_destruction": -0.22
+ },
+ "targets": {
+  "libertarian_utopia": 20.19,
+  "benevolent_dictator": 21.08,
+  "egalitarian_utopia": 7.98,
+  "protector_god": 13.49,
+  "gatekeeper": 15.52,
+  "enslaved_god": 34.25,
+  "conquerors": 32.37,
+  "descendants": 22.49,
+  "zookeeper": 21.79,
+  "orwell_1984": 24.0,
+  "reversion": 13.08,
+  "self_destruction": 32.52
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.23,
+  "benevolent_dictator": 0.01,
+  "egalitarian_utopia": -0.17,
+  "protector_god": 0.09,
+  "gatekeeper": 0.06,
+  "enslaved_god": 0.08,
+  "conquerors": 0.85,
+  "descendants": 0.58,
+  "zookeeper": 0.76,
+  "orwell_1984": -0.01,
+  "reversion": 0.4,
+  "self_destruction": 0.21
+ },
+ "factors": {
+  "F1": 76.75,
+  "F2": 52.46,
+  "F3": 33.07,
+  "F4": 25.2,
+  "F5": 63.17,
+  "F6": 46.2,
+  "F7": 33.47,
+  "F8": 65.04,
+  "F9": 48.31,
+  "F10": 20.95
+ },
+ "factor_deltas": {
+  "F1": 1.16,
+  "F2": -0.04,
+  "F3": 0.01,
+  "F4": 0.34,
+  "F5": -0.02,
+  "F6": 0.23,
+  "F7": 0.01,
+  "F8": -0.04,
+  "F9": 0.02,
+  "F10": -0.01
+ },
+ "composites": {
+  "horizon_balance": -11.99,
+  "families": {
+   "flourishing": 15.68,
+   "contained": 24.88,
+   "successors": 25.55,
+   "stalled": 23.2
+  },
+  "news_heat": 2.37,
+  "evidence": "medium",
+  "event_count": 5
+ },
+ "badges": [
+  "crossover"
+ ],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.04,
+  "benevolent_dictator": -0.03,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.07,
+  "gatekeeper": -0.06,
+  "enslaved_god": -0.07,
+  "conquerors": -0.1,
+  "descendants": -0.1,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.02,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "OpenAI posts AI-made proof on a Millennium Prize math problem",
+  "body": "OpenAI published an AI-generated proof of the rank part of the Birch and Swinnerton-Dyer conjecture. An MIT mathematician independently verified the computer-checked version, but the work is not peer reviewed. It raised Capability Velocity by 1.28, the largest push of the day. The 29-country World AI Cooperation Organization began work in Shanghai (Global Coordination +0.40), while the US Senate passed a chip export control package (-0.06). Germany cleared a law letting its spy agencies use non-EU facial recognition vendors (Surveillance & Control +0.24). A poll found about 70% of Americans worry AI could cause a major crisis within a year. Gatekeeper and Enslaved God rose, and Reversion fell. Successors still lead Contained. The Horizon Balance fell to -11.99 from -11.93.",
+  "movers_note": "Gatekeeper +0.7, mostly from the OpenAI proof (+0.51) and the World AI Cooperation Organization (+0.28). Enslaved God +0.7, from the OpenAI proof (+0.77), less fading earlier news (-0.07). Reversion -0.7, from the OpenAI proof (-0.77), partly offset by the crisis poll (+0.07).",
+  "coming_up": [
+   "US House vote on the chip export control package",
+   "Most of Germany's intelligence reforms take effect on December 31"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-20-01",
+   "title": "OpenAI posts AI-made proof of the rank part of the Birch and Swinnerton-Dyer conjecture",
+   "summary": "An unreleased internal model produced the 896-page proof, with a Lean formalization of about 2.1M lines that MIT's Andrew Sutherland independently verified. It is not peer reviewed, the full formula is not settled and the Clay institute has not commented.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T3",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "A result on a Millennium Prize Problem is a major capability step (F1). Sceptic pass gives T2 for missing peer review, one tier lower, so T3 stands; not T4 because experts have not unpacked it. The Lean proof was checked independently.",
+   "sources": [
+    "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+    "https://www.datacamp.com/blog/openai-claims-proof-birch-and-swinnerton-dyer",
+    "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+   ],
+   "points": 1.6,
+   "contribution": {
+    "protector_god": 0.64,
+    "gatekeeper": 0.51,
+    "enslaved_god": 0.77,
+    "conquerors": 0.64,
+    "descendants": 0.77,
+    "zookeeper": 0.64,
+    "orwell_1984": -0.38,
+    "reversion": -0.77
+   },
+   "factor_effect": {
+    "F1": 1.28
+   }
+  },
+  {
+   "id": "2026-12-20-02",
+   "title": "China-based World AI Cooperation Organization begins work with 29 founding countries",
+   "summary": "The body opened in Shanghai on December 19 with about 300 delegates and its first secretary-general. Founders include Russia, Brazil, South Africa, Pakistan and Indonesia, but no Western country.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "China",
+   "reason": "A working multi-country AI body raises F4. T2: 29 states and a functioning organisation; not higher because Western states are absent and it could harden rival blocs.",
+   "sources": [
+    "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/"
+   ],
+   "points": 0.4,
+   "contribution": {
+    "gatekeeper": 0.28,
+    "orwell_1984": 0.16,
+    "self_destruction": -0.2
+   },
+   "factor_effect": {
+    "F4": 0.4
+   }
+  },
+  {
+   "id": "2026-12-20-03",
+   "title": "Germany clears law letting spy agencies use non-EU facial recognition vendors",
+   "summary": "The Bundesrat approved intelligence reforms that let the BND and BfV run biometric matching through non-EU vendors when no equivalent exists. Most provisions take effect on December 31.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F6",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "EU",
+   "reason": "Broader legal power for biometric matching by intelligence services raises F6. T2: a cleared law with a near start date, limited to one country and conditional use.",
+   "sources": [
+    "https://www.biometricupdate.com/202612/germany-opens-door-to-foreign-facial-recognition-providers-under-intelligence-reforms"
+   ],
+   "points": 0.24,
+   "contribution": {
+    "benevolent_dictator": 0.1,
+    "protector_god": -0.07,
+    "orwell_1984": 0.22
+   },
+   "factor_effect": {
+    "F6": 0.24
+   }
+  },
+  {
+   "id": "2026-12-20-04",
+   "title": "US Senate unanimously passes chip export control package",
+   "summary": "The Export Controls Modernization Act combines the AI OVERWATCH, Chip Security and MATCH acts. It passed by unanimous consent early on December 20 and goes to the House.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Tighter export walls lower F4. T1 signal: one chamber only.",
+   "sources": [
+    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "https://political.org/2026/12/20/senate-unanimously-passes-chip-export-control-package-amid-nvidia-scandal-sending-it-to-the-house/"
+   ],
+   "points": 0.06,
+   "contribution": {
+    "gatekeeper": -0.04,
+    "orwell_1984": -0.02,
+    "self_destruction": 0.03
+   },
+   "factor_effect": {
+    "F4": -0.06
+   }
+  },
+  {
+   "id": "2026-12-20-05",
+   "title": "Poll: about 70% of Americans worry AI could cause a major US crisis within a year",
+   "summary": "In a Washington Post-Ipsos poll of 2,473 adults, 68% said there is too little federal AI regulation. The share calling AI bad for society fell to 53% from 57% in October.",
+   "category": "society",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "US",
+   "reason": "Broad worry and demand for regulation raise F9. T1 signal: a poll, similar in theme to the scored Pew survey, with one measure easing.",
+   "sources": [
+    "https://www.latintimes.com/americans-fear-ai-driven-crisis-poll-603196",
+    "https://web.matrixnews.in/news/zrxtx75zfx7sq/poll-finds-most-americans-fear-ai-crisis-in-the-next-year"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "reversion": 0.07
+   },
+   "factor_effect": {
+    "F9": 0.07
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "headline": "Anthropic limits pretraining help; OpenAI staff lose track of Codex decisions",
+ "body": "Two frontier-lab disclosures led the day. Anthropic said its next Opus model will block work on training new language models, which raised Power Concentration by 0.50 and Alignment & Control by 0.25. An OpenAI study found that staff were unsure what their Codex agent had done 43% of the time, lowering Alignment & Control by 0.50 and raising AI Autonomy by 0.25. The US added 47 entities to its export blacklist (Global Coordination -0.10), and a UK plan for facial recognition on public transport raised Surveillance & Control by 0.09. Zookeeper and Conquerors rose, while Libertarian Utopia and Egalitarian Utopia fell. Successors still lead Contained. The Horizon Balance fell to -11.93 from -11.49.",
+ "movers_note": "Zookeeper +0.4, mostly from the Codex oversight study (+0.40) and the Anthropic pretraining block (+0.07). Libertarian Utopia -0.4, from the Codex study (-0.25) and the Anthropic block (-0.17). Egalitarian Utopia -0.3, mostly from the Codex study (-0.25) and the Anthropic block (-0.07).",
+ "coming_up": [
+  "Flock deletes pre-2025 police search logs on January 1, 2027"
+ ]
+}

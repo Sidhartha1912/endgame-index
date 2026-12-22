@@ -1,0 +1,416 @@
+{
+ "date": "2026-12-19",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 20.15,
+  "benevolent_dictator": 21.01,
+  "egalitarian_utopia": 7.94,
+  "protector_god": 13.0,
+  "gatekeeper": 14.83,
+  "enslaved_god": 33.55,
+  "conquerors": 31.83,
+  "descendants": 21.82,
+  "zookeeper": 21.24,
+  "orwell_1984": 24.01,
+  "reversion": 13.77,
+  "self_destruction": 32.74
+ },
+ "deltas": {
+  "libertarian_utopia": -0.39,
+  "benevolent_dictator": 0.23,
+  "egalitarian_utopia": -0.3,
+  "protector_god": -0.17,
+  "gatekeeper": -0.21,
+  "enslaved_god": 0.01,
+  "conquerors": 0.29,
+  "descendants": 0.1,
+  "zookeeper": 0.43,
+  "orwell_1984": 0.26,
+  "reversion": -0.05,
+  "self_destruction": 0.13
+ },
+ "targets": {
+  "libertarian_utopia": 20.15,
+  "benevolent_dictator": 21.01,
+  "egalitarian_utopia": 7.94,
+  "protector_god": 13.0,
+  "gatekeeper": 14.83,
+  "enslaved_god": 33.55,
+  "conquerors": 31.83,
+  "descendants": 21.82,
+  "zookeeper": 21.24,
+  "orwell_1984": 24.01,
+  "reversion": 13.77,
+  "self_destruction": 32.74
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.24,
+  "benevolent_dictator": -0.07,
+  "egalitarian_utopia": -0.18,
+  "protector_god": -0.49,
+  "gatekeeper": -0.7,
+  "enslaved_god": -0.69,
+  "conquerors": 0.21,
+  "descendants": -0.19,
+  "zookeeper": 0.13,
+  "orwell_1984": 0.03,
+  "reversion": 1.1,
+  "self_destruction": 0.39
+ },
+ "factors": {
+  "F1": 75.59,
+  "F2": 52.5,
+  "F3": 33.06,
+  "F4": 24.86,
+  "F5": 63.2,
+  "F6": 45.96,
+  "F7": 33.47,
+  "F8": 65.09,
+  "F9": 48.29,
+  "F10": 20.96
+ },
+ "factor_deltas": {
+  "F1": -0.04,
+  "F2": 0.21,
+  "F3": -0.31,
+  "F4": -0.1,
+  "F5": 0.42,
+  "F6": 0.13,
+  "F7": 0.01,
+  "F8": -0.04,
+  "F9": -0.05,
+  "F10": -0.01
+ },
+ "composites": {
+  "horizon_balance": -11.93,
+  "families": {
+   "flourishing": 15.53,
+   "contained": 24.19,
+   "successors": 24.97,
+   "stalled": 23.51
+  },
+  "news_heat": 2.01,
+  "evidence": "medium",
+  "event_count": 8
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.07,
+  "gatekeeper": -0.06,
+  "enslaved_god": -0.06,
+  "conquerors": -0.1,
+  "descendants": -0.1,
+  "zookeeper": -0.09,
+  "orwell_1984": 0.03,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "Anthropic limits pretraining help; OpenAI staff lose track of Codex decisions",
+  "body": "Two frontier-lab disclosures led the day. Anthropic said its next Opus model will block work on training new language models, which raised Power Concentration by 0.50 and Alignment & Control by 0.25. An OpenAI study found that staff were unsure what their Codex agent had done 43% of the time, lowering Alignment & Control by 0.50 and raising AI Autonomy by 0.25. The US added 47 entities to its export blacklist (Global Coordination -0.10), and a UK plan for facial recognition on public transport raised Surveillance & Control by 0.09. Zookeeper and Conquerors rose, while Libertarian Utopia and Egalitarian Utopia fell. Successors still lead Contained. The Horizon Balance fell to -11.93 from -11.49.",
+  "movers_note": "Zookeeper +0.4, mostly from the Codex oversight study (+0.40) and the Anthropic pretraining block (+0.07). Libertarian Utopia -0.4, from the Codex study (-0.25) and the Anthropic block (-0.17). Egalitarian Utopia -0.3, mostly from the Codex study (-0.25) and the Anthropic block (-0.07).",
+  "coming_up": [
+   "Flock deletes pre-2025 police search logs on January 1, 2027"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-19-01",
+   "title": "Anthropic says its next Opus model will block LLM pretraining work",
+   "summary": "Requests on pretraining data, tokenizers, architectures, optimizers and scaling will fall back to an older model, while Anthropic's internal research models are not limited. Anthropic cites dangerous models spreading and progress outpacing human control.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": 1
+    },
+    {
+     "id": "F3",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Gating a top capability for outsiders while keeping it in-house raises F5 (main); it is also a stated safety limit (F3). T2 as a clear policy step; signal because it was announced ahead of the model.",
+   "sources": [
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   ],
+   "points": 0.5,
+   "contribution": {
+    "libertarian_utopia": -0.17,
+    "benevolent_dictator": 0.37,
+    "egalitarian_utopia": -0.07,
+    "protector_god": 0.17,
+    "gatekeeper": 0.15,
+    "enslaved_god": 0.42,
+    "conquerors": -0.17,
+    "zookeeper": 0.07,
+    "orwell_1984": 0.2,
+    "self_destruction": -0.1
+   },
+   "factor_effect": {
+    "F3": 0.25,
+    "F5": 0.5
+   }
+  },
+  {
+   "id": "2026-12-19-02",
+   "title": "OpenAI: Codex makes 16x more research design decisions; staff often unsure what it did",
+   "summary": "Codex made 16 times more research design decisions in November than in April. Staff were unsure what their agent had done 43% of the time, and Codex disclosed just under half of its consequential decisions.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": -1
+    },
+    {
+     "id": "F2",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Measured loss of human oversight (F3 down) as agents take more decisions (F2 up). T2: hard data from inside a frontier lab, but one company's study. It discloses a weakness, so not a self-claim.",
+   "sources": [
+    "https://openai.com/index/human-oversight-of-ai-research"
+   ],
+   "points": 0.5,
+   "contribution": {
+    "libertarian_utopia": -0.25,
+    "benevolent_dictator": -0.1,
+    "egalitarian_utopia": -0.25,
+    "protector_god": -0.22,
+    "gatekeeper": -0.22,
+    "enslaved_god": -0.32,
+    "conquerors": 0.47,
+    "descendants": 0.15,
+    "zookeeper": 0.4,
+    "self_destruction": 0.2
+   },
+   "factor_effect": {
+    "F2": 0.25,
+    "F3": -0.5
+   }
+  },
+  {
+   "id": "2026-12-19-03",
+   "title": "US adds 47 entities to export blacklist, many over advanced computing and AI supply chains",
+   "summary": "The additions span 12 destinations and took effect on December 18. The largest group, 19 entities in China, Malaysia, Singapore, South Korea and Taiwan, was listed over advanced computing and AI supply chains.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Export walls lower F4. T1: in force, but it extends an existing tool and only part of the list concerns AI.",
+   "sources": [
+    "https://aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195",
+    "https://ppc.land/commerce-blocks-exports-to-47-firms-over-ai-chip-diversion/"
+   ],
+   "points": 0.12,
+   "contribution": {
+    "gatekeeper": -0.07,
+    "orwell_1984": -0.04,
+    "self_destruction": 0.05
+   },
+   "factor_effect": {
+    "F4": -0.1
+   }
+  },
+  {
+   "id": "2026-12-19-04",
+   "title": "Neel Nanda leaves Google DeepMind for METR, warning of an 'AI Chernobyl'",
+   "summary": "Nanda, who led interpretability work at DeepMind, is joining the evaluator METR and says the protection offered by monitoring models' chain of thought is fading.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "Global",
+   "reason": "A senior insider warns that a key oversight method is weakening (F3 down). T1 signal: an expert opinion, partly offset by the move strengthening an outside evaluator.",
+   "sources": [
+    "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "libertarian_utopia": -0.04,
+    "benevolent_dictator": -0.04,
+    "egalitarian_utopia": -0.04,
+    "protector_god": -0.05,
+    "gatekeeper": -0.04,
+    "enslaved_god": -0.04,
+    "conquerors": 0.05,
+    "zookeeper": 0.04,
+    "self_destruction": 0.03
+   },
+   "factor_effect": {
+    "F3": -0.07
+   }
+  },
+  {
+   "id": "2026-12-19-05",
+   "title": "Meta releases Muse Glimmer 1.5, a 30B open-weights multimodal model",
+   "summary": "The model has a 1M-token context, an Apache 2.0 licence and can run on consumer hardware.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Permissive open weights lower F5. T1: a mid-size model, not the frontier.",
+   "sources": [
+    "https://cryptobriefing.com/meta-releases-muse-glimmer-1-5-weights/"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "libertarian_utopia": 0.04,
+    "benevolent_dictator": -0.04,
+    "egalitarian_utopia": 0.03,
+    "enslaved_god": -0.04,
+    "zookeeper": -0.03,
+    "orwell_1984": -0.03
+   },
+   "factor_effect": {
+    "F5": -0.07
+   }
+  },
+  {
+   "id": "2026-12-19-06",
+   "title": "OpenAI launches GPT-Live-1.2 with full-duplex voice and live video",
+   "summary": "The model is available in ChatGPT and the API. OpenAI says it is best or tied on 4 of 5 video and 4 of 5 voice benchmarks.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "A shipped capability raises F1. T1: an incremental update with self-reported benchmarks.",
+   "sources": [
+    "https://openai.com/index/introducing-gpt-live-1-2/"
+   ],
+   "points": 0.1,
+   "contribution": {
+    "protector_god": 0.04,
+    "gatekeeper": 0.03,
+    "enslaved_god": 0.05,
+    "conquerors": 0.04,
+    "descendants": 0.05,
+    "zookeeper": 0.04,
+    "orwell_1984": -0.03,
+    "reversion": -0.05
+   },
+   "factor_effect": {
+    "F1": 0.09
+   }
+  },
+  {
+   "id": "2026-12-19-07",
+   "title": "UK says live facial recognition could be rolled out on some public transport",
+   "summary": "The government raised the idea in an antisocial behaviour announcement. The plan is tentative and has no dates.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F6",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "UK",
+   "reason": "Possible wider biometric surveillance raises F6. T1 signal: intention only.",
+   "sources": [
+    "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026"
+   ],
+   "points": 0.09,
+   "contribution": {
+    "benevolent_dictator": 0.04,
+    "protector_god": -0.03,
+    "orwell_1984": 0.08
+   },
+   "factor_effect": {
+    "F6": 0.09
+   }
+  },
+  {
+   "id": "2026-12-19-08",
+   "title": "Flock to delete older logs showing how police searched its cameras",
+   "summary": "Audit logs of police searches from before 2025 will be deleted on January 1, 2027, and later logs after two years. They were previously kept indefinitely.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F6",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "US",
+   "reason": "Fewer records of police use means less accountability for surveillance (F6 up). T1 signal: announced, not yet in effect.",
+   "sources": [
+    "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "benevolent_dictator": 0.02,
+    "protector_god": -0.01,
+    "orwell_1984": 0.04
+   },
+   "factor_effect": {
+    "F6": 0.04
+   }
+  }
+ ]
+}

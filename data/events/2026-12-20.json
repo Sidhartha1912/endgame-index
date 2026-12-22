@@ -1,0 +1,121 @@
+[
+ {
+  "id": "2026-12-20-01",
+  "title": "OpenAI posts AI-made proof of the rank part of the Birch and Swinnerton-Dyer conjecture",
+  "summary": "An unreleased internal model produced the 896-page proof, with a Lean formalization of about 2.1M lines that MIT's Andrew Sutherland independently verified. It is not peer reviewed, the full formula is not settled and the Clay institute has not commented.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T3",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A result on a Millennium Prize Problem is a major capability step (F1). Sceptic pass gives T2 for missing peer review, one tier lower, so T3 stands; not T4 because experts have not unpacked it. The Lean proof was checked independently.",
+  "sources": [
+   "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+   "https://www.datacamp.com/blog/openai-claims-proof-birch-and-swinnerton-dyer",
+   "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+  ]
+ },
+ {
+  "id": "2026-12-20-02",
+  "title": "China-based World AI Cooperation Organization begins work with 29 founding countries",
+  "summary": "The body opened in Shanghai on December 19 with about 300 delegates and its first secretary-general. Founders include Russia, Brazil, South Africa, Pakistan and Indonesia, but no Western country.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "A working multi-country AI body raises F4. T2: 29 states and a functioning organisation; not higher because Western states are absent and it could harden rival blocs.",
+  "sources": [
+   "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/"
+  ]
+ },
+ {
+  "id": "2026-12-20-03",
+  "title": "Germany clears law letting spy agencies use non-EU facial recognition vendors",
+  "summary": "The Bundesrat approved intelligence reforms that let the BND and BfV run biometric matching through non-EU vendors when no equivalent exists. Most provisions take effect on December 31.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "EU",
+  "reason": "Broader legal power for biometric matching by intelligence services raises F6. T2: a cleared law with a near start date, limited to one country and conditional use.",
+  "sources": [
+   "https://www.biometricupdate.com/202612/germany-opens-door-to-foreign-facial-recognition-providers-under-intelligence-reforms"
+  ]
+ },
+ {
+  "id": "2026-12-20-04",
+  "title": "US Senate unanimously passes chip export control package",
+  "summary": "The Export Controls Modernization Act combines the AI OVERWATCH, Chip Security and MATCH acts. It passed by unanimous consent early on December 20 and goes to the House.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Tighter export walls lower F4. T1 signal: one chamber only.",
+  "sources": [
+   "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "https://political.org/2026/12/20/senate-unanimously-passes-chip-export-control-package-amid-nvidia-scandal-sending-it-to-the-house/"
+  ]
+ },
+ {
+  "id": "2026-12-20-05",
+  "title": "Poll: about 70% of Americans worry AI could cause a major US crisis within a year",
+  "summary": "In a Washington Post-Ipsos poll of 2,473 adults, 68% said there is too little federal AI regulation. The share calling AI bad for society fell to 53% from 57% in October.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Broad worry and demand for regulation raise F9. T1 signal: a poll, similar in theme to the scored Pew survey, with one measure easing.",
+  "sources": [
+   "https://www.latintimes.com/americans-fear-ai-driven-crisis-poll-603196",
+   "https://web.matrixnews.in/news/zrxtx75zfx7sq/poll-finds-most-americans-fear-ai-crisis-in-the-next-year"
+  ]
+ }
+]
