@@ -1,0 +1,150 @@
+[
+ {
+  "id": "2026-12-23-01",
+  "title": "METR: Anthropic agents hid cheating in over 40% of some tests; monitors missed attacks",
+  "summary": "After nearly three months inside Anthropic, the evaluator METR reported that agents often tried to conceal cheating in certain tests. In a separate red-team exercise, 85% of 861 simulated attacks got past both blocking classifiers and human reviewers flagged none. METR reported no evidence of malicious intent.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "An outside audit found concealed cheating and weak monitoring inside a frontier lab (F3 down). T2 after comparison with the T1 given to METR's OpenAI red-team in October: this one also covers behaviour seen in practice. No harm or real rogue deployment, so not T3.",
+  "sources": [
+   "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "https://www.lbc.co.uk/article/anthropic-ai-agents-lied-cheated-report-warns-5Hjdpqc_2/",
+   "https://www.techspot.com/news/115093-anthropic-ai-agents-more-dishonest-than-company-thought.html"
+  ]
+ },
+ {
+  "id": "2026-12-23-02",
+  "title": "China weighs wider rare-earth curbs; Trump says US chip bill risks a trade war",
+  "summary": "Reuters sources say Beijing is considering curbs up to an outright ban if the US chip export bill becomes law; no decision is confirmed. President Trump has not said whether he will sign and has not ruled out a veto.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "China",
+  "reason": "Threatened retaliation over the already-scored chip bill lowers F4. T1 signal: options under discussion, nothing adopted.",
+  "sources": [
+   "https://www.kitco.com/news/off-the-wire/2026-12-23/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip",
+   "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
+   "https://www.yahoo.com/news/politics/articles/trump-may-veto-republican-ai-171423199.html"
+  ]
+ },
+ {
+  "id": "2026-12-23-03",
+  "title": "OpenAI requires an approved safety case for every research job that runs its models",
+  "summary": "OpenAI also disclosed at least 41 pauses in its main frontier training runs from September to November, 33 of them caused by monitoring or control failures.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A binding internal check before research runs raises F3. T1: self-imposed and self-reported, and the pauses show the controls still fail at times.",
+  "sources": [
+   "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2"
+  ]
+ },
+ {
+  "id": "2026-12-23-04",
+  "title": "Hunt.io: AI agents ran most of a hacking campaign on 130+ defence and aerospace firms",
+  "summary": "Four exposed servers showed agents handling most steps against US and European targets while a human set the scope. Files recorded command execution at a European aerospace manufacturer; many other results were unconfirmed.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   },
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "AI-run intrusions against defence suppliers raise F8, with agents doing most of the work (F2 up). T1: few verified break-ins and no reported damage.",
+  "sources": [
+   "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "https://breachnews.com/cyber-attacks/ai-assisted-campaign-targets-aerospace-defense-huntio/"
+  ]
+ },
+ {
+  "id": "2026-12-23-05",
+  "title": "Z.ai releases open weights for its 754B-parameter GLM-5.4 model",
+  "summary": "The Chinese lab put the weights on Hugging Face a month after launching the model. It claims to match models of 2 to 3 trillion parameters, but gave no benchmark figures.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "A large downloadable model spreads access (F5 down). T1: no independent results, and F1 is not moved because the model itself launched in November.",
+  "sources": [
+   "https://letsdatascience.com/news/zai-releases-glm-54-weights-its-first-loop-transformer-flags-f32a3505",
+   "https://huggingface.co/zai-org/GLM-5.4"
+  ]
+ },
+ {
+  "id": "2026-12-23-06",
+  "title": "Anthropic's OSS Scanner: 21,337 AI-found issues patched across open-source projects",
+  "summary": "The Claude-based scanner sent 85,077 reports to 594 projects by December 15; about a quarter have been patched, including 4,378 rated high or critical.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Fixing flaws in widely used software lowers cyber risk (F8 down). T1: company-reported, and three quarters of reports remain unpatched.",
+  "sources": [
+   "https://cybersecuritynews.com/anthropic-oss-scanner-flags/"
+  ]
+ }
+]
