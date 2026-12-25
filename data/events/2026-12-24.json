@@ -1,0 +1,232 @@
+[
+ {
+  "id": "2026-12-24-01",
+  "title": "Dutch court orders Meta to stop selling its camera smart glasses in the Netherlands",
+  "summary": "An Amsterdam court found the glasses raise the risk of covert filming and barred Meta from training AI on recordings of people in the Netherlands. Fines of EUR100,000 a day start on January 18. Meta will appeal.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": -1
+   },
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "EU",
+  "reason": "A court blocks a covert-recording device and AI training on its footage (F6 down) and restricts an AI consumer product (F9 up). T1: one country, an interim ruling, appeal coming.",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+   "https://money.usnews.com/investing/news/articles/2026-12-24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands"
+  ]
+ },
+ {
+  "id": "2026-12-24-02",
+  "title": "New York signs law widening its data-center moratorium and extending it through 2027",
+  "summary": "Governor Hochul signed the bill just before a midnight deadline. The construction pause now covers projects of 36 megawatts and up, against 50 under her July order. Amendments go to a vote in January.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "A statewide pause on AI infrastructure becomes law, reaches smaller projects and lasts longer (F9 up). T2 like the July order, but marked as a development of it.",
+  "sources": [
+   "https://www.wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+  ]
+ },
+ {
+  "id": "2026-12-24-03",
+  "title": "Trump says he will sign the chip export control bill, ruling out a veto",
+  "summary": "He told NBC News the bill 'can cause lots of problems' but that he will sign it. Congress passed it unanimously this week. No signing date was given.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "Removes the main doubt over an already-scored export wall that China has promised to answer (F4 down). T1 signal: a stated intention; the signing itself is scored when it happens.",
+  "sources": [
+   "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+   "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+  ]
+ },
+ {
+  "id": "2026-12-24-04",
+  "title": "India opens consultation on AI regulation, asks if frontier models need pre-release tests",
+  "summary": "The IT ministry's paper asks 26 questions on risks, liability and possible laws, with comments due by January 31, 2027. It takes no position on whether a new AI law is needed.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": 1
+   },
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "national",
+  "track": "signal",
+  "region": "India",
+  "reason": "A formal step towards AI rules (F4 up) that raises mandatory model evaluations (F3 up). T1 signal: questions only, no decision. Follows the plan scored on 23 October.",
+  "sources": [
+   "https://www.thehansindia.com/business/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-1155376",
+   "https://casrai.org/news/india-ai-regulatory-framework-consultation-paper-2026"
+  ]
+ },
+ {
+  "id": "2026-12-24-05",
+  "title": "Altman calls for a US federal agency with power to limit the most capable AI systems",
+  "summary": "The OpenAI chief said the agency should cover only the few systems that could cause catastrophic harm, and require safety cases when a model crosses a set ceiling.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": 1
+   },
+   {
+    "id": "F3",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "A lab leader backs binding oversight (F4 up) with safety cases and capability limits (F3 up). T1 signal: a proposal with no bill behind it; follows his December 1 call for limits.",
+  "sources": [
+   "https://qz.com/how-openais-calls-for-ai-oversight-led-to-a-federal-agency-proposal",
+   "https://betanews.com/article/altman-federal-ai-agency-capability-limits/"
+  ]
+ },
+ {
+  "id": "2026-12-24-06",
+  "title": "Pentagon cyber strategy backs AI agents in defence and a more offensive posture",
+  "summary": "The 2026 strategy says AI helps attackers automate break-ins, plans faster AI adoption across cyber missions, and calls frontier models targets that must be secured.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "A more offensive, AI-enabled military cyber posture adds to arms-race pressure (F8 up). T1 signal: a strategy summary, with no new system or budget.",
+  "sources": [
+   "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+   "https://www.pymnts.com/cybersecurity/2026/pentagon-goes-offense-against-cyber-threats/"
+  ]
+ },
+ {
+  "id": "2026-12-24-07",
+  "title": "Microsoft finds hundreds of open attacker servers running AI hacking agents",
+  "summary": "One setup made over 17,000 model calls in five days, for about $30, against 25 financial hostnames. Another exposed server held about 19 million stolen records.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "Shows how cheap and widespread agent-run hacking has become (F8 up). T1 development: adds scale to a trend already scored; victims are unnamed.",
+  "sources": [
+   "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "https://aiweekly.co/alerts/microsoft-30-agentic-campaign-hit-25-financial-hostnames"
+  ]
+ },
+ {
+  "id": "2026-12-24-08",
+  "title": "Tencent releases open weights for Hy4.1 flash, a 220B-parameter multimodal model",
+  "summary": "The model reads text and images, with a context of about one million tokens. Tencent reports 74.9% on a computer-use test, up 6.8 points from the previous version. Large commercial users need a separate licence.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   },
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "Another capable downloadable model spreads access (F5 down) with a small capability step (F1 up). T1: vendor-reported scores and a restricted licence.",
+  "sources": [
+   "https://mlq.ai/news/tencent-releases-open-weight-hy41-flash-220b-parameters-12b-active/",
+   "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+  ]
+ },
+ {
+  "id": "2026-12-24-09",
+  "title": "Google opens Gemini Helium for cyber to vetted security defenders",
+  "summary": "Google says the model fixes software flaws almost as well as its larger Neon model at half the cost. Only approved accounts can use it, with 30 days of logging to spot abuse.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Cheaper patching for vetted defenders slightly lowers cyber risk (F8 down). T1: company-reported results and limited access.",
+  "sources": [
+   "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+  ]
+ }
+]
