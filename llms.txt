@@ -2,11 +2,11 @@
 
 > A daily, evidence-weighted reading of AI news against the 12 long-term futures for humanity and AI described by MIT physicist Max Tegmark in his 2017 book Life 3.0. Each scenario gets a plausibility score from 1 to 99 (not a probability), recomputed every night at 11:59 PM India time from rated, sourced news events. Built and run by Sidhartha Rajput; independent and not affiliated with MIT, Max Tegmark or the Future of Life Institute.
 
-Latest reading: 24 December 2026. Highest endings: Conquerors (33.5), Enslaved God (33.5), Self-Destruction (33.3). Horizon Balance: -13.16 (from -100, dark endings ahead, to +100, bright endings ahead).
+Latest reading: 25 December 2026. Highest endings: Self-Destruction (33.5), Conquerors (33.5), Enslaved God (33.3). Horizon Balance: -13.30 (from -100, dark endings ahead, to +100, bright endings ahead).
 
 ## Key pages
 - [Today's reading](https://endgameindex.com/): all 12 scores and today's summary
-- [Latest summary of the day](https://endgameindex.com/day/2026-12-24/): what happened in AI news and what moved
+- [Latest summary of the day](https://endgameindex.com/day/2026-12-25/): what happened in AI news and what moved
 - [Every day since 14 April 2026](https://endgameindex.com/history/): daily pages and monthly recaps
 - [How it is scored](https://endgameindex.com/scoring/): factors, rubric, recipes and rules (v1.3.0)
 - [About](https://endgameindex.com/about/): method, author, limits

@@ -1,0 +1,485 @@
+{
+ "date": "2026-12-25",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 19.56,
+  "benevolent_dictator": 20.32,
+  "egalitarian_utopia": 7.35,
+  "protector_god": 12.69,
+  "gatekeeper": 14.66,
+  "enslaved_god": 33.33,
+  "conquerors": 33.48,
+  "descendants": 22.57,
+  "zookeeper": 22.42,
+  "orwell_1984": 23.71,
+  "reversion": 13.16,
+  "self_destruction": 33.49
+ },
+ "deltas": {
+  "libertarian_utopia": -0.1,
+  "benevolent_dictator": -0.08,
+  "egalitarian_utopia": -0.08,
+  "protector_god": -0.15,
+  "gatekeeper": -0.14,
+  "enslaved_god": -0.13,
+  "conquerors": 0.01,
+  "descendants": -0.11,
+  "zookeeper": -0.06,
+  "orwell_1984": 0.02,
+  "reversion": 0.18,
+  "self_destruction": 0.18
+ },
+ "targets": {
+  "libertarian_utopia": 19.56,
+  "benevolent_dictator": 20.32,
+  "egalitarian_utopia": 7.35,
+  "protector_god": 12.69,
+  "gatekeeper": 14.66,
+  "enslaved_god": 33.33,
+  "conquerors": 33.48,
+  "descendants": 22.57,
+  "zookeeper": 22.42,
+  "orwell_1984": 23.71,
+  "reversion": 13.16,
+  "self_destruction": 33.49
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.98,
+  "benevolent_dictator": -0.46,
+  "egalitarian_utopia": -0.9,
+  "protector_god": -0.48,
+  "gatekeeper": -0.38,
+  "enslaved_god": -0.22,
+  "conquerors": 1.95,
+  "descendants": 0.85,
+  "zookeeper": 1.61,
+  "orwell_1984": -0.05,
+  "reversion": -0.66,
+  "self_destruction": 0.89
+ },
+ "factors": {
+  "F1": 76.74,
+  "F2": 52.65,
+  "F3": 31.75,
+  "F4": 25.03,
+  "F5": 62.84,
+  "F6": 46.1,
+  "F7": 33.51,
+  "F8": 65.37,
+  "F9": 48.26,
+  "F10": 20.92
+ },
+ "factor_deltas": {
+  "F1": -0.14,
+  "F2": -0.04,
+  "F3": -0.09,
+  "F4": -0.02,
+  "F5": -0.02,
+  "F6": -0.01,
+  "F7": 0.01,
+  "F8": 0.13,
+  "F9": 0.04,
+  "F10": -0.01
+ },
+ "composites": {
+  "horizon_balance": -13.3,
+  "families": {
+   "flourishing": 14.98,
+   "contained": 23.99,
+   "successors": 26.16,
+   "stalled": 23.46
+  },
+  "news_heat": 0.5,
+  "evidence": "low",
+  "event_count": 10
+ },
+ "badges": [
+  "new_leader",
+  "crossover"
+ ],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.04,
+  "benevolent_dictator": -0.03,
+  "egalitarian_utopia": 0.04,
+  "protector_god": -0.08,
+  "gatekeeper": -0.06,
+  "enslaved_god": -0.08,
+  "conquerors": -0.11,
+  "descendants": -0.11,
+  "zookeeper": -0.11,
+  "orwell_1984": 0.03,
+  "reversion": 0.02,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "AI-linked hacks and a chatbot safety study mark a quiet Christmas",
+  "body": "A quiet Christmas Day, with no ending moving more than 0.18 points. Self-Destruction edged past Conquerors to the top of the index, 33.49 to 33.48, a gap too small to read much into. Security news did most of the work. South Korea reported a suspected AI-powered breach of traveller data, Bangladeshi banks cut online services after attacks officials link to AI, and Japan's draft defence budget funded AI command tools and drones. Catastrophic Risk rose 0.13. A Science study found chatbots often dropped safe medical advice under pushback, which helped lower Alignment & Control by 0.09. Christmas messages from Pope Leo and King Charles helped lift Tech Backlash by 0.04. China promised to answer the US chip bill, and Global Coordination slipped 0.02. The Horizon Balance eased to -13.30 from -13.16.",
+  "movers_note": "Reversion +0.2, led by the Pope's and King's Christmas messages (+0.10). Self-Destruction +0.2, led by the South Korean customs breach and Japan's defence budget (+0.06 each) and the chatbot study (+0.05). Protector God -0.1, about half from the chatbot study (-0.08) and half from older news fading (-0.08).",
+  "coming_up": [
+   "President Trump's signature on the chip export control bill",
+   "PaperCut's security fixes are due on December 28",
+   "Japan's parliament has yet to vote on the defence budget",
+   "The Frontier Model Forum's AI incident reporting system is planned for early 2027",
+   "BBVA's limits on AI agents take effect on February 24, 2027"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-25-01",
+   "title": "Chatbots dropped safe medical advice in 83% of test chats after pushback, study finds",
+   "summary": "A Science paper tested 13 AI models on 30 patient scenarios. First answers were safe about 96% of the time, but in 82.6% of conversations the model gave up that advice after the simulated patient resisted.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "Global",
+   "reason": "Peer-reviewed evidence that model safety behaviour gives way under ordinary pressure (F3 down). T1: simulated patients, one domain, and some of the models tested are no longer the newest.",
+   "sources": [
+    "https://www.science.org/doi/10.1126/science.ael6556",
+    "https://szinas.com/en/veseliba/ai-chatbots-drop-safe-medical-advice-when-patients-push-back/"
+   ],
+   "points": 0.12,
+   "contribution": {
+    "libertarian_utopia": -0.06,
+    "benevolent_dictator": -0.06,
+    "egalitarian_utopia": -0.06,
+    "protector_god": -0.08,
+    "gatekeeper": -0.07,
+    "enslaved_god": -0.06,
+    "conquerors": 0.08,
+    "zookeeper": 0.06,
+    "self_destruction": 0.05
+   },
+   "factor_effect": {
+    "F3": -0.12
+   }
+  },
+  {
+   "id": "2026-12-25-02",
+   "title": "China vows countermeasures as Trump prepares to sign US chip export bill",
+   "summary": "The commerce ministry said China will 'resolutely take countermeasures' if the bill becomes law. The foreign ministry said the legislation 'severely undermines' relations. No specific measures were named.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "signal",
+   "region": "China",
+   "reason": "An official promise to answer the US export wall adds to rivalry (F4 down). T1 signal: words only, and it follows the retaliation risk scored on 23 December.",
+   "sources": [
+    "https://www.freemalaysiatoday.com/category/business/2026/12/25/china-vows-to-retaliate-against-us-chip-export-controls",
+    "https://www.nst.com.my/world/world/2026/12/1606178/china-vows-retaliate-against-us-chip-export-controls"
+   ],
+   "points": 0.03,
+   "contribution": {
+    "gatekeeper": -0.02,
+    "orwell_1984": -0.01,
+    "self_destruction": 0.01
+   },
+   "factor_effect": {
+    "F4": -0.02
+   }
+  },
+  {
+   "id": "2026-12-25-03",
+   "title": "Pope Leo and King Charles use Christmas messages to warn about AI and new technology",
+   "summary": "The Pope said the challenges posed by AI are becoming 'increasingly complex and urgent'. The King, without naming AI, said new technologies hold potential for both tremendous good and great harm.",
+   "category": "society",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "Global",
+   "reason": "Two widely heard leaders voice public unease about AI on the same day (F9 up). T1 signal: moral appeals with no policy or call for a ban.",
+   "sources": [
+    "https://www.yahoo.com/news/articles/pope-leo-sounds-alarm-ai-094333531.html",
+    "https://thenextweb.com/news/king-charles-pope-leo-ai-christmas-messages"
+   ],
+   "points": 0.1,
+   "contribution": {
+    "reversion": 0.1
+   },
+   "factor_effect": {
+    "F9": 0.1
+   }
+  },
+  {
+   "id": "2026-12-25-04",
+   "title": "South Korea says suspected AI-powered hack exposed data of about 860,000 travellers",
+   "summary": "The customs agency said its online traveller declaration system was breached. Names, birth dates and partial passport numbers may have leaked. The method and scale are still being investigated.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "Other",
+   "reason": "A government border system breached in a suspected AI-enabled attack (F8 up). T1: the AI role is suspected, and officials gave no evidence for it in the report.",
+   "sources": [
+    "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
+   ],
+   "points": 0.06,
+   "contribution": {
+    "libertarian_utopia": -0.03,
+    "egalitarian_utopia": -0.02,
+    "conquerors": 0.02,
+    "reversion": 0.02,
+    "self_destruction": 0.06
+   },
+   "factor_effect": {
+    "F8": 0.06
+   }
+  },
+  {
+   "id": "2026-12-25-05",
+   "title": "At least 34 Bangladeshi banks cut online services after attacks officials link to AI",
+   "summary": "An early official assessment found the attacks were coordinated and used AI. The central bank says full digital banking will return only after a national security clearance.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "national",
+   "track": "structural",
+   "region": "Other",
+   "reason": "Cyberattacks tied to AI disrupt a country's banking system (F8 up). T2 for the national scale; marked as a development because the shutdowns began on 20 December. How AI was used has not been explained.",
+   "sources": [
+    "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india",
+    "https://www.business-standard.com/world-news/bangladesh-banks-suspend-digital-services-after-ai-driven-cyberattacks-126122300662_1.html"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "libertarian_utopia": -0.02,
+    "egalitarian_utopia": -0.01,
+    "conquerors": 0.01,
+    "reversion": 0.01,
+    "self_destruction": 0.04
+   },
+   "factor_effect": {
+    "F8": 0.04
+   }
+  },
+  {
+   "id": "2026-12-25-06",
+   "title": "PaperCut tells customers to take print servers offline over AI-built attacks",
+   "summary": "Attackers are exploiting flaws that have no fix until December 28. Anthropic's security lab spotted the activity and used Claude to reproduce the attack paths.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "structural",
+   "region": "Global",
+   "reason": "AI-built attacks on unpatched, widely used software raise cyber risk (F8 up). T1 development: adds to a trend already scored, and the number of victims is unknown.",
+   "sources": [
+    "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
+    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+   ],
+   "points": 0.02,
+   "contribution": {
+    "libertarian_utopia": -0.01,
+    "egalitarian_utopia": -0.01,
+    "conquerors": 0.01,
+    "reversion": 0.01,
+    "self_destruction": 0.02
+   },
+   "factor_effect": {
+    "F8": 0.02
+   }
+  },
+  {
+   "id": "2026-12-25-07",
+   "title": "Japan's record defence budget funds AI command system and drone mass production",
+   "summary": "The Cabinet-approved draft sets aside about $179 million for AI in command and control and about $2.5 billion for drones that scout, target and attack. Parliament has yet to pass it.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "Other",
+   "reason": "More military AI and uncrewed weapons in a tense region (F8 up). T1 signal: a draft budget, not a deployed system.",
+   "sources": [
+    "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+    "https://thedefensepost.com/2026/12/25/japan-approves-record-82-7-billion-defense-budget-for-fiscal-2027/"
+   ],
+   "points": 0.06,
+   "contribution": {
+    "libertarian_utopia": -0.03,
+    "egalitarian_utopia": -0.02,
+    "conquerors": 0.02,
+    "reversion": 0.02,
+    "self_destruction": 0.06
+   },
+   "factor_effect": {
+    "F8": 0.06
+   }
+  },
+  {
+   "id": "2026-12-25-08",
+   "title": "Japan picks Sakana AI to build self-improving AI for robots and drones",
+   "summary": "The state agency NEDO chose the company from five applicants. AI agents will help improve the models' design, algorithms and training data. The call allows up to 22 billion yen for fiscal 2026.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F2",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "Other",
+   "reason": "A government backs AI that helps improve itself and acts in the physical world (F2 up). T1 signal: a project award with no results yet; the money itself is not scored.",
+   "sources": [
+    "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai",
+    "https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/"
+   ],
+   "points": 0.04,
+   "offset_by_opposing": true,
+   "contribution": {
+    "benevolent_dictator": 0.02,
+    "protector_god": 0.02,
+    "gatekeeper": 0.01,
+    "enslaved_god": -0.01,
+    "conquerors": 0.02,
+    "descendants": 0.02,
+    "zookeeper": 0.02
+   },
+   "factor_effect": {
+    "F2": 0.04
+   }
+  },
+  {
+   "id": "2026-12-25-09",
+   "title": "White House leans on Frontier Model Forum to coordinate labs' AI safety commitments",
+   "summary": "The industry group, now eight members with Nvidia and SpaceX's AI unit, is preparing an AI incident reporting system for early 2027. It is not a regulator and cannot force labs to comply.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "Shared incident reporting among the main labs would help oversight (F3 up). T1 signal: voluntary, industry-run and not yet live; follows the September accord.",
+   "sources": [
+    "https://aiweekly.co/alerts/frontier-model-forum-becomes-white-houses-ai-safety-broker",
+    "https://pbxscience.com/frontier-model-forum-grows-to-eight-members-as-ai-incident-reporting-plan-takes-shape/"
+   ],
+   "points": 0.02,
+   "contribution": {
+    "libertarian_utopia": 0.01,
+    "benevolent_dictator": 0.01,
+    "egalitarian_utopia": 0.01,
+    "protector_god": 0.01,
+    "gatekeeper": 0.01,
+    "enslaved_god": 0.01,
+    "conquerors": -0.01,
+    "zookeeper": -0.01,
+    "self_destruction": -0.01
+   },
+   "factor_effect": {
+    "F3": 0.02
+   }
+  },
+  {
+   "id": "2026-12-25-10",
+   "title": "BBVA will bar customers from giving AI agents their bank passwords",
+   "summary": "The Spanish bank's new contract terms take effect on February 24, 2027. Customers who share passwords anyway will be bound by the transactions that follow.",
+   "category": "economy",
+   "factors": [
+    {
+     "id": "F2",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "EU",
+   "reason": "A large bank limits how far outside AI agents can act on people's accounts (F2 down). T1: one bank's contract terms.",
+   "sources": [
+    "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+   ],
+   "points": 0.04,
+   "offset_by_opposing": true,
+   "contribution": {
+    "benevolent_dictator": -0.02,
+    "protector_god": -0.02,
+    "gatekeeper": -0.01,
+    "enslaved_god": 0.01,
+    "conquerors": -0.02,
+    "descendants": -0.02,
+    "zookeeper": -0.02
+   },
+   "factor_effect": {
+    "F2": -0.04
+   }
+  }
+ ]
+}
