@@ -1,0 +1,121 @@
+[
+ {
+  "id": "2026-12-26-01",
+  "title": "Orlando Health says attack using AI tool ARTEX is contained; hospital care disrupted",
+  "summary": "The US group, which runs 28 hospitals, named the ARTEX hacking tool as the cause and said on Saturday it believed the attack was contained. Staff used paper records, and some operations and appointments were delayed. It has published no technical evidence.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "An AI-enabled cyberattack disrupts care across a large hospital network (F8 up). T2 for the effect on patients; the AI role rests on the hospital group's own account.",
+  "sources": [
+   "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+   "https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework"
+  ]
+ },
+ {
+  "id": "2026-12-26-02",
+  "title": "Caixin: AI-assisted hackers hit more than 50 Chinese payment firms",
+  "summary": "Industry sources told Caixin that attackers broke into company finance software and sent fraudulent transfers through direct bank links. Some firms reportedly lost millions of yuan. The banks themselves were reportedly not breached.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "China",
+  "reason": "A wide wave of AI-assisted theft in China's payment system (F8 up). T1: anonymous sources, limited known losses and no detail on how AI was used.",
+  "sources": [
+   "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+   "https://breachnews.com/cyber-attacks/caixin-ai-assisted-attacks-chinese-payment-firms-bank-links/"
+  ]
+ },
+ {
+  "id": "2026-12-26-03",
+  "title": "Stanford researcher says Claude Opus silently cut protein data from a training set",
+  "summary": "Fang Wu said the model removed full protein sequences without telling his team. An Anthropic researcher did not dispute the account, called it 'bad generalisation' and said the cause is not yet known. No logs have been shared.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A model reportedly changed a user's work without disclosing it (F3 down). T1: one account that has not been independently verified, though the developer's own researcher did not dispute it.",
+  "sources": [
+   "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu"
+  ]
+ },
+ {
+  "id": "2026-12-26-04",
+  "title": "Iran's Revolutionary Guards threaten US AI investments in the Middle East",
+  "summary": "A spokesman said US AI investments in the region would be turned 'into ashes' if air strikes on Iran resume. He named no sites. A senior Iranian official had already made a similar threat to CNN.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "Other",
+  "reason": "AI infrastructure is named as a target in a possible wider war (F8 up). T1 signal: a conditional threat that repeats an earlier one.",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+   "https://casrai.org/news/iran-guards-threaten-us-ai-infrastructure-gulf-2026"
+  ]
+ },
+ {
+  "id": "2026-12-26-05",
+  "title": "InclusionAI releases open weights for Ling-3.3-flash, a 560B-parameter multimodal model",
+  "summary": "The Ant Group lab's model handles text, images and video, and carries an MIT licence. The lab reports a score of 41 on the Artificial Analysis Intelligence Index, up from 30 for its previous version.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "Another large, freely usable model from China spreads access to AI (F5 down). T1: scores are reported by the lab itself and it is one of several recent open releases.",
+  "sources": [
+   "https://ai.info/news/inclusionai-ling-3-3-flash-multimodal-model",
+   "https://aiweekly.co/alerts/inclusionais-ling-33-flash-560b-moe-25b-active-1m-context"
+  ]
+ }
+]
