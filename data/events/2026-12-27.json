@@ -1,0 +1,144 @@
+[
+ {
+  "id": "2026-12-27-01",
+  "title": "OpenAI claims AI proof of the full Birch and Swinnerton-Dyer formula",
+  "summary": "Eight manuscripts totalling 2,478 pages extend the December 19 claim, which covered only the rank part. OpenAI calls them raw research data and says about 42% of the main results are checked in Lean. No independent mathematician has confirmed the new set.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A wider claim on a problem already scored on December 20 (F1 up). T2 development, not T3: self-reported, only partly formalised and not independently checked.",
+  "sources": [
+   "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026",
+   "https://mlq.ai/news/openai-claims-full-birch-and-swinnerton-dyer-proof-leading-term-included/"
+  ]
+ },
+ {
+  "id": "2026-12-27-02",
+  "title": "Singapore says AI hacking tools such as ARTEX were used in recent data breaches",
+  "summary": "Police and the Cyber Security Agency said overseas cybercriminals used AI attack frameworks, and that some linked individuals have been identified. Recent breaches include one at NHG Health affecting about 1.1 million people. The agencies have asked foreign police for help.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "Other",
+  "reason": "Officials confirm AI-enabled attacks across several organisations (F8 up). T1: data exposure rather than disrupted services, and it is not stated which tool hit which victim.",
+  "sources": [
+   "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657",
+   "https://casrai.org/news/singapore-artex-ai-tool-data-breaches-police-2026"
+  ]
+ },
+ {
+  "id": "2026-12-27-03",
+  "title": "Google blocks Gemini Carbon and Neon from helping break widely used cryptography",
+  "summary": "The safeguards come with a planned ban in Google's use policy. Defensive work, such as moving code to post-quantum encryption, is still allowed. Google accepts that some harmless requests may be refused.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "A",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A misuse limit on a frontier model slightly lowers cyber risk (F8 down). T1: a company safeguard with no outside test of how well it works.",
+  "sources": [
+   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "https://www.testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini/"
+  ]
+ },
+ {
+  "id": "2026-12-27-04",
+  "title": "Hinton warns of a 'very bleak future' and urges FDA-style rules for AI",
+  "summary": "On a special edition of ABC's This Week, the Nobel laureate said AI should be regulated the way the US regulates drugs, and that it may take a major incident to force action. Senator Bernie Sanders called for a pause on advanced AI development.",
+  "category": "society",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "US",
+  "reason": "Prominent calls for tighter rules and a pause on national television (F9 up). T1 signal: opinion, and both men have made similar calls before.",
+  "sources": [
+   "https://abc7chicago.com/story/godfather-ai-warns-world-risks-bleak-future-isnt-adequately-controlled/20199741/"
+  ]
+ },
+ {
+  "id": "2026-12-27-05",
+  "title": "India aims to back at least two builders of one-trillion-parameter AI models",
+  "summary": "IT Secretary S Krishnan said the ministry is working to support at least two IndiaAI Mission participants. Nine startups have launched 15 foundation models under the mission so far.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "India",
+  "reason": "State support for home-grown large models would spread capability beyond US and Chinese labs (F5 down). T1 signal: a stated aim with no named builders or budget.",
+  "sources": [
+   "https://www.thehindubusinessline.com/info-tech/we-are-working-to-support-at-least-two-players-to-build-one-trillion-parameter-ai-models-meity-secretary/article71861711.ece",
+   "https://dailyaibrief.com/news/india-aims-to-back-two-trillion-parameter-ai-model-builders-QQTk7aCo"
+  ]
+ },
+ {
+  "id": "2026-12-27-06",
+  "title": "Australian retailer Bunnings keeps facial recognition rollout on track after data breach",
+  "summary": "Stores in South Australia will switch it on from February, with a national rollout from mid-2027. The chain lost the contact details of 70,000 customers in a December 9 breach. The privacy regulator says an earlier tribunal ruling is not a green light for biometrics.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F6",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "national",
+  "track": "signal",
+  "region": "Other",
+  "reason": "A large retailer confirms plans to scan shoppers' faces nationwide (F6 up). T1 signal: one company's plan, not yet switched on.",
+  "sources": [
+   "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558"
+  ]
+ }
+]
