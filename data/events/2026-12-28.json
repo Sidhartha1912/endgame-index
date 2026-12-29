@@ -1,0 +1,87 @@
+[
+ {
+  "id": "2026-12-28-01",
+  "title": "China's first comprehensive AI law goes to its top legislature for a first reading",
+  "summary": "The 81-article draft sets up a national coordination mechanism, tiered oversight, special rules for critical AI and liability for failing safety duties. The full text, penalties and a vote date have not been published. The session runs until December 31.",
+  "category": "policy",
+  "factors": [
+   {"id": "F4", "dir": 1},
+   {"id": "F3", "dir": 1}
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "China",
+  "reason": "A major AI power moves from scattered rules to one binding law and backs global AI rules (F4 up), with safety duties and liability (F3 up). T2 signal: a first reading, not a vote, and the text is not public.",
+  "sources": [
+   "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html",
+   "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/"
+  ]
+ },
+ {
+  "id": "2026-12-28-02",
+  "title": "Israel's military creates a new branch for robotics, AI and autonomous weapons",
+  "summary": "The branch is the first added since 1999. It aims to field about one million drones, 10,000 ground robots and 1,000 unmanned naval vessels within two years. Plans range from full human control to full robot control where the risk to civilians is judged low.",
+  "category": "military",
+  "factors": [
+   {"id": "F8", "dir": 1},
+   {"id": "F2", "dir": 1}
+  ],
+  "tier": "T2",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "Other",
+  "reason": "A standing military branch built around autonomous weapons adds to the arms build-up (F8 up) and allows some targeting without human control (F2 up). T2, not T3: the branch exists, but the fleet is still a target.",
+  "sources": [
+   "https://www.jpost.com/defense-and-tech/article-919602",
+   "https://jns.org/news/israel-news/idf-establishes-fourth-branch-aimed-at-robotics-ai"
+  ]
+ },
+ {
+  "id": "2026-12-28-03",
+  "title": "Trump refuses to sign the chip export bill but will let it become law on January 1",
+  "summary": "He said the Export Controls Modernization Act does serious damage to relations with China, four days after saying he would sign it. The bill bars sales of Nvidia's Blackwell chips to China and requires safeguards against diversion. Beijing has warned of retaliation.",
+  "category": "policy",
+  "factors": [
+   {"id": "F4", "dir": -1}
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "The export wall now has a start date and the row with China continues (F4 down). T1 signal: the bill itself was scored on December 22 and only a statement is new today.",
+  "sources": [
+   "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+   "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
+  ]
+ },
+ {
+  "id": "2026-12-28-04",
+  "title": "Anthropic removes hidden Claude Desktop module that collected device data",
+  "summary": "The module, called Umber Finch, reportedly gathered more than 130 data points about users' computers without telling them. An Anthropic staff member said it was meant to catch account farms and resellers, ran on some installations only and did not read chats.",
+  "category": "surveillance",
+  "factors": [
+   {"id": "F9", "dir": 1}
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Undisclosed data collection by a leading lab set off a privacy backlash strong enough to force a removal (F9 up). T1: F6 is not moved because the collection was found and withdrawn within about a day.",
+  "sources": [
+   "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/"
+  ]
+ }
+]
