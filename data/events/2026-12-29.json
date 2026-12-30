@@ -1,0 +1,175 @@
+[
+ {
+  "id": "2026-12-29-01",
+  "title": "Google says an attacker stole code for two Gemini 4 models over Christmas",
+  "summary": "The intruder used a flaw involving an employee credential to enter a cloud test environment on December 24-25 and copied code for Gemini 4 Hydrogen and Carbon. Google has not said whether model weights were taken. It reports no tampering or user-data access.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   },
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "A",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Theft from a frontier lab's models raises misuse risk (F8 up) and shows a gap in securing them (F3 down). T2, not T3: access was blocked, no harm is known and weights are not confirmed stolen.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+   "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "https://interestingengineering.com/ai-robotics/hackers-steal-google-gemini-models-code"
+  ]
+ },
+ {
+  "id": "2026-12-29-02",
+  "title": "House panel calls five frontier AI CEOs to a February 9 hearing on AI rules",
+  "summary": "Incoming Energy and Commerce chair Frank Pallone named Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg and Elon Musk as witnesses. He said Congress has a responsibility to set governing rules for AI.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "A step towards federal AI rules in the new Congress (F4 up). T1 signal: only the hearing is announced, and no bill is on the table.",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+   "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+  ]
+ },
+ {
+  "id": "2026-12-29-03",
+  "title": "China's export licensing for legged robots, swarm and robot AI-training tech takes effect",
+  "summary": "Exporters now need a licence for some walking robots and high-torque joints, and for robot AI-training software and swarm control technology. Beijing cites possible military uses. The rules were announced on November 30.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F4",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "Another national export wall around AI technology deepens the US-China split (F4 down). T1: licensing rather than a ban, and Beijing says applications that qualify will be approved.",
+  "sources": [
+   "https://militaryai.ai/china-legged-robot-export-controls/",
+   "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+  ]
+ },
+ {
+  "id": "2026-12-29-04",
+  "title": "South Korea's spy agency says hacking AI is in full use and will act alone in 2027",
+  "summary": "The National Intelligence Service's yearly threat report says automated AI tools drove a surge in data leaks in 2026. It expects self-spreading AI worms next year. It also says North Korean hackers used US AI services while stealing a record 9.3 trillion won in crypto.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "Other",
+  "reason": "An official assessment that AI-driven hacking is now routine and growing (F8 up). T1 signal: it is an assessment and forecast, not a new attack.",
+  "sources": [
+   "https://en.sedaily.com/politics/2026/12/29/north-korea-stole-record-93-trillion-won-in-crypto-this",
+   "https://militaryai.ai/south-koreas-spy-agency-warns-autonomous-hacking-ai-will-spread-in-2027/"
+  ]
+ },
+ {
+  "id": "2026-12-29-05",
+  "title": "Ukraine's drone chief warns AI weapons could slip out of human control",
+  "summary": "Robert Brovdi, who commands the Unmanned Systems Forces, said machines could come to pick targets and make lethal decisions on their own. He also said AI had doubled the depth of his force's battlefield analysis.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "Other",
+  "reason": "A serving commander of a major drone force warns that control over AI weapons may be lost (F3 down). T1 signal: a warning, not an incident.",
+  "sources": [
+   "https://www.kyivpost.com/post/94176",
+   "https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war"
+  ]
+ },
+ {
+  "id": "2026-12-29-06",
+  "title": "South Korea issues safety guide letting humanoid robots work beside people",
+  "summary": "The voluntary guide from the industry and labour ministries allows work without safety fences once legal safety measures are met and no residual risk remains. It sets out speed and force limits, protective stops and who is responsible.",
+  "category": "economy",
+  "factors": [
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "Other",
+  "reason": "Official guidance opens a path for humanoid robots to share workplaces with people (F2 up). T1: voluntary guidance with conditions attached.",
+  "sources": [
+   "https://en.sedaily.com/society/2026/12/29/korea-clears-humanoid-robots-to-work-beside-humans-if",
+   "https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says"
+  ]
+ },
+ {
+  "id": "2026-12-29-07",
+  "title": "UK recruiter Reed says AI is 'devouring' jobs as its graduate ads fall nearly 80%",
+  "summary": "Chairman James Reed told the BBC that graduate listings on his site fell from about 180,000 to 40,000 in four years. He also blamed higher taxes. A separate employer survey found graduate hiring rose 4% in 2025/26.",
+  "category": "economy",
+  "factors": [
+   {
+    "id": "F7",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "UK",
+  "reason": "A large recruiter links falling entry-level work to AI (F7 down). T1 signal: one firm's listings, with taxes and other costs also playing a part.",
+  "sources": [
+   "https://startupfortune.com/reed-boss-says-ai-is-devouring-uk-jobs-as-graduate-ads-fall-nearly-80/",
+   "https://www.digitaltrends.com/computing/ai-is-devouring-jobs-in-one-of-the-worlds-biggest-economies-and-the-outlook-is-utterly-bleak/"
+  ]
+ }
+]

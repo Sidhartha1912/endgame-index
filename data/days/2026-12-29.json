@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-29",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 19.1,
+  "benevolent_dictator": 20.24,
+  "egalitarian_utopia": 6.94,
+  "protector_god": 12.53,
+  "gatekeeper": 15.05,
+  "enslaved_god": 32.8,
+  "conquerors": 33.76,
+  "descendants": 22.4,
+  "zookeeper": 22.19,
+  "orwell_1984": 24.02,
+  "reversion": 13.96,
+  "self_destruction": 34.52
+ },
+ "deltas": {
+  "libertarian_utopia": -0.48,
+  "benevolent_dictator": -0.16,
+  "egalitarian_utopia": -0.45,
+  "protector_god": -0.3,
+  "gatekeeper": -0.24,
+  "enslaved_god": -0.28,
+  "conquerors": 0.39,
+  "descendants": -0.06,
+  "zookeeper": 0.14,
+  "orwell_1984": 0.04,
+  "reversion": 0.27,
+  "self_destruction": 0.79
+ },
+ "targets": {
+  "libertarian_utopia": 19.1,
+  "benevolent_dictator": 20.24,
+  "egalitarian_utopia": 6.94,
+  "protector_god": 12.53,
+  "gatekeeper": 15.05,
+  "enslaved_god": 32.8,
+  "conquerors": 33.76,
+  "descendants": 22.4,
+  "zookeeper": 22.19,
+  "orwell_1984": 24.02,
+  "reversion": 13.96,
+  "self_destruction": 34.52
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.64,
+  "benevolent_dictator": -0.49,
+  "egalitarian_utopia": -0.6,
+  "protector_god": -0.7,
+  "gatekeeper": -0.11,
+  "enslaved_god": -1.12,
+  "conquerors": 0.4,
+  "descendants": -0.47,
+  "zookeeper": -0.32,
+  "orwell_1984": 0.25,
+  "reversion": 1.13,
+  "self_destruction": 1.37
+ },
+ "factors": {
+  "F1": 76.3,
+  "F2": 52.82,
+  "F3": 31.71,
+  "F4": 25.79,
+  "F5": 62.51,
+  "F6": 46.1,
+  "F7": 33.48,
+  "F8": 66.63,
+  "F9": 48.29,
+  "F10": 20.9
+ },
+ "factor_deltas": {
+  "F1": -0.13,
+  "F2": 0.05,
+  "F3": -0.36,
+  "F4": 0.03,
+  "F5": -0.01,
+  "F6": -0.01,
+  "F7": -0.05,
+  "F8": 0.6,
+  "F9": -0.05,
+  "F10": -0.01
+ },
+ "composites": {
+  "horizon_balance": -13.92,
+  "families": {
+   "flourishing": 14.7,
+   "contained": 23.92,
+   "successors": 26.12,
+   "stalled": 24.16
+  },
+  "news_heat": 1.38,
+  "evidence": "medium",
+  "event_count": 7
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.03,
+  "benevolent_dictator": -0.03,
+  "egalitarian_utopia": 0.03,
+  "protector_god": -0.08,
+  "gatekeeper": -0.08,
+  "enslaved_god": -0.08,
+  "conquerors": -0.1,
+  "descendants": -0.11,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.02,
+  "reversion": 0.01,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "Google says attacker stole code for two Gemini 4 models",
+  "body": "Google said an attacker copied code for two Gemini 4 models from a cloud test environment on December 24-25. It has not said whether model weights, the core of a trained AI, were taken. The theft led the day's 0.60 rise in Catastrophic Risk and 0.36 fall in Alignment & Control. Self-Destruction gained most, up 0.79 to 34.52, and stays the top ending. South Korea's spy agency said AI hacking is now in full use, and Ukraine's drone chief warned that AI weapons could escape human control. Global Coordination barely moved, up 0.03, as a planned US hearing with five AI chiefs was set against China's new robot-technology export licences. The Horizon Balance fell to -13.92 from -13.23. On watch: an anonymous, AI-assisted proof claim in the Langlands program, a major area of mathematics, which experts have not confirmed.",
+  "movers_note": "Self-Destruction +0.8, led by the Gemini code theft (+0.74) and South Korea's hacking AI warning (+0.09), partly offset by the US hearing (-0.07). Libertarian Utopia -0.5, led by the Gemini code theft (-0.43). Egalitarian Utopia -0.5, also led by the Gemini code theft (-0.37).",
+  "coming_up": [
+   "Five frontier AI chiefs are due before the US House Energy and Commerce Committee on February 9, 2027"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-29-01",
+   "title": "Google says an attacker stole code for two Gemini 4 models over Christmas",
+   "summary": "The intruder used a flaw involving an employee credential to enter a cloud test environment on December 24-25 and copied code for Gemini 4 Hydrogen and Carbon. Google has not said whether model weights were taken. It reports no tampering or user-data access.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    },
+    {
+     "id": "F3",
+     "dir": -1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "A",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Theft from a frontier lab's models raises misuse risk (F8 up) and shows a gap in securing them (F3 down). T2, not T3: access was blocked, no harm is known and weights are not confirmed stolen.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "https://interestingengineering.com/ai-robotics/hackers-steal-google-gemini-models-code"
+   ],
+   "points": 0.57,
+   "contribution": {
+    "libertarian_utopia": -0.43,
+    "benevolent_dictator": -0.14,
+    "egalitarian_utopia": -0.37,
+    "protector_god": -0.2,
+    "gatekeeper": -0.17,
+    "enslaved_god": -0.14,
+    "conquerors": 0.37,
+    "zookeeper": 0.14,
+    "reversion": 0.23,
+    "self_destruction": 0.74
+   },
+   "factor_effect": {
+    "F3": -0.29,
+    "F8": 0.57
+   }
+  },
+  {
+   "id": "2026-12-29-02",
+   "title": "House panel calls five frontier AI CEOs to a February 9 hearing on AI rules",
+   "summary": "Incoming Energy and Commerce chair Frank Pallone named Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg and Elon Musk as witnesses. He said Congress has a responsibility to set governing rules for AI.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "A step towards federal AI rules in the new Congress (F4 up). T1 signal: only the hearing is announced, and no bill is on the table.",
+   "sources": [
+    "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+    "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+   ],
+   "points": 0.14,
+   "contribution": {
+    "gatekeeper": 0.1,
+    "orwell_1984": 0.05,
+    "self_destruction": -0.07
+   },
+   "factor_effect": {
+    "F4": 0.14
+   }
+  },
+  {
+   "id": "2026-12-29-03",
+   "title": "China's export licensing for legged robots, swarm and robot AI-training tech takes effect",
+   "summary": "Exporters now need a licence for some walking robots and high-torque joints, and for robot AI-training software and swarm control technology. Beijing cites possible military uses. The rules were announced on November 30.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "China",
+   "reason": "Another national export wall around AI technology deepens the US-China split (F4 down). T1: licensing rather than a ban, and Beijing says applications that qualify will be approved.",
+   "sources": [
+    "https://militaryai.ai/china-legged-robot-export-controls/",
+    "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+   ],
+   "points": 0.09,
+   "contribution": {
+    "gatekeeper": -0.06,
+    "orwell_1984": -0.03,
+    "self_destruction": 0.04
+   },
+   "factor_effect": {
+    "F4": -0.09
+   }
+  },
+  {
+   "id": "2026-12-29-04",
+   "title": "South Korea's spy agency says hacking AI is in full use and will act alone in 2027",
+   "summary": "The National Intelligence Service's yearly threat report says automated AI tools drove a surge in data leaks in 2026. It expects self-spreading AI worms next year. It also says North Korean hackers used US AI services while stealing a record 9.3 trillion won in crypto.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "Other",
+   "reason": "An official assessment that AI-driven hacking is now routine and growing (F8 up). T1 signal: it is an assessment and forecast, not a new attack.",
+   "sources": [
+    "https://en.sedaily.com/politics/2026/12/29/north-korea-stole-record-93-trillion-won-in-crypto-this",
+    "https://militaryai.ai/south-koreas-spy-agency-warns-autonomous-hacking-ai-will-spread-in-2027/"
+   ],
+   "points": 0.08,
+   "contribution": {
+    "libertarian_utopia": -0.04,
+    "egalitarian_utopia": -0.03,
+    "conquerors": 0.02,
+    "reversion": 0.03,
+    "self_destruction": 0.09
+   },
+   "factor_effect": {
+    "F8": 0.08
+   }
+  },
+  {
+   "id": "2026-12-29-05",
+   "title": "Ukraine's drone chief warns AI weapons could slip out of human control",
+   "summary": "Robert Brovdi, who commands the Unmanned Systems Forces, said machines could come to pick targets and make lethal decisions on their own. He also said AI had doubled the depth of his force's battlefield analysis.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "Other",
+   "reason": "A serving commander of a major drone force warns that control over AI weapons may be lost (F3 down). T1 signal: a warning, not an incident.",
+   "sources": [
+    "https://www.kyivpost.com/post/94176",
+    "https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war"
+   ],
+   "points": 0.08,
+   "contribution": {
+    "libertarian_utopia": -0.04,
+    "benevolent_dictator": -0.04,
+    "egalitarian_utopia": -0.04,
+    "protector_god": -0.06,
+    "gatekeeper": -0.05,
+    "enslaved_god": -0.04,
+    "conquerors": 0.06,
+    "zookeeper": 0.04,
+    "self_destruction": 0.03
+   },
+   "factor_effect": {
+    "F3": -0.08
+   }
+  },
+  {
+   "id": "2026-12-29-06",
+   "title": "South Korea issues safety guide letting humanoid robots work beside people",
+   "summary": "The voluntary guide from the industry and labour ministries allows work without safety fences once legal safety measures are met and no residual risk remains. It sets out speed and force limits, protective stops and who is responsible.",
+   "category": "economy",
+   "factors": [
+    {
+     "id": "F2",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "Other",
+   "reason": "Official guidance opens a path for humanoid robots to share workplaces with people (F2 up). T1: voluntary guidance with conditions attached.",
+   "sources": [
+    "https://en.sedaily.com/society/2026/12/29/korea-clears-humanoid-robots-to-work-beside-humans-if",
+    "https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says"
+   ],
+   "points": 0.08,
+   "contribution": {
+    "benevolent_dictator": 0.05,
+    "protector_god": 0.04,
+    "gatekeeper": 0.02,
+    "enslaved_god": -0.02,
+    "conquerors": 0.04,
+    "descendants": 0.05,
+    "zookeeper": 0.05
+   },
+   "factor_effect": {
+    "F2": 0.08
+   }
+  },
+  {
+   "id": "2026-12-29-07",
+   "title": "UK recruiter Reed says AI is 'devouring' jobs as its graduate ads fall nearly 80%",
+   "summary": "Chairman James Reed told the BBC that graduate listings on his site fell from about 180,000 to 40,000 in four years. He also blamed higher taxes. A separate employer survey found graduate hiring rose 4% in 2025/26.",
+   "category": "economy",
+   "factors": [
+    {
+     "id": "F7",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "UK",
+   "reason": "A large recruiter links falling entry-level work to AI (F7 down). T1 signal: one firm's listings, with taxes and other costs also playing a part.",
+   "sources": [
+    "https://startupfortune.com/reed-boss-says-ai-is-devouring-uk-jobs-as-graduate-ads-fall-nearly-80/",
+    "https://www.digitaltrends.com/computing/ai-is-devouring-jobs-in-one-of-the-worlds-biggest-economies-and-the-outlook-is-utterly-bleak/"
+   ],
+   "points": 0.05,
+   "contribution": {
+    "egalitarian_utopia": -0.04
+   },
+   "factor_effect": {
+    "F7": -0.05
+   }
+  }
+ ]
+}
