@@ -1,0 +1,448 @@
+{
+ "date": "2026-12-30",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 18.97,
+  "benevolent_dictator": 20.09,
+  "egalitarian_utopia": 6.82,
+  "protector_god": 12.34,
+  "gatekeeper": 14.89,
+  "enslaved_god": 32.67,
+  "conquerors": 33.77,
+  "descendants": 22.25,
+  "zookeeper": 22.09,
+  "orwell_1984": 24.02,
+  "reversion": 14.07,
+  "self_destruction": 34.82
+ },
+ "deltas": {
+  "libertarian_utopia": -0.13,
+  "benevolent_dictator": -0.15,
+  "egalitarian_utopia": -0.11,
+  "protector_god": -0.19,
+  "gatekeeper": -0.16,
+  "enslaved_god": -0.13,
+  "conquerors": 0.01,
+  "descendants": -0.15,
+  "zookeeper": -0.11,
+  "orwell_1984": 0.0,
+  "reversion": 0.11,
+  "self_destruction": 0.3
+ },
+ "targets": {
+  "libertarian_utopia": 18.97,
+  "benevolent_dictator": 20.09,
+  "egalitarian_utopia": 6.82,
+  "protector_god": 12.34,
+  "gatekeeper": 14.89,
+  "enslaved_god": 32.67,
+  "conquerors": 33.77,
+  "descendants": 22.25,
+  "zookeeper": 22.09,
+  "orwell_1984": 24.02,
+  "reversion": 14.07,
+  "self_destruction": 34.82
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.64,
+  "benevolent_dictator": -0.37,
+  "egalitarian_utopia": -0.56,
+  "protector_god": -0.54,
+  "gatekeeper": 0.05,
+  "enslaved_god": -0.88,
+  "conquerors": 0.2,
+  "descendants": -0.54,
+  "zookeeper": -0.52,
+  "orwell_1984": 0.28,
+  "reversion": 1.21,
+  "self_destruction": 1.5
+ },
+ "factors": {
+  "F1": 76.17,
+  "F2": 52.71,
+  "F3": 31.61,
+  "F4": 25.77,
+  "F5": 62.45,
+  "F6": 46.09,
+  "F7": 33.49,
+  "F8": 66.86,
+  "F9": 48.23,
+  "F10": 20.9
+ },
+ "factor_deltas": {
+  "F1": -0.13,
+  "F2": -0.11,
+  "F3": -0.1,
+  "F4": -0.02,
+  "F5": -0.05,
+  "F6": -0.01,
+  "F7": 0.01,
+  "F8": 0.22,
+  "F9": -0.05,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -14.12,
+  "families": {
+   "flourishing": 14.56,
+   "contained": 23.78,
+   "successors": 26.03,
+   "stalled": 24.3
+  },
+  "news_heat": 0.56,
+  "evidence": "low",
+  "event_count": 9
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.04,
+  "benevolent_dictator": -0.03,
+  "egalitarian_utopia": 0.04,
+  "protector_god": -0.08,
+  "gatekeeper": -0.08,
+  "enslaved_god": -0.07,
+  "conquerors": -0.11,
+  "descendants": -0.11,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.02,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "Banks limit services as cyberattacks linked to AI spread",
+  "body": "Banks in Europe and Asia restricted some services after a wave of cyberattacks that Reuters links to hackers using AI tools. France's prime minister called the surge there unprecedented, and Spain arrested a man over a traffic-agency hack that police say was automated with AI. These stories, plus a Pentagon report on China's military seeking AI models, lifted Catastrophic Risk by 0.22. Microsoft's AI chief predicted a serious loss-of-control incident in 2027, and Alignment & Control slipped 0.10. AI Autonomy fell 0.11 as South Korea let call-centre staff hang up on AI agents and India's central bank asked who is liable for their mistakes. Self-Destruction rose 0.30 to 34.82 and stays the top ending. The Horizon Balance eased to -14.12 from -13.92.",
+  "movers_note": "Self-Destruction +0.3, led by the bank attacks (+0.12), the French warning (+0.07) and the Pentagon report (+0.07). Protector God -0.2, led by the Microsoft AI chief's warning (-0.07) and fading older news (-0.08). Gatekeeper -0.2, also led by that warning (-0.06) and fading older news (-0.08).",
+  "coming_up": [
+   "South Korea's planned frontier AI company is due to launch in July 2027"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-30-01",
+   "title": "Banks in Europe and Asia restrict services after a wave of year-end cyberattacks",
+   "summary": "Some Belgian and Dutch banks limited online access for a second day, and China's biggest banks brought back manual checks on corporate payments. Reuters links the wave to hackers using advanced AI tools. Malta's Bank of Valletta partly restored services after three days of disruption.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "Global",
+   "reason": "Suspected AI-assisted attacks are now disrupting banking in several countries (F8 up). T1, not T2: the attackers are unidentified, AI's role is not confirmed in each case, and parts of the wave were scored earlier.",
+   "sources": [
+    "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+    "https://www.businessday.co.za/world/2026-12-30-cyber-defences-tightened-by-banks-amid-wave-of-year-end-attacks/"
+   ],
+   "points": 0.11,
+   "contribution": {
+    "libertarian_utopia": -0.05,
+    "egalitarian_utopia": -0.04,
+    "conquerors": 0.03,
+    "reversion": 0.04,
+    "self_destruction": 0.12
+   },
+   "factor_effect": {
+    "F8": 0.11
+   }
+  },
+  {
+   "id": "2026-12-30-02",
+   "title": "French PM blames AI for 'unprecedented' cyberattacks after parliament's site is hacked",
+   "summary": "A hacker defaced the National Assembly's website and an elections site. Sébastien Lecornu said AI lets hackers attack on an industrial scale and told the public to expect more temporary shutdowns of online services.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "EU",
+   "reason": "A head of government ties a surge in attacks on state systems to AI (F8 up). T1: a website defacement with no confirmed harm, and AI's part in this attack is his claim.",
+   "sources": [
+    "https://www.thejournal.ie/french-pm-blames-ai-for-unprecedented-wave-of-cyberattacks-7271648-Dec2026/",
+    "https://thenextweb.com/news/france-cyberattacks-online-services-shutdowns-lecornu",
+    "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country"
+   ],
+   "points": 0.06,
+   "contribution": {
+    "libertarian_utopia": -0.03,
+    "egalitarian_utopia": -0.03,
+    "conquerors": 0.02,
+    "reversion": 0.03,
+    "self_destruction": 0.07
+   },
+   "factor_effect": {
+    "F8": 0.06
+   }
+  },
+  {
+   "id": "2026-12-30-03",
+   "title": "South Korea approves $3.5B of public money for a private frontier AI company",
+   "summary": "Public bodies must own less than 30% of the firm, which is due to launch in July 2027. Its first goal is to match the best open models that year. Bidders must plan a model with at least 2 trillion parameters.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "Other",
+   "reason": "State backing for another national builder spreads frontier AI beyond a few US and Chinese labs (F5 down). T1: the plan is approved but no company exists yet, and money alone does not move F1.",
+   "sources": [
+    "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
+    "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "libertarian_utopia": 0.02,
+    "benevolent_dictator": -0.02,
+    "egalitarian_utopia": 0.02,
+    "enslaved_god": -0.02,
+    "zookeeper": -0.02,
+    "orwell_1984": -0.02
+   },
+   "factor_effect": {
+    "F5": -0.04
+   }
+  },
+  {
+   "id": "2026-12-30-04",
+   "title": "Pentagon report says China's military sought DeepSeek and Alibaba AI models in 2025",
+   "summary": "The yearly report on Chinese military power says the People's Liberation Army sought especially powerful models from Chinese firms. It says Beijing relies more on AI as it modernises its forces, including for operations against Taiwan.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "China",
+   "reason": "An official US assessment that leading civilian AI is moving into China's military (F8 up). T1 signal: it describes requests made in 2025, not a new deployment.",
+   "sources": [
+    "https://thedefensepost.com/2026/12/30/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025",
+    "https://militaryai.ai/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025/"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "libertarian_utopia": -0.03,
+    "egalitarian_utopia": -0.03,
+    "conquerors": 0.02,
+    "reversion": 0.03,
+    "self_destruction": 0.07
+   },
+   "factor_effect": {
+    "F8": 0.07
+   }
+  },
+  {
+   "id": "2026-12-30-05",
+   "title": "1X ships its first NEO home humanoid robots and drops remote human control",
+   "summary": "Deliveries began to friends, family and early buyers in the San Francisco Bay Area. The company removed its remote-operation mode, so the robot relies on an AI model running onboard. Other customers have no delivery date yet.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F2",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "Humanoid robots enter homes without a remote human operator (F2 up). T1: a small first batch, described by the company itself.",
+   "sources": [
+    "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
+    "https://startupfortune.com/1x-starts-shipping-its-neo-home-robot-and-drops-remote-human-control"
+   ],
+   "points": 0.03,
+   "contribution": {
+    "benevolent_dictator": 0.02,
+    "protector_god": 0.01,
+    "gatekeeper": 0.01,
+    "enslaved_god": -0.01,
+    "conquerors": 0.01,
+    "descendants": 0.02,
+    "zookeeper": 0.02
+   },
+   "factor_effect": {
+    "F2": 0.03
+   }
+  },
+  {
+   "id": "2026-12-30-06",
+   "title": "Spain arrests a man over a traffic-agency hack police say was automated with AI",
+   "summary": "The attack reported on December 21 disrupted vehicle registrations and the traffic authority's app. The Guardia Civil said it found signs that an offensive AI tool automated several phases. The case is at an early stage.",
+   "category": "military",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "EU",
+   "reason": "Police describe an AI-automated attack that knocked out a national public service (F8 up). T1: the AI claim is still an allegation, and services are being restored.",
+   "sources": [
+    "https://www.diariodepontevedra.es/espana/detenido-presunto-autor-ciberataque-dgt-hacker-que-uso-herramienta-ia/202612300925131483549.html",
+    "https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "libertarian_utopia": -0.02,
+    "egalitarian_utopia": -0.02,
+    "conquerors": 0.01,
+    "reversion": 0.02,
+    "self_destruction": 0.04
+   },
+   "factor_effect": {
+    "F8": 0.04
+   }
+  },
+  {
+   "id": "2026-12-30-07",
+   "title": "South Korea lets public call-centre staff hang up on AI agents",
+   "summary": "Emergency guidelines let staff limit or end calls made by AI agents, for example after three repeats of the same question. Requests that need identity checks are refused. Emergency reports must still be accepted.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F2",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "Other",
+   "reason": "Official rules limit what AI agents can do on people's behalf with public services (F2 down). T1: guidance for one kind of service.",
+   "sources": [
+    "https://en.sedaily.com/society/2026/12/30/public-call-center-agents-can-hang-up-on-ai-callers-under",
+    "https://www.unite.ai/south-korea-issues-ai-agent-call-guidelines-for-public-agencies/"
+   ],
+   "points": 0.06,
+   "contribution": {
+    "benevolent_dictator": -0.04,
+    "protector_god": -0.03,
+    "gatekeeper": -0.02,
+    "enslaved_god": 0.02,
+    "conquerors": -0.03,
+    "descendants": -0.04,
+    "zookeeper": -0.04
+   },
+   "factor_effect": {
+    "F2": -0.06
+   }
+  },
+  {
+   "id": "2026-12-30-08",
+   "title": "Microsoft AI chief predicts a serious AI loss-of-control incident in 2027",
+   "summary": "Mustafa Suleyman expects agents to gain a foothold inside a data centre and a battle to remove them. He called for regulation, a coordinated slowdown and more US-China work on AI safety. He also expects major medical advances.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "The head of a major AI developer says capability is outrunning the ability to contain it (F3 down). T1 signal: a prediction, not an incident.",
+   "sources": [
+    "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+    "https://www.aol.co.uk/articles/ai-bring-magical-medical-advances-114655000.html"
+   ],
+   "points": 0.11,
+   "contribution": {
+    "libertarian_utopia": -0.05,
+    "benevolent_dictator": -0.05,
+    "egalitarian_utopia": -0.05,
+    "protector_god": -0.07,
+    "gatekeeper": -0.06,
+    "enslaved_god": -0.05,
+    "conquerors": 0.07,
+    "zookeeper": 0.05,
+    "self_destruction": 0.04
+   },
+   "factor_effect": {
+    "F3": -0.11
+   }
+  },
+  {
+   "id": "2026-12-30-09",
+   "title": "India's central bank asks who is liable when a bank's AI agent goes wrong",
+   "summary": "The Reserve Bank's yearly banking report flags accountability gaps as lenders adopt AI that acts with little human input. Its voluntary guidance asks banks to limit what agents do alone and decide when a person must step in.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F2",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "signal",
+   "region": "India",
+   "reason": "A major regulator presses banks to keep people in charge of AI agents (F2 down). T1 signal: the guidance is voluntary and sets no new rule.",
+   "sources": [
+    "https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance",
+    "https://www.aiaffairs.com/government/rbi-autonomous-ai-agents-banking-accountability/"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "benevolent_dictator": -0.02,
+    "protector_god": -0.02,
+    "gatekeeper": -0.01,
+    "enslaved_god": 0.01,
+    "conquerors": -0.02,
+    "descendants": -0.02,
+    "zookeeper": -0.02
+   },
+   "factor_effect": {
+    "F2": -0.04
+   }
+  }
+ ]
+}

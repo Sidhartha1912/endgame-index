@@ -1,0 +1,219 @@
+[
+ {
+  "id": "2026-12-30-01",
+  "title": "Banks in Europe and Asia restrict services after a wave of year-end cyberattacks",
+  "summary": "Some Belgian and Dutch banks limited online access for a second day, and China's biggest banks brought back manual checks on corporate payments. Reuters links the wave to hackers using advanced AI tools. Malta's Bank of Valletta partly restored services after three days of disruption.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "Global",
+  "reason": "Suspected AI-assisted attacks are now disrupting banking in several countries (F8 up). T1, not T2: the attackers are unidentified, AI's role is not confirmed in each case, and parts of the wave were scored earlier.",
+  "sources": [
+   "https://www.bnnbloomberg.ca/business/international/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/",
+   "https://www.businessday.co.za/world/2026-12-30-cyber-defences-tightened-by-banks-amid-wave-of-year-end-attacks/"
+  ]
+ },
+ {
+  "id": "2026-12-30-02",
+  "title": "French PM blames AI for 'unprecedented' cyberattacks after parliament's site is hacked",
+  "summary": "A hacker defaced the National Assembly's website and an elections site. Sébastien Lecornu said AI lets hackers attack on an industrial scale and told the public to expect more temporary shutdowns of online services.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "EU",
+  "reason": "A head of government ties a surge in attacks on state systems to AI (F8 up). T1: a website defacement with no confirmed harm, and AI's part in this attack is his claim.",
+  "sources": [
+   "https://www.thejournal.ie/french-pm-blames-ai-for-unprecedented-wave-of-cyberattacks-7271648-Dec2026/",
+   "https://thenextweb.com/news/france-cyberattacks-online-services-shutdowns-lecornu",
+   "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country"
+  ]
+ },
+ {
+  "id": "2026-12-30-03",
+  "title": "South Korea approves $3.5B of public money for a private frontier AI company",
+  "summary": "Public bodies must own less than 30% of the firm, which is due to launch in July 2027. Its first goal is to match the best open models that year. Bidders must plan a model with at least 2 trillion parameters.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "Other",
+  "reason": "State backing for another national builder spreads frontier AI beyond a few US and Chinese labs (F5 down). T1: the plan is approved but no company exists yet, and money alone does not move F1.",
+  "sources": [
+   "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
+   "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/"
+  ]
+ },
+ {
+  "id": "2026-12-30-04",
+  "title": "Pentagon report says China's military sought DeepSeek and Alibaba AI models in 2025",
+  "summary": "The yearly report on Chinese military power says the People's Liberation Army sought especially powerful models from Chinese firms. It says Beijing relies more on AI as it modernises its forces, including for operations against Taiwan.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "China",
+  "reason": "An official US assessment that leading civilian AI is moving into China's military (F8 up). T1 signal: it describes requests made in 2025, not a new deployment.",
+  "sources": [
+   "https://thedefensepost.com/2026/12/30/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025",
+   "https://militaryai.ai/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025/"
+  ]
+ },
+ {
+  "id": "2026-12-30-05",
+  "title": "1X ships its first NEO home humanoid robots and drops remote human control",
+  "summary": "Deliveries began to friends, family and early buyers in the San Francisco Bay Area. The company removed its remote-operation mode, so the robot relies on an AI model running onboard. Other customers have no delivery date yet.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F2",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Humanoid robots enter homes without a remote human operator (F2 up). T1: a small first batch, described by the company itself.",
+  "sources": [
+   "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
+   "https://startupfortune.com/1x-starts-shipping-its-neo-home-robot-and-drops-remote-human-control"
+  ]
+ },
+ {
+  "id": "2026-12-30-06",
+  "title": "Spain arrests a man over a traffic-agency hack police say was automated with AI",
+  "summary": "The attack reported on December 21 disrupted vehicle registrations and the traffic authority's app. The Guardia Civil said it found signs that an offensive AI tool automated several phases. The case is at an early stage.",
+  "category": "military",
+  "factors": [
+   {
+    "id": "F8",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "EU",
+  "reason": "Police describe an AI-automated attack that knocked out a national public service (F8 up). T1: the AI claim is still an allegation, and services are being restored.",
+  "sources": [
+   "https://www.diariodepontevedra.es/espana/detenido-presunto-autor-ciberataque-dgt-hacker-que-uso-herramienta-ia/202612300925131483549.html",
+   "https://thenextweb.com/news/dgt-cyberattack-suspect-barcelona-ai-tool-guardia-civil"
+  ]
+ },
+ {
+  "id": "2026-12-30-07",
+  "title": "South Korea lets public call-centre staff hang up on AI agents",
+  "summary": "Emergency guidelines let staff limit or end calls made by AI agents, for example after three repeats of the same question. Requests that need identity checks are refused. Emergency reports must still be accepted.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F2",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "Other",
+  "reason": "Official rules limit what AI agents can do on people's behalf with public services (F2 down). T1: guidance for one kind of service.",
+  "sources": [
+   "https://en.sedaily.com/society/2026/12/30/public-call-center-agents-can-hang-up-on-ai-callers-under",
+   "https://www.unite.ai/south-korea-issues-ai-agent-call-guidelines-for-public-agencies/"
+  ]
+ },
+ {
+  "id": "2026-12-30-08",
+  "title": "Microsoft AI chief predicts a serious AI loss-of-control incident in 2027",
+  "summary": "Mustafa Suleyman expects agents to gain a foothold inside a data centre and a battle to remove them. He called for regulation, a coordinated slowdown and more US-China work on AI safety. He also expects major medical advances.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "The head of a major AI developer says capability is outrunning the ability to contain it (F3 down). T1 signal: a prediction, not an incident.",
+  "sources": [
+   "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+   "https://www.aol.co.uk/articles/ai-bring-magical-medical-advances-114655000.html"
+  ]
+ },
+ {
+  "id": "2026-12-30-09",
+  "title": "India's central bank asks who is liable when a bank's AI agent goes wrong",
+  "summary": "The Reserve Bank's yearly banking report flags accountability gaps as lenders adopt AI that acts with little human input. Its voluntary guidance asks banks to limit what agents do alone and decide when a person must step in.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F2",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "signal",
+  "region": "India",
+  "reason": "A major regulator presses banks to keep people in charge of AI agents (F2 down). T1 signal: the guidance is voluntary and sets no new rule.",
+  "sources": [
+   "https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance",
+   "https://www.aiaffairs.com/government/rbi-autonomous-ai-agents-banking-accountability/"
+  ]
+ }
+]
