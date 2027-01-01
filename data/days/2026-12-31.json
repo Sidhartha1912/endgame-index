@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-31",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 18.97,
+  "benevolent_dictator": 20.13,
+  "egalitarian_utopia": 6.84,
+  "protector_god": 12.23,
+  "gatekeeper": 14.86,
+  "enslaved_god": 32.6,
+  "conquerors": 33.68,
+  "descendants": 22.14,
+  "zookeeper": 21.99,
+  "orwell_1984": 24.2,
+  "reversion": 14.15,
+  "self_destruction": 34.8
+ },
+ "deltas": {
+  "libertarian_utopia": 0.0,
+  "benevolent_dictator": 0.04,
+  "egalitarian_utopia": 0.01,
+  "protector_god": -0.12,
+  "gatekeeper": -0.02,
+  "enslaved_god": -0.07,
+  "conquerors": -0.09,
+  "descendants": -0.1,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.18,
+  "reversion": 0.08,
+  "self_destruction": -0.01
+ },
+ "targets": {
+  "libertarian_utopia": 18.97,
+  "benevolent_dictator": 20.13,
+  "egalitarian_utopia": 6.84,
+  "protector_god": 12.23,
+  "gatekeeper": 14.86,
+  "enslaved_god": 32.6,
+  "conquerors": 33.68,
+  "descendants": 22.14,
+  "zookeeper": 21.99,
+  "orwell_1984": 24.2,
+  "reversion": 14.15,
+  "self_destruction": 34.8
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.69,
+  "benevolent_dictator": -0.27,
+  "egalitarian_utopia": -0.59,
+  "protector_god": -0.61,
+  "gatekeeper": 0.07,
+  "enslaved_god": -0.86,
+  "conquerors": 0.21,
+  "descendants": -0.54,
+  "zookeeper": -0.49,
+  "orwell_1984": 0.51,
+  "reversion": 1.17,
+  "self_destruction": 1.49
+ },
+ "factors": {
+  "F1": 76.04,
+  "F2": 52.67,
+  "F3": 31.63,
+  "F4": 25.81,
+  "F5": 62.44,
+  "F6": 46.24,
+  "F7": 33.5,
+  "F8": 66.87,
+  "F9": 48.22,
+  "F10": 20.89
+ },
+ "factor_deltas": {
+  "F1": -0.13,
+  "F2": -0.04,
+  "F3": 0.01,
+  "F4": 0.05,
+  "F5": -0.01,
+  "F6": 0.14,
+  "F7": 0.01,
+  "F8": 0.02,
+  "F9": -0.01,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -14.13,
+  "families": {
+   "flourishing": 14.54,
+   "contained": 23.73,
+   "successors": 25.94,
+   "stalled": 24.38
+  },
+  "news_heat": 0.34,
+  "evidence": "low",
+  "event_count": 4
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.04,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.04,
+  "protector_god": -0.07,
+  "gatekeeper": -0.07,
+  "enslaved_god": -0.07,
+  "conquerors": -0.11,
+  "descendants": -0.1,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.02,
+  "self_destruction": -0.06
+ },
+ "summary": {
+  "headline": "China widens counter-espionage rules to cover AI on a quiet day",
+  "body": "China published counter-espionage rules that add AI and drones to the tools covered by security offences. That lifted Surveillance & Control by 0.14, and the 1984 ending rose 0.18 to 24.20, the day's largest move. US agencies named the types of encryption most exposed to weaknesses found by AI labs, a small push to Catastrophic Risk. Anthropic said it foiled break-in attempts, and its chief backed a law tying computing power to security standards, which nudged Global Coordination up 0.05. Two Claude subscribers sued the company over hidden device checks. Self-Destruction was almost flat at 34.80 and stays the top ending. The Horizon Balance was little changed at -14.13, from -14.12.",
+  "movers_note": "1984 +0.2, led by China's counter-espionage rules (+0.13). Protector God -0.1, led by fading older news (-0.07) and the same Chinese rules (-0.04). Descendants -0.1, all from fading older news (-0.10).",
+  "coming_up": [
+   "China's counter-espionage rules take effect on February 1, 2027"
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-31-01",
+   "title": "US agencies name the encryption most exposed to AI labs' maths discoveries",
+   "summary": "Five agencies, including the NSA and CISA, urged immediate fixes for three older types of public-key cryptography and a faster move away from others, such as P-256. They said their overall assessment has not changed since December 2. Reuters reported that no practical attack has been shown.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F8",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Governments now say which widely used protections AI-found weaknesses put at risk (F8 up). T1 development: the discoveries were scored in early December and no working attack is known.",
+   "sources": [
+    "https://www.businesstoday.in/technology/story/us-sounds-alarm-over-ai-powered-cyberattacks-which-encryption-systems-are-at-risk-576515-2026-12-31",
+    "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "libertarian_utopia": -0.04,
+    "egalitarian_utopia": -0.03,
+    "conquerors": 0.02,
+    "reversion": 0.03,
+    "self_destruction": 0.08
+   },
+   "factor_effect": {
+    "F8": 0.07
+   }
+  },
+  {
+   "id": "2026-12-31-02",
+   "title": "Anthropic foils break-in attempts; CEO backs law tying AI compute to security",
+   "summary": "The attempts came around the time of the Google code theft, and Anthropic found no sign that anything was taken. Dario Amodei said its security still needs to get much stronger, even if that slows model development. He supports legislation linking available computing power to security standards.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F4",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "B",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "signal",
+   "region": "US",
+   "reason": "A lab leader backs binding limits on compute (F4 up). T1 signal: words, not a law. The foiled attempts are not scored as new risk because they follow the Google theft scored on December 29.",
+   "sources": [
+    "https://www.sowetan.co.za/news/business/2026-12-31-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+   ],
+   "points": 0.07,
+   "contribution": {
+    "gatekeeper": 0.05,
+    "orwell_1984": 0.03,
+    "self_destruction": -0.04
+   },
+   "factor_effect": {
+    "F4": 0.07
+   }
+  },
+  {
+   "id": "2026-12-31-03",
+   "title": "China's new counter-espionage rules add AI and drones to security offences",
+   "summary": "The State Council rules take effect on February 1, 2027. They cover illegal acts that endanger national security and use AI, data, networks or drones; using AI is not itself an offence. Key organisations must also vet staff before they start in important posts.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F6",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "China",
+   "reason": "Broader state-security rules now reach AI and data activity and add staff vetting (F6 up). T1: they implement an existing law and do not ban AI use. Issued on December 30 and widely reported on December 31.",
+   "sources": [
+    "https://en.nocutnews.co.kr/news/6629749",
+    "https://casrai.org/news/china-spy-rules-ai-satellite-devices-key-staff-vetting-february-2027"
+   ],
+   "points": 0.15,
+   "contribution": {
+    "benevolent_dictator": 0.06,
+    "protector_god": -0.04,
+    "orwell_1984": 0.13
+   },
+   "factor_effect": {
+    "F6": 0.15
+   }
+  },
+  {
+   "id": "2026-12-31-04",
+   "title": "Claude subscribers sue Anthropic over hidden device checks in its desktop app",
+   "summary": "Two paying users filed a proposed class action in California over the Umber Finch module, which Anthropic has removed. Anthropic said it was meant to catch fake accounts but admitted the code was broader than the test required. No class has been certified.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "The privacy backlash against a leading lab moves to court (F9 up). T1 development: a follow-up to the module's removal, scored on December 28, so only F9 moves.",
+   "sources": [
+    "https://cryptobriefing.com/claude-subscribers-sue-anthropic-device-inspection/"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "reversion": 0.04
+   },
+   "factor_effect": {
+    "F9": 0.04
+   }
+  }
+ ]
+}

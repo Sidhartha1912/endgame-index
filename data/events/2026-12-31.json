@@ -1,0 +1,77 @@
+[
+ {
+  "id": "2026-12-31-01",
+  "title": "US agencies name the encryption most exposed to AI labs' maths discoveries",
+  "summary": "Five agencies, including the NSA and CISA, urged immediate fixes for three older types of public-key cryptography and a faster move away from others, such as P-256. They said their overall assessment has not changed since December 2. Reuters reported that no practical attack has been shown.",
+  "category": "safety",
+  "factors": [{"id": "F8", "dir": 1}],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Governments now say which widely used protections AI-found weaknesses put at risk (F8 up). T1 development: the discoveries were scored in early December and no working attack is known.",
+  "sources": [
+   "https://www.businesstoday.in/technology/story/us-sounds-alarm-over-ai-powered-cyberattacks-which-encryption-systems-are-at-risk-576515-2026-12-31",
+   "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+  ]
+ },
+ {
+  "id": "2026-12-31-02",
+  "title": "Anthropic foils break-in attempts; CEO backs law tying AI compute to security",
+  "summary": "The attempts came around the time of the Google code theft, and Anthropic found no sign that anything was taken. Dario Amodei said its security still needs to get much stronger, even if that slows model development. He supports legislation linking available computing power to security standards.",
+  "category": "policy",
+  "factors": [{"id": "F4", "dir": 1}],
+  "tier": "T1",
+  "credibility": "B",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "US",
+  "reason": "A lab leader backs binding limits on compute (F4 up). T1 signal: words, not a law. The foiled attempts are not scored as new risk because they follow the Google theft scored on December 29.",
+  "sources": [
+   "https://www.sowetan.co.za/news/business/2026-12-31-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach/",
+   "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+  ]
+ },
+ {
+  "id": "2026-12-31-03",
+  "title": "China's new counter-espionage rules add AI and drones to security offences",
+  "summary": "The State Council rules take effect on February 1, 2027. They cover illegal acts that endanger national security and use AI, data, networks or drones; using AI is not itself an offence. Key organisations must also vet staff before they start in important posts.",
+  "category": "surveillance",
+  "factors": [{"id": "F6", "dir": 1}],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "China",
+  "reason": "Broader state-security rules now reach AI and data activity and add staff vetting (F6 up). T1: they implement an existing law and do not ban AI use. Issued on December 30 and widely reported on December 31.",
+  "sources": [
+   "https://en.nocutnews.co.kr/news/6629749",
+   "https://casrai.org/news/china-spy-rules-ai-satellite-devices-key-staff-vetting-february-2027"
+  ]
+ },
+ {
+  "id": "2026-12-31-04",
+  "title": "Claude subscribers sue Anthropic over hidden device checks in its desktop app",
+  "summary": "Two paying users filed a proposed class action in California over the Umber Finch module, which Anthropic has removed. Anthropic said it was meant to catch fake accounts but admitted the code was broader than the test required. No class has been certified.",
+  "category": "surveillance",
+  "factors": [{"id": "F9", "dir": 1}],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "The privacy backlash against a leading lab moves to court (F9 up). T1 development: a follow-up to the module's removal, scored on December 28, so only F9 moves.",
+  "sources": [
+   "https://cryptobriefing.com/claude-subscribers-sue-anthropic-device-inspection/"
+  ]
+ }
+]
