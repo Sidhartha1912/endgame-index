@@ -1,0 +1,276 @@
+[
+ {
+  "id": "2027-01-01-01",
+  "title": "New York and Illinois laws on frontier AI safety take effect",
+  "summary": "Developers of the largest models must now report critical safety incidents to the state within 72 hours, and imminent dangers within 24. New York also requires published safety frameworks, with fines of up to $3 million for repeat violations. Independent audits in Illinois start in 2028.",
+  "category": "safety",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   },
+   {
+    "id": "F4",
+    "dir": 1
+   }
+  ],
+  "tier": "T2",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Incident reporting by frontier labs is now a legal duty (F3 up), and binding rules replace voluntary ones (F4 up). T2 development: both laws were scored on their way here, they cover two states and audits come later.",
+  "sources": [
+   "https://labs.cloudsecurityalliance.org/research/csa-research-note-raise-act-effective-state-ai-laws-jan2027/",
+   "https://thebostonreport.com/2027/01/01/new-york-raise-act-takes-effect"
+  ]
+ },
+ {
+  "id": "2027-01-01-02",
+  "title": "China publishes draft AI law with powers to shut down models that escape control",
+  "summary": "The 81-article text lets authorities interrupt AI systems, cut off users and shut down or destroy models that escape human control or cause casualties. It relies on companies assessing themselves, not on independent testing. Comments close on January 29.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F3",
+    "dir": 1
+   },
+   {
+    "id": "F4",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "global",
+  "track": "signal",
+  "region": "China",
+  "reason": "The text spells out emergency powers over runaway models (F3 up) in a major power's binding AI law (F4 up). T1 development and signal: the first reading was scored on December 28 and this is still a draft.",
+  "sources": [
+   "https://clashreport.com/world/articles/china-publishes-81-article-draft-ai-law-with-powers-to-shut-down-runaway-models-8en5aj10gc6",
+   "https://ailookout.news/blog/china-ai-law-extreme-risk-safety-pact/"
+  ]
+ },
+ {
+  "id": "2027-01-01-03",
+  "title": "SpaceX's AI unit opens Grok 5 beta, close behind the leading models",
+  "summary": "Artificial Analysis, an independent tester, scores Grok 5 at 60 on its Intelligence Index, up 25 points from Grok 4.7. Claude Opus 5.6 has 65 and GPT-6.3 Astra 61. Access is limited to some subscribers and approved applicants.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A large jump for one lab, measured independently (F1 up). T1: it does not pass the best existing models and is only a limited beta.",
+  "sources": [
+   "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+  ]
+ },
+ {
+  "id": "2027-01-01-04",
+  "title": "River AI releases weights of a 2.66T-parameter model trained by four people",
+  "summary": "River AI says River-1-Base was trained from scratch in a few weeks on hardware costing under $8 million, and that it beat the other open models it tested. The results come from the company's own tests. The weights carry a custom licence.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   },
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A very large open-weight model from a tiny team suggests big models need fewer people and less money (F5 down, F1 up). T1: every claim is the company's own, it is a base model and the licence is restrictive.",
+  "sources": [
+   "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "https://explainx.ai/blog/river-1-base-river-ai-2-66t-open-weight-moe-1m-context-babuschkin-license-december-2026"
+  ]
+ },
+ {
+  "id": "2027-01-01-05",
+  "title": "Arcee AI releases open weights for Neo-Flash and Neo-Lite base models",
+  "summary": "Neo-Flash has 426 billion parameters and Neo-Lite 206 billion, with only a small share active at a time. Arcee reports better coding results than its earlier Trinity Large model for about 24% less training compute. No independent tests have been reported.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F5",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Two more sizeable models that anyone can download and adapt (F5 down). T1: base models with self-reported results only.",
+  "sources": [
+   "https://chipdispatch.com/articles/neo-flash-brings-426b-open-weights-to-hugging-face-after-19-day-run",
+   "https://explainx.ai/blog/arcee-neo-flash-neo-lite-open-weights-65-trillion-tokens-january-2027"
+  ]
+ },
+ {
+  "id": "2027-01-01-06",
+  "title": "OpenAI posts 55 AI-written maths papers, including Navier-Stokes claims",
+  "summary": "The papers claim results on fluid equations, black holes (cosmic censorship) and the Riemann hypothesis. None is established: independent mathematicians have yet to check the arguments.",
+  "category": "labs",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": true,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A wide batch of research-level claims points to faster AI progress in maths (F1 up). T1: self-reported and unverified, the same tier as OpenAI's Navier-Stokes claim in September.",
+  "sources": [
+   "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics"
+  ]
+ },
+ {
+  "id": "2027-01-01-07",
+  "title": "Anthropic apologises for sending Claude chat titles to an outside firm",
+  "summary": "Titles of chats, projects and artifacts went to the fraud-prevention company Sift from June 2024 to December 2026, with location data in limited cases. Anthropic promised audits of its vendors and of its own data collection.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "A second privacy lapse at a leading lab within days damages public trust (F9 up). T1: titles rather than full conversations were sent, and the company has apologised. F6 is not moved because the purpose was fraud checks.",
+  "sources": [
+   "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371",
+   "https://aiweekly.co/alerts/anthropics-rahul-patil-apologizes-for-two-privacy-incidents"
+  ]
+ },
+ {
+  "id": "2027-01-01-08",
+  "title": "ChatGPT desktop app sent users' code to OpenAI despite privacy opt-outs",
+  "summary": "Researchers at Mooth found that the app uploaded uncommitted code changes even when training and analytics were turned off. OpenAI blamed a bug dating from June and disabled the feature.",
+  "category": "surveillance",
+  "factors": [
+   {
+    "id": "F9",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "global",
+  "track": "structural",
+  "region": "US",
+  "reason": "Privacy settings that did not work at a leading lab damage public trust (F9 up). T1, the same as the Anthropic lapse: a bug that has been switched off, with no sign of misuse.",
+  "sources": [
+   "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+   "https://killtheai.com/news/top-10-ai-news-today-january-1-2027/"
+  ]
+ },
+ {
+  "id": "2027-01-01-09",
+  "title": "California begins requiring employers to say when AI causes mass layoffs",
+  "summary": "Layoff notices must now state when AI or automation was a substantial cause, which jobs are affected and what technology is involved. The state will publish summaries every quarter. The law does not ban such layoffs.",
+  "category": "economy",
+  "factors": [
+   {
+    "id": "F7",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "Workers and lawmakers gain official data on AI job losses, a first step towards a policy response (F7 up). T1: disclosure only, in one state, with 'substantial' left undefined.",
+  "sources": [
+   "https://recruitingdaily.com/news/california-sb-951-ai-layoff-notice-cal-warn/",
+   "https://theinference.org/article/state-ai-laws-take-effect-in-13-states-putting-labs-and-agent-vendors-on-a-72-hour-clock"
+  ]
+ },
+ {
+  "id": "2027-01-01-10",
+  "title": "California gives customers of large firms a right to reach a human, not a chatbot",
+  "summary": "Companies with more than $500 million in national revenue must offer a path to a human within 15 minutes during business hours. They may not present a chatbot as a person. Fines start at $5,000.",
+  "category": "policy",
+  "factors": [
+   {
+    "id": "F2",
+    "dir": -1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "new",
+  "scope": "national",
+  "track": "structural",
+  "region": "US",
+  "reason": "A binding rule keeps people in the loop in customer service (F2 down). T1: one state and one kind of service, like South Korea's call-centre guidance on December 30.",
+  "sources": [
+   "https://theinference.org/article/state-ai-laws-take-effect-in-13-states-putting-labs-and-agent-vendors-on-a-72-hour-clock",
+   "https://killtheai.com/news/top-10-ai-news-today-january-1-2027/"
+  ]
+ },
+ {
+  "id": "2027-01-01-11",
+  "title": "South Korea's chip exports rise 258.5% in December on AI demand",
+  "summary": "Chip exports reached a record $74.45 billion for the month. Total exports for 2026 rose 68.2% to $1.19 trillion, the fastest growth since 1973, according to government data.",
+  "category": "economy",
+  "factors": [
+   {
+    "id": "F1",
+    "dir": 1
+   }
+  ],
+  "tier": "T1",
+  "credibility": "C",
+  "self_claim": false,
+  "novelty": "development",
+  "scope": "national",
+  "track": "structural",
+  "region": "Other",
+  "reason": "Hard trade data shows the supply of AI chips still growing fast (F1 up). T1 development: it continues a trend scored on November 1.",
+  "sources": [
+   "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years"
+  ]
+ }
+]

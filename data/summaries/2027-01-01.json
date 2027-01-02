@@ -1,0 +1,9 @@
+{
+ "headline": "New York and Illinois begin enforcing safety laws for frontier AI",
+ "body": "New York and Illinois began requiring developers of the largest AI models to report critical safety incidents within 72 hours. China published a draft law that would let officials shut down models that escape human control. Both helped lift Alignment & Control by 0.06. Two new sets of open model weights, from River AI and Arcee AI, lowered Power Concentration by 0.09. AI Autonomy fell 0.07 as California gave customers of large firms a right to reach a human. SpaceX's AI unit opened a Grok 5 beta, but Capability Velocity still slipped 0.03 as older news faded. Privacy lapses at Anthropic and OpenAI raised Tech Backlash by 0.06. Egalitarian Utopia rose 0.12 to 6.95, and Self-Destruction eased to 34.72 but stays the top ending. The Horizon Balance improved to -14.00 from -14.13.",
+ "movers_note": "Egalitarian Utopia +0.1, led by fading older news (+0.04), with the two open-weight releases and the New York and Illinois laws adding +0.02 each. Zookeeper -0.1, almost all from fading older news (-0.10). Libertarian Utopia +0.1, led by fading older news (+0.04), with the same three events adding +0.02 each.",
+ "coming_up": [
+  "Public comments on China's draft AI law close on January 29, 2027",
+  "Independent audits under the Illinois law start in 2028"
+ ]
+}

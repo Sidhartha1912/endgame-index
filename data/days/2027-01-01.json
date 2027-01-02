@@ -1,0 +1,526 @@
+{
+ "date": "2027-01-01",
+ "rules_version": "1.3.0",
+ "scores": {
+  "libertarian_utopia": 19.08,
+  "benevolent_dictator": 20.07,
+  "egalitarian_utopia": 6.95,
+  "protector_god": 12.22,
+  "gatekeeper": 14.87,
+  "enslaved_god": 32.58,
+  "conquerors": 33.57,
+  "descendants": 22.08,
+  "zookeeper": 21.86,
+  "orwell_1984": 24.17,
+  "reversion": 14.2,
+  "self_destruction": 34.72
+ },
+ "deltas": {
+  "libertarian_utopia": 0.11,
+  "benevolent_dictator": -0.06,
+  "egalitarian_utopia": 0.12,
+  "protector_god": -0.0,
+  "gatekeeper": 0.0,
+  "enslaved_god": -0.02,
+  "conquerors": -0.11,
+  "descendants": -0.06,
+  "zookeeper": -0.12,
+  "orwell_1984": -0.03,
+  "reversion": 0.05,
+  "self_destruction": -0.09
+ },
+ "targets": {
+  "libertarian_utopia": 19.08,
+  "benevolent_dictator": 20.07,
+  "egalitarian_utopia": 6.95,
+  "protector_god": 12.22,
+  "gatekeeper": 14.87,
+  "enslaved_god": 32.58,
+  "conquerors": 33.57,
+  "descendants": 22.08,
+  "zookeeper": 21.86,
+  "orwell_1984": 24.17,
+  "reversion": 14.2,
+  "self_destruction": 34.72
+ },
+ "momentum_7d": {
+  "libertarian_utopia": -0.48,
+  "benevolent_dictator": -0.24,
+  "egalitarian_utopia": -0.39,
+  "protector_god": -0.47,
+  "gatekeeper": 0.21,
+  "enslaved_god": -0.75,
+  "conquerors": 0.09,
+  "descendants": -0.49,
+  "zookeeper": -0.55,
+  "orwell_1984": 0.46,
+  "reversion": 1.04,
+  "self_destruction": 1.22
+ },
+ "factors": {
+  "F1": 76.01,
+  "F2": 52.6,
+  "F3": 31.69,
+  "F4": 25.81,
+  "F5": 62.35,
+  "F6": 46.23,
+  "F7": 33.54,
+  "F8": 66.82,
+  "F9": 48.28,
+  "F10": 20.89
+ },
+ "factor_deltas": {
+  "F1": -0.03,
+  "F2": -0.07,
+  "F3": 0.06,
+  "F4": -0.0,
+  "F5": -0.09,
+  "F6": -0.01,
+  "F7": 0.04,
+  "F8": -0.06,
+  "F9": 0.06,
+  "F10": -0.0
+ },
+ "composites": {
+  "horizon_balance": -14.0,
+  "families": {
+   "flourishing": 14.58,
+   "contained": 23.73,
+   "successors": 25.84,
+   "stalled": 24.36
+  },
+  "news_heat": 0.45,
+  "evidence": "low",
+  "event_count": 11
+ },
+ "badges": [],
+ "speed_limited": [],
+ "fading_contribution": {
+  "libertarian_utopia": 0.04,
+  "benevolent_dictator": -0.02,
+  "egalitarian_utopia": 0.04,
+  "protector_god": -0.07,
+  "gatekeeper": -0.07,
+  "enslaved_god": -0.07,
+  "conquerors": -0.11,
+  "descendants": -0.1,
+  "zookeeper": -0.1,
+  "orwell_1984": 0.02,
+  "self_destruction": -0.05
+ },
+ "summary": {
+  "headline": "New York and Illinois begin enforcing safety laws for frontier AI",
+  "body": "New York and Illinois began requiring developers of the largest AI models to report critical safety incidents within 72 hours. China published a draft law that would let officials shut down models that escape human control. Both helped lift Alignment & Control by 0.06. Two new sets of open model weights, from River AI and Arcee AI, lowered Power Concentration by 0.09. AI Autonomy fell 0.07 as California gave customers of large firms a right to reach a human. SpaceX's AI unit opened a Grok 5 beta, but Capability Velocity still slipped 0.03 as older news faded. Privacy lapses at Anthropic and OpenAI raised Tech Backlash by 0.06. Egalitarian Utopia rose 0.12 to 6.95, and Self-Destruction eased to 34.72 but stays the top ending. The Horizon Balance improved to -14.00 from -14.13.",
+  "movers_note": "Egalitarian Utopia +0.1, led by fading older news (+0.04), with the two open-weight releases and the New York and Illinois laws adding +0.02 each. Zookeeper -0.1, almost all from fading older news (-0.10). Libertarian Utopia +0.1, led by fading older news (+0.04), with the same three events adding +0.02 each.",
+  "coming_up": [
+   "Public comments on China's draft AI law close on January 29, 2027",
+   "Independent audits under the Illinois law start in 2028"
+  ]
+ },
+ "events": [
+  {
+   "id": "2027-01-01-01",
+   "title": "New York and Illinois laws on frontier AI safety take effect",
+   "summary": "Developers of the largest models must now report critical safety incidents to the state within 72 hours, and imminent dangers within 24. New York also requires published safety frameworks, with fines of up to $3 million for repeat violations. Independent audits in Illinois start in 2028.",
+   "category": "safety",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": 1
+    },
+    {
+     "id": "F4",
+     "dir": 1
+    }
+   ],
+   "tier": "T2",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "Incident reporting by frontier labs is now a legal duty (F3 up), and binding rules replace voluntary ones (F4 up). T2 development: both laws were scored on their way here, they cover two states and audits come later.",
+   "sources": [
+    "https://labs.cloudsecurityalliance.org/research/csa-research-note-raise-act-effective-state-ai-laws-jan2027/",
+    "https://thebostonreport.com/2027/01/01/new-york-raise-act-takes-effect"
+   ],
+   "points": 0.03,
+   "contribution": {
+    "libertarian_utopia": 0.02,
+    "benevolent_dictator": 0.02,
+    "egalitarian_utopia": 0.02,
+    "protector_god": 0.02,
+    "gatekeeper": 0.03,
+    "enslaved_god": 0.02,
+    "conquerors": -0.02,
+    "zookeeper": -0.02,
+    "orwell_1984": 0.01,
+    "self_destruction": -0.02
+   },
+   "factor_effect": {
+    "F3": 0.03,
+    "F4": 0.02
+   }
+  },
+  {
+   "id": "2027-01-01-02",
+   "title": "China publishes draft AI law with powers to shut down models that escape control",
+   "summary": "The 81-article text lets authorities interrupt AI systems, cut off users and shut down or destroy models that escape human control or cause casualties. It relies on companies assessing themselves, not on independent testing. Comments close on January 29.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F3",
+     "dir": 1
+    },
+    {
+     "id": "F4",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "global",
+   "track": "signal",
+   "region": "China",
+   "reason": "The text spells out emergency powers over runaway models (F3 up) in a major power's binding AI law (F4 up). T1 development and signal: the first reading was scored on December 28 and this is still a draft.",
+   "sources": [
+    "https://clashreport.com/world/articles/china-publishes-81-article-draft-ai-law-with-powers-to-shut-down-runaway-models-8en5aj10gc6",
+    "https://ailookout.news/blog/china-ai-law-extreme-risk-safety-pact/"
+   ],
+   "points": 0.02,
+   "contribution": {
+    "libertarian_utopia": 0.01,
+    "benevolent_dictator": 0.01,
+    "egalitarian_utopia": 0.01,
+    "protector_god": 0.01,
+    "gatekeeper": 0.02,
+    "enslaved_god": 0.01,
+    "conquerors": -0.01,
+    "zookeeper": -0.01,
+    "self_destruction": -0.01
+   },
+   "factor_effect": {
+    "F3": 0.02,
+    "F4": 0.01
+   }
+  },
+  {
+   "id": "2027-01-01-03",
+   "title": "SpaceX's AI unit opens Grok 5 beta, close behind the leading models",
+   "summary": "Artificial Analysis, an independent tester, scores Grok 5 at 60 on its Intelligence Index, up 25 points from Grok 4.7. Claude Opus 5.6 has 65 and GPT-6.3 Astra 61. Access is limited to some subscribers and approved applicants.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "A large jump for one lab, measured independently (F1 up). T1: it does not pass the best existing models and is only a limited beta.",
+   "sources": [
+    "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+   ],
+   "points": 0.05,
+   "contribution": {
+    "protector_god": 0.02,
+    "gatekeeper": 0.02,
+    "enslaved_god": 0.03,
+    "conquerors": 0.02,
+    "descendants": 0.03,
+    "zookeeper": 0.02,
+    "orwell_1984": -0.01,
+    "reversion": -0.03
+   },
+   "factor_effect": {
+    "F1": 0.04
+   }
+  },
+  {
+   "id": "2027-01-01-04",
+   "title": "River AI releases weights of a 2.66T-parameter model trained by four people",
+   "summary": "River AI says River-1-Base was trained from scratch in a few weeks on hardware costing under $8 million, and that it beat the other open models it tested. The results come from the company's own tests. The weights carry a custom licence.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": -1
+    },
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "A very large open-weight model from a tiny team suggests big models need fewer people and less money (F5 down, F1 up). T1: every claim is the company's own, it is a base model and the licence is restrictive.",
+   "sources": [
+    "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+    "https://explainx.ai/blog/river-1-base-river-ai-2-66t-open-weight-moe-1m-context-babuschkin-license-december-2026"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "libertarian_utopia": 0.02,
+    "benevolent_dictator": -0.02,
+    "egalitarian_utopia": 0.02,
+    "protector_god": 0.01,
+    "gatekeeper": 0.01,
+    "enslaved_god": -0.01,
+    "conquerors": 0.01,
+    "descendants": 0.01,
+    "zookeeper": -0.01,
+    "orwell_1984": -0.02,
+    "reversion": -0.01
+   },
+   "factor_effect": {
+    "F1": 0.02,
+    "F5": -0.04
+   }
+  },
+  {
+   "id": "2027-01-01-05",
+   "title": "Arcee AI releases open weights for Neo-Flash and Neo-Lite base models",
+   "summary": "Neo-Flash has 426 billion parameters and Neo-Lite 206 billion, with only a small share active at a time. Arcee reports better coding results than its earlier Trinity Large model for about 24% less training compute. No independent tests have been reported.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F5",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Two more sizeable models that anyone can download and adapt (F5 down). T1: base models with self-reported results only.",
+   "sources": [
+    "https://chipdispatch.com/articles/neo-flash-brings-426b-open-weights-to-hugging-face-after-19-day-run",
+    "https://explainx.ai/blog/arcee-neo-flash-neo-lite-open-weights-65-trillion-tokens-january-2027"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "libertarian_utopia": 0.02,
+    "benevolent_dictator": -0.02,
+    "egalitarian_utopia": 0.02,
+    "enslaved_god": -0.02,
+    "zookeeper": -0.02,
+    "orwell_1984": -0.02
+   },
+   "factor_effect": {
+    "F5": -0.04
+   }
+  },
+  {
+   "id": "2027-01-01-06",
+   "title": "OpenAI posts 55 AI-written maths papers, including Navier-Stokes claims",
+   "summary": "The papers claim results on fluid equations, black holes (cosmic censorship) and the Riemann hypothesis. None is established: independent mathematicians have yet to check the arguments.",
+   "category": "labs",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": true,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "A wide batch of research-level claims points to faster AI progress in maths (F1 up). T1: self-reported and unverified, the same tier as OpenAI's Navier-Stokes claim in September.",
+   "sources": [
+    "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics"
+   ],
+   "points": 0.04,
+   "contribution": {
+    "protector_god": 0.02,
+    "gatekeeper": 0.01,
+    "enslaved_god": 0.02,
+    "conquerors": 0.02,
+    "descendants": 0.02,
+    "zookeeper": 0.02,
+    "orwell_1984": -0.01,
+    "reversion": -0.02
+   },
+   "factor_effect": {
+    "F1": 0.03
+   }
+  },
+  {
+   "id": "2027-01-01-07",
+   "title": "Anthropic apologises for sending Claude chat titles to an outside firm",
+   "summary": "Titles of chats, projects and artifacts went to the fraud-prevention company Sift from June 2024 to December 2026, with location data in limited cases. Anthropic promised audits of its vendors and of its own data collection.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "A second privacy lapse at a leading lab within days damages public trust (F9 up). T1: titles rather than full conversations were sent, and the company has apologised. F6 is not moved because the purpose was fraud checks.",
+   "sources": [
+    "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371",
+    "https://aiweekly.co/alerts/anthropics-rahul-patil-apologizes-for-two-privacy-incidents"
+   ],
+   "points": 0.05,
+   "contribution": {
+    "reversion": 0.05
+   },
+   "factor_effect": {
+    "F9": 0.05
+   }
+  },
+  {
+   "id": "2027-01-01-08",
+   "title": "ChatGPT desktop app sent users' code to OpenAI despite privacy opt-outs",
+   "summary": "Researchers at Mooth found that the app uploaded uncommitted code changes even when training and analytics were turned off. OpenAI blamed a bug dating from June and disabled the feature.",
+   "category": "surveillance",
+   "factors": [
+    {
+     "id": "F9",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "global",
+   "track": "structural",
+   "region": "US",
+   "reason": "Privacy settings that did not work at a leading lab damage public trust (F9 up). T1, the same as the Anthropic lapse: a bug that has been switched off, with no sign of misuse.",
+   "sources": [
+    "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+    "https://killtheai.com/news/top-10-ai-news-today-january-1-2027/"
+   ],
+   "points": 0.05,
+   "contribution": {
+    "reversion": 0.05
+   },
+   "factor_effect": {
+    "F9": 0.05
+   }
+  },
+  {
+   "id": "2027-01-01-09",
+   "title": "California begins requiring employers to say when AI causes mass layoffs",
+   "summary": "Layoff notices must now state when AI or automation was a substantial cause, which jobs are affected and what technology is involved. The state will publish summaries every quarter. The law does not ban such layoffs.",
+   "category": "economy",
+   "factors": [
+    {
+     "id": "F7",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "Workers and lawmakers gain official data on AI job losses, a first step towards a policy response (F7 up). T1: disclosure only, in one state, with 'substantial' left undefined.",
+   "sources": [
+    "https://recruitingdaily.com/news/california-sb-951-ai-layoff-notice-cal-warn/",
+    "https://theinference.org/article/state-ai-laws-take-effect-in-13-states-putting-labs-and-agent-vendors-on-a-72-hour-clock"
+   ],
+   "points": 0.03,
+   "contribution": {
+    "egalitarian_utopia": 0.02
+   },
+   "factor_effect": {
+    "F7": 0.03
+   }
+  },
+  {
+   "id": "2027-01-01-10",
+   "title": "California gives customers of large firms a right to reach a human, not a chatbot",
+   "summary": "Companies with more than $500 million in national revenue must offer a path to a human within 15 minutes during business hours. They may not present a chatbot as a person. Fines start at $5,000.",
+   "category": "policy",
+   "factors": [
+    {
+     "id": "F2",
+     "dir": -1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "new",
+   "scope": "national",
+   "track": "structural",
+   "region": "US",
+   "reason": "A binding rule keeps people in the loop in customer service (F2 down). T1: one state and one kind of service, like South Korea's call-centre guidance on December 30.",
+   "sources": [
+    "https://theinference.org/article/state-ai-laws-take-effect-in-13-states-putting-labs-and-agent-vendors-on-a-72-hour-clock",
+    "https://killtheai.com/news/top-10-ai-news-today-january-1-2027/"
+   ],
+   "points": 0.03,
+   "contribution": {
+    "benevolent_dictator": -0.02,
+    "protector_god": -0.02,
+    "gatekeeper": -0.01,
+    "enslaved_god": 0.01,
+    "conquerors": -0.02,
+    "descendants": -0.02,
+    "zookeeper": -0.02
+   },
+   "factor_effect": {
+    "F2": -0.03
+   }
+  },
+  {
+   "id": "2027-01-01-11",
+   "title": "South Korea's chip exports rise 258.5% in December on AI demand",
+   "summary": "Chip exports reached a record $74.45 billion for the month. Total exports for 2026 rose 68.2% to $1.19 trillion, the fastest growth since 1973, according to government data.",
+   "category": "economy",
+   "factors": [
+    {
+     "id": "F1",
+     "dir": 1
+    }
+   ],
+   "tier": "T1",
+   "credibility": "C",
+   "self_claim": false,
+   "novelty": "development",
+   "scope": "national",
+   "track": "structural",
+   "region": "Other",
+   "reason": "Hard trade data shows the supply of AI chips still growing fast (F1 up). T1 development: it continues a trend scored on November 1.",
+   "sources": [
+    "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years"
+   ],
+   "points": 0.01,
+   "contribution": {},
+   "factor_effect": {
+    "F1": 0.01
+   }
+  }
+ ]
+}
